@@ -1,0 +1,29 @@
+========================================================================
+Trial       : 097
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T05:00:58
+TXT Log     : /home/cyan/athome_hri_logs/trial_097_receptionist_20261127_050058.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_097_receptionist_20261127_050058.csv
+========================================================================
+[05:01:04.231] [ROBOT] I am going to the door.
+[05:01:05.940] [TTS_DONE]
+[05:01:09.683] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.7dBFS | delay=3.74s)
+[05:01:16.162] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=3 | peak=-21.5dBFS | delay=10.22s)
+[05:01:16.324] [STT:REJECTED] these are really jest (reason=low_logprob | raw="these are really jest" | audio=1.21s | lat=2.89s | rtf=2.393 | logp=-3.375 | nosp=0.000 | delay=10.38s)
+[05:01:33.710] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-17.2dBFS | delay=27.77s)
+[05:01:44.359] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-19.9dBFS | delay=38.42s)
+[05:01:45.350] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-19.3dBFS | delay=39.41s)
+[05:01:52.488] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-19.6dBFS | delay=46.55s)
+[05:01:55.728] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-17.6dBFS | delay=49.79s)
+[05:02:00.731] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[05:02:03.922] [TTS_DONE]
+[05:02:03.930] [ROBOT] What is your name? Please say: my name is, then your name.
+[05:02:07.933] [TTS_DONE]
+[05:02:15.347] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-20.4dBFS | delay=7.41s)
+[05:02:17.326] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-19.8dBFS | delay=9.39s)
+[05:02:18.556] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.68s | lat=0.00s | frames=3 | peak=-19.7dBFS | delay=10.62s)
+[05:02:19.306] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.1dBFS | delay=11.37s)
+[05:02:20.030] [ROBOT] What is your name? Please say: my name is, then your name.
+[05:02:24.054] [TTS_DONE]
+[05:02:32.130] [ROBOT] What is your name? Please say: my name is, then your name.

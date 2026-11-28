@@ -1,0 +1,43 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T02:04:38.553,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T02:04:41.836,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T02:04:51.199,1,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please say: my name is, then your name.",My name is Jonathan.,My name is Jonathan.,1.92,2.98,1.549,-0.267,0.000,5.35
+2026-11-27T02:05:03.446,2,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Jonathan. What is your interest? Please say: my interest is, then your interest.",my interest is swimming,my interest is swimming,2.22,2.87,1.293,-0.233,0.000,5.54
+2026-11-27T02:05:11.276,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Jonathan, your interest is Swimming. Is that correct? Please say yes, correct, or no, wrong.",,,0.63,0.00,0.000,,,1.08
+2026-11-27T02:05:14.884,3,asr_accepted,accepted,ok,receptionist,cpp,"Jonathan, your interest is Swimming. Is that correct? Please say yes, correct, or no, wrong.",Correct.,Correct.,0.68,2.76,4.041,-0.222,0.000,4.68
+2026-11-27T02:05:37.236,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-27T02:05:46.000,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-27T02:05:56.180,4,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please say: my favorite drink is, then the drink.",and the favorite drink is milk.,and the favorite drink is milk.,1.77,2.99,1.686,-0.656,0.000,5.34
+2026-11-27T02:06:07.049,5,asr_accepted,accepted,ok,receptionist,cpp,"Your favorite drink is Milk. Is that correct? Please say yes, correct, or no, wrong.","Yes, correct.","Yes, correct.",1.36,2.85,2.100,-0.203,0.000,4.82
+2026-11-27T02:06:09.536,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Your Milk is on the left of the table.,,,,,,,,
+2026-11-27T02:06:16.160,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.05,0.00,0.000,,,3.06
+2026-11-27T02:06:27.503,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.05,0.00,0.000,,,14.40
+2026-11-27T02:06:28.250,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.14,0.00,0.000,,,15.15
+2026-11-27T02:06:53.664,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,,,,,,
+2026-11-27T02:07:00.537,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please sit on the seat I am pointing at.,,,,,,,,
+2026-11-27T02:07:24.199,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T02:07:27.436,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T02:07:35.934,6,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please say: my name is, then your name.",My name is...,My name is...,1.26,2.79,2.216,-0.226,0.000,4.50
+2026-11-27T02:07:35.941,,dropped_tts_mute,dropped,tts_echo_or_muted,receptionist,cpp,"Sorry, please say: my name is, then your name.",,,1.17,0.00,0.000,,,0.00
+2026-11-27T02:07:45.013,7,asr_accepted,accepted,ok,receptionist,cpp,"Sorry, please say: my name is, then your name.",My name is Abdul.,My name is Abdul.,2.04,2.80,1.375,-0.053,0.000,5.73
+2026-11-27T02:07:58.712,8,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Abdul. What is your interest? Please say: my interest is, then your interest.",My interest is electrical.,My interest is electrical.,2.94,2.77,0.940,-0.283,0.000,6.65
+2026-11-27T02:08:10.227,9,asr_accepted,accepted,ok,receptionist,cpp,"Abdul, your interest is Electrical. Is that correct? Please say yes, correct, or no, wrong.",Correct.,Correct.,1.20,2.74,2.283,-0.036,0.000,4.65
+2026-11-27T02:08:33.036,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-27T02:08:41.661,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-27T02:08:52.700,10,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please say: my favorite drink is, then the drink.",My favorite drink is soda.,My favorite drink is soda.,2.51,2.94,1.171,-0.190,0.000,6.15
+2026-11-27T02:09:03.110,11,asr_accepted,accepted,ok,receptionist,cpp,"Your favorite drink is Soda. Is that correct? Please say yes, correct, or no, wrong.",Chloric.,Chloric.,1.04,2.91,2.813,-0.641,0.000,4.52
+2026-11-27T02:09:11.345,12,asr_accepted,accepted,ok,receptionist,cpp,"Please say yes, correct, or no, wrong.","Yes, correct.","Yes, correct.",1.74,2.93,1.682,-0.041,0.000,5.30
+2026-11-27T02:09:13.836,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Your Soda is on the center of the table.,,,,,,,,
+2026-11-27T02:09:37.537,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please follow me to the living room. The first guest is Jonathan. He is male, wearing a black shirt, gray pants, and a hat, with black hair.",,,1.02,0.00,0.000,,,14.84
+2026-11-27T02:09:53.098,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Please follow me to the living room. The first guest is Jonathan. He is male, wearing a black shirt, gray pants, and a hat, with black hair.",Host do it again.,,1.41,2.95,2.095,-1.549,0.000,30.41
+2026-11-27T02:09:54.546,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please follow me to the living room. The first guest is Jonathan. He is male, wearing a black shirt, gray pants, and a hat, with black hair.",,,1.23,0.00,0.000,,,31.85
+2026-11-27T02:10:15.353,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Please follow me to the living room. The first guest is Jonathan. He is male, wearing a black shirt, gray pants, and a hat, with black hair.",,,,,,,,
+2026-11-27T02:10:27.214,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,1.11,0.00,0.000,,,9.32
+2026-11-27T02:10:34.683,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,1.17,0.00,0.000,,,16.78
+2026-11-27T02:10:53.239,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please sit on the seat I am pointing at.,,,,,,,,
+2026-11-27T02:11:06.181,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Jonathan, this is Abdul. Abdul's favorite drink is Soda, and interest is Electrical.",,,1.11,0.00,0.000,,,7.41
+2026-11-27T02:11:06.413,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Jonathan, this is Abdul. Abdul's favorite drink is Soda, and interest is Electrical.",Instead of a cow?,,1.20,2.93,2.447,-2.851,0.000,7.65
+2026-11-27T02:11:06.638,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Jonathan, this is Abdul. Abdul's favorite drink is Soda, and interest is Electrical.",,,,,,,,
+2026-11-27T02:11:12.336,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Abdul, this is Jonathan. Jonathan's favorite drink is Milk, and interest is Swimming.",,,,,,,,
+2026-11-27T02:11:24.331,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,I'm going as I didn't come in,,1.23,3.05,2.483,-1.336,0.000,8.26
+2026-11-27T02:11:28.829,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.20,0.00,0.000,,,12.76

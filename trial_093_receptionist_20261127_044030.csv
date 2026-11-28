@@ -1,0 +1,30 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T04:40:36.396,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T04:40:43.534,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,5.41
+2026-11-27T04:40:44.433,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,6.31
+2026-11-27T04:40:45.394,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,7.27
+2026-11-27T04:40:47.163,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,9.04
+2026-11-27T04:40:52.054,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,13.93
+2026-11-27T04:40:56.253,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,18.13
+2026-11-27T04:41:07.382,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,29.26
+2026-11-27T04:41:12.033,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.14,0.00,0.000,,,33.91
+2026-11-27T04:41:23.496,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T04:41:27.780,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.08,0.00,0.000,,,2.58
+2026-11-27T04:41:30.660,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,5.46
+2026-11-27T04:41:32.101,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.17,0.00,0.000,,,6.91
+2026-11-27T04:41:33.419,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,8.22
+2026-11-27T04:41:35.729,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.56,0.00,0.000,,,10.53
+2026-11-27T04:41:51.089,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,25.89
+2026-11-27T04:41:51.200,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T04:41:54.395,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T04:42:09.016,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please say: my name is, then your name.",It's a little bit like it.,,1.89,4.12,2.181,-2.025,0.000,10.62
+2026-11-27T04:42:10.496,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:42:22.496,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:42:34.596,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:42:46.596,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:42:54.650,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.05,0.00,0.000,,,3.98
+2026-11-27T04:42:58.696,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:43:10.796,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:43:22.896,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:43:34.996,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:43:46.996,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,

@@ -1,0 +1,11 @@
+========================================================================
+Trial       : 021
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T17:30:45
+TXT Log     : /home/cyan/athome_hri_logs/trial_021_help_me_carry_20261126_173045.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_021_help_me_carry_20261126_173045.csv
+========================================================================
+[17:30:48.013] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-19.7dBFS)
+[17:30:48.695] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[17:30:53.591] [TTS_DONE]

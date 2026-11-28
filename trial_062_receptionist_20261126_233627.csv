@@ -1,0 +1,101 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T23:36:38.194,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,6.68
+2026-11-26T23:36:39.035,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,7.52
+2026-11-26T23:36:41.463,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,9.95
+2026-11-26T23:36:43.686,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,What is it?,,1.35,2.99,2.215,-2.695,0.000,12.17
+2026-11-26T23:36:50.520,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.08,0.00,0.000,,,19.01
+2026-11-26T23:36:56.130,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,24.62
+2026-11-26T23:36:58.754,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-26T23:37:01.991,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-26T23:37:12.027,1,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",My name is Woody.,My name is Woody.,1.94,2.75,1.415,-0.186,0.000,5.60
+2026-11-26T23:37:24.498,2,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Woody. What is your interest? Please answer with: my interest is, then your interest.",My interest is robotics.,My interest is robotics.,2.54,2.83,1.114,-0.127,0.000,6.19
+2026-11-26T23:37:27.273,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Woody, your interest is Robotics. Is that correct? Please say robot yes, or robot no.",Bravo!,,0.98,2.76,2.808,-1.353,0.000,2.58
+2026-11-26T23:37:35.550,3,asr_accepted,accepted,ok,receptionist,cpp,"Woody, your interest is Robotics. Is that correct? Please say robot yes, or robot no.","Robot, yes.","Robot, yes.",1.68,2.75,1.639,-0.639,0.000,4.88
+2026-11-26T23:37:38.259,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the beverage area.,Anyway.,,1.29,2.70,2.088,-3.471,0.000,0.08
+2026-11-26T23:37:43.763,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the beverage area.,Outro,,1.77,2.66,1.502,-4.409,0.000,5.59
+2026-11-26T23:37:57.230,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.26,0.00,0.000,,,19.05
+2026-11-26T23:37:57.791,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-26T23:38:00.990,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-26T23:38:07.204,,asr_rejected,rejected,low_logprob,receptionist,cpp,There are 3 drinks on the table.,Exactly.,,0.81,2.92,3.608,-3.989,0.000,4.17
+2026-11-26T23:38:08.742,,robot_prompt_unanswered,unanswered,,receptionist,cpp,There are 3 drinks on the table.,,,,,,,,
+2026-11-26T23:38:19.720,4,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please answer with: my favorite drink is, then the drink.",My favorite drink is mineral.,My favorite drink is mineral.,2.49,2.80,1.124,-0.165,0.000,5.74
+2026-11-26T23:38:31.260,5,asr_accepted,accepted,ok,receptionist,cpp,"Your favorite drink is Mineral. Is that correct? Please say robot yes, or robot no.","Robot, yes.","Robot, yes.",1.59,2.92,1.835,-0.372,0.000,5.41
+2026-11-26T23:38:34.491,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Sorry, Mineral is not available on the table.",,,,,,,,
+2026-11-26T23:38:45.742,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,and that's it.,,2.91,2.76,0.947,-2.018,0.000,7.72
+2026-11-26T23:38:55.957,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.05,0.00,0.000,,,17.94
+2026-11-26T23:38:58.896,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.20,0.00,0.000,,,20.87
+2026-11-26T23:39:10.952,6,asr_accepted,accepted,ok,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,Yes.,Yes.,1.17,2.87,2.455,-0.095,0.000,32.93
+2026-11-26T23:39:18.796,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello Yesaya, this is Woody. He is male, wearing a blue shirt. Favorite drink is Mineral, and interest is Robotics.",,,,,,,,
+2026-11-26T23:39:29.790,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Woody, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.02,0.00,0.000,,,5.32
+2026-11-26T23:39:30.479,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Woody, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.05,0.00,0.000,,,6.01
+2026-11-26T23:39:30.516,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Woody, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.","I mean, I don't know.",,2.28,3.17,1.392,-1.135,0.000,6.04
+2026-11-26T23:39:31.229,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Woody, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.02,0.00,0.000,,,6.76
+2026-11-26T23:39:34.108,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Woody, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.05,0.00,0.000,,,9.64
+2026-11-26T23:39:39.809,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Woody, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,,,,,,
+2026-11-26T23:39:40.233,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please sit on the seat I am pointing at.,I think you're going to watch it.,,1.80,3.09,1.716,-1.505,0.000,0.42
+2026-11-26T23:39:43.706,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,0.93,0.00,0.000,,,1.36
+2026-11-26T23:39:46.791,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please sit on the seat I am pointing at.,,,,,,,,
+2026-11-26T23:39:49.891,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-26T23:39:52.944,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,0.57,0.00,0.000,,,1.00
+2026-11-26T23:39:56.604,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.29,0.00,0.000,,,4.66
+2026-11-26T23:39:57.891,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-26T23:40:01.890,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.32,0.00,0.000,,,1.93
+2026-11-26T23:40:03.870,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.02,0.00,0.000,,,3.91
+2026-11-26T23:40:05.891,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-26T23:40:09.604,,dropped_silero_vad,dropped,silero_non_speech,receptionist,cpp,Please stand in front of me.,,,1.23,0.00,0.000,,,1.67
+2026-11-26T23:40:13.978,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.05,0.00,0.000,,,6.04
+2026-11-26T23:40:13.991,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-26T23:40:14.715,,dropped_tts_mute,dropped,tts_echo_or_muted,receptionist,cpp,Please stand in front of me.,I love that stuff.,I love that stuff.,1.68,3.01,1.790,-0.737,0.000,0.72
+2026-11-26T23:40:21.991,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-26T23:40:22.422,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please stand in front of me.,"you got to your car, you got to your car.",,2.22,2.94,1.323,-1.370,0.000,0.43
+2026-11-26T23:40:30.091,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-26T23:40:35.483,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.05,0.00,0.000,,,3.34
+2026-11-26T23:40:38.091,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-26T23:40:45.202,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.02,0.00,0.000,,,5.04
+2026-11-26T23:40:48.943,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please stand in front of me.,Yay!,,0.88,2.77,3.168,-2.873,0.000,8.78
+2026-11-26T23:40:51.794,,asr_rejected,rejected,blacklist,receptionist,cpp,Please stand in front of me.,Bye.,,0.43,2.84,6.643,-0.911,0.000,11.64
+2026-11-26T23:40:52.490,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.08,0.00,0.000,,,12.33
+2026-11-26T23:40:54.649,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.02,0.00,0.000,,,14.49
+2026-11-26T23:40:54.762,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please stand in front of me.,Make it up for me.,,1.50,2.92,1.948,-2.505,0.000,14.60
+2026-11-26T23:40:55.206,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-26T23:40:58.491,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-26T23:41:08.502,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",yeah,,1.59,2.78,1.746,-6.561,0.000,5.57
+2026-11-26T23:41:10.157,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,1.05,0.00,0.000,,,7.22
+2026-11-26T23:41:11.330,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.","Om, the door is here.",,2.13,2.82,1.323,-1.307,0.000,8.40
+2026-11-26T23:41:14.991,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T23:41:17.447,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",Loyal 1 meter,,1.98,2.75,1.390,-2.656,0.000,2.46
+2026-11-26T23:41:22.574,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,1.23,0.00,0.000,,,3.12
+2026-11-26T23:41:23.994,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",Yo me escucho.,,1.16,2.79,2.398,-2.254,0.000,4.54
+2026-11-26T23:41:27.091,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T23:41:34.182,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,1.02,0.00,0.000,,,2.62
+2026-11-26T23:41:36.121,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.","Hey, my name is",,1.35,2.77,2.055,-1.367,0.000,4.56
+2026-11-26T23:41:38.741,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,1.20,0.00,0.000,,,7.18
+2026-11-26T23:41:39.191,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T23:41:45.190,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,1.05,0.00,0.000,,,1.49
+2026-11-26T23:41:46.419,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,1.02,0.00,0.000,,,2.72
+2026-11-26T23:41:50.403,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",Bryan.,,1.46,2.68,1.832,-1.596,0.000,6.70
+2026-11-26T23:41:51.191,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T23:41:57.187,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,1.08,0.00,0.000,,,1.51
+2026-11-26T23:41:58.627,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,1.05,0.00,0.000,,,2.95
+2026-11-26T23:42:02.247,,dropped_silero_vad,dropped,silero_non_speech,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,2.28,0.00,0.000,,,6.57
+2026-11-26T23:42:03.291,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T23:42:09.336,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,1.11,0.00,0.000,,,1.56
+2026-11-26T23:42:13.008,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",M. Brian,,1.04,2.71,2.612,-1.762,0.000,5.23
+2026-11-26T23:42:15.291,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T23:42:22.383,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,0.60,0.00,0.000,,,2.61
+2026-11-26T23:42:24.577,7,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",My name is Brian.,My name is Brian.,1.59,2.79,1.753,-0.087,0.000,4.80
+2026-11-26T23:42:32.672,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Nice to meet you, Brian. What is your interest? Please answer with: my interest is, then your interest.",,,0.78,0.00,0.000,,,1.23
+2026-11-26T23:42:37.740,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Nice to meet you, Brian. What is your interest? Please answer with: my interest is, then your interest.",,,1.11,0.00,0.000,,,6.30
+2026-11-26T23:42:39.160,8,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Brian. What is your interest? Please answer with: my interest is, then your interest.",My interest is robotics.,My interest is robotics.,2.19,2.75,1.257,-0.203,0.000,7.72
+2026-11-26T23:42:50.045,9,asr_accepted,accepted,ok,receptionist,cpp,"Brian, your interest is Robotics. Is that correct? Please say robot yes, or robot no.","Yes, Robert.","Yes, Robert.",1.07,2.76,2.581,-0.177,0.000,4.35
+2026-11-26T23:42:54.567,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.08,0.00,0.000,,,1.83
+2026-11-26T23:42:55.736,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.02,0.00,0.000,,,3.00
+2026-11-26T23:42:57.176,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.17,0.00,0.000,,,4.44
+2026-11-26T23:43:06.325,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.02,0.00,0.000,,,13.59
+2026-11-26T23:43:07.644,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.59,0.00,0.000,,,14.91
+2026-11-26T23:43:14.525,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the beverage area.,"Before we first try to make this video,",,3.81,2.96,0.777,-2.407,0.000,21.79
+2026-11-26T23:43:16.193,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.11,0.00,0.000,,,23.46
+2026-11-26T23:43:27.148,10,asr_accepted,accepted,ok,receptionist,cpp,Please follow me to the beverage area.,I've got to get out.,I've got to get out.,1.50,2.82,1.880,-0.859,0.000,34.41
+2026-11-26T23:43:32.308,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the beverage area.,"Morning, everyone.",,3.44,2.75,0.801,-3.246,0.000,39.57
+2026-11-26T23:43:33.500,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.44,0.00,0.000,,,40.76
+2026-11-26T23:43:37.748,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the beverage area.,that can come.,,1.41,2.92,2.073,-1.074,0.000,45.01

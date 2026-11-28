@@ -1,0 +1,60 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T03:46:51.847,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,35.18
+2026-11-27T03:47:02.562,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,45.89
+2026-11-27T03:47:02.770,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T03:47:06.068,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T03:47:15.503,1,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please say: my name is, then your name.",My name is Brian,My name is Brian,1.52,2.85,1.881,-0.089,0.000,5.44
+2026-11-27T03:47:27.358,2,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Brian. What is your interest? Please say: my interest is, then your interest.",in Traces Robotics.,in Traces Robotics.,1.71,2.74,1.603,-0.635,0.000,4.90
+2026-11-27T03:47:39.399,3,asr_accepted,accepted,ok,receptionist,cpp,"Brian, your interest is Robotics. Is that correct? Please say yes, correct, or no, wrong.","yes, correct","yes, correct",1.77,2.69,1.517,-0.956,0.000,5.08
+2026-11-27T03:47:45.188,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.02,0.00,0.000,,,3.11
+2026-11-27T03:47:48.817,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.02,0.00,0.000,,,6.74
+2026-11-27T03:47:53.868,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-27T03:48:02.624,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-27T03:48:12.731,4,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please say: my favorite drink is, then the drink.",My favorite drink is water,My favorite drink is water,2.00,2.76,1.381,-0.128,0.000,5.27
+2026-11-27T03:48:21.190,5,asr_accepted,accepted,ok,receptionist,cpp,Your favorite drink is Water. Is that correct or wrong?,"Yes, correct.","Yes, correct.",1.26,2.94,2.332,-0.175,0.000,4.78
+2026-11-27T03:48:23.668,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Your Water is on the left of the table.,,,,,,,,
+2026-11-27T03:48:47.968,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the living room.,,,,,,,,
+2026-11-27T03:48:53.132,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,1.02,0.00,0.000,,,2.62
+2026-11-27T03:48:54.932,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,1.41,0.00,0.000,,,4.42
+2026-11-27T03:48:55.862,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,1.20,0.00,0.000,,,5.35
+2026-11-27T03:48:56.868,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please sit on the seat I am pointing at.,,,,,,,,
+2026-11-27T03:49:17.760,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,19.21
+2026-11-27T03:49:27.491,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T03:49:30.768,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T03:49:38.945,6,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please say: my name is, then your name.",deaf,deaf,1.11,2.67,2.406,-0.925,0.000,4.21
+2026-11-27T03:49:50.156,7,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Deaf. What is your interest? Please say: my interest is, then your interest.",is swimming.,is swimming.,1.84,2.69,1.465,-0.561,0.000,5.06
+2026-11-27T03:50:01.144,8,asr_accepted,accepted,ok,receptionist,cpp,"Deaf, your interest is Swimming. Is that correct? Please say yes, correct, or no, wrong.","Yes, correct.","Yes, correct.",1.29,2.67,2.066,-0.217,0.000,4.56
+2026-11-27T03:50:10.007,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the beverage area.,DR.,,1.29,2.65,2.058,-3.700,0.000,6.25
+2026-11-27T03:50:13.468,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-27T03:50:22.449,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-27T03:50:32.771,9,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please say: my favorite drink is, then the drink.",The favorite drink is milk.,The favorite drink is milk.,2.19,2.88,1.313,-0.423,0.000,5.50
+2026-11-27T03:50:41.381,10,asr_accepted,accepted,ok,receptionist,cpp,Your favorite drink is Milk. Is that correct or wrong?,"yes, correct","yes, correct",1.68,2.70,1.612,-0.837,0.000,5.09
+2026-11-27T03:50:43.868,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Your Milk is on the center of the table.,,,,,,,,
+2026-11-27T03:50:52.348,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. The first guest is Brian.,,,1.02,0.00,0.000,,,4.54
+2026-11-27T03:51:24.168,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the living room. The first guest is Brian.,,,,,,,,
+2026-11-27T03:51:29.156,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,1.26,0.00,0.000,,,2.45
+2026-11-27T03:51:33.331,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please sit on the seat I am pointing at.,"Ehh, pass, pass.",,1.56,2.97,1.903,-1.588,0.000,6.62
+2026-11-27T03:51:40.855,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,1.23,0.00,0.000,,,14.15
+2026-11-27T03:51:51.774,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,1.02,0.00,0.000,,,25.06
+2026-11-27T03:51:56.274,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please sit on the seat I am pointing at.,Uh it's not good,,1.93,2.93,1.518,-3.014,0.000,29.56
+2026-11-27T03:51:57.923,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,1.02,0.00,0.000,,,31.21
+2026-11-27T03:51:59.893,11,asr_accepted,accepted,ok,receptionist,cpp,Please sit on the seat I am pointing at.,Yeah.,Yeah.,0.67,2.90,4.321,-0.435,0.000,33.18
+2026-11-27T03:52:10.192,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"hello, Brian, this is Deaf. Deaf's favorite drink is Milk, and interest is Swimming.",,,1.17,0.00,0.000,,,2.05
+2026-11-27T03:52:12.320,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"hello, Brian, this is Deaf. Deaf's favorite drink is Milk, and interest is Swimming.",,,,,,,,
+2026-11-27T03:52:18.368,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"hello, Deaf, this is Brian. Brian's favorite drink is Water, and interest is Robotics.",,,,,,,,
+2026-11-27T03:52:22.368,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Fahri and Brian share the same interest: Robotics.,,,,,,,,
+2026-11-27T03:52:30.771,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.02,0.00,0.000,,,4.84
+2026-11-27T03:52:31.069,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,do,,1.77,2.81,1.588,-5.079,0.000,5.14
+2026-11-27T03:52:34.054,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,I'll take the picture of it.,,1.58,2.98,1.884,-2.117,0.000,8.13
+2026-11-27T03:52:37.043,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,"Camera man, right?",,1.26,2.98,2.368,-1.953,0.000,11.11
+2026-11-27T03:52:44.239,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.29,0.00,0.000,,,18.31
+2026-11-27T03:52:44.545,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,"Bliss, y'all.",,1.50,2.93,1.956,-1.619,0.000,18.62
+2026-11-27T03:52:47.749,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.32,0.00,0.000,,,21.82
+2026-11-27T03:52:52.814,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,I didn't have a barry.,,1.41,2.90,2.056,-1.757,0.000,26.89
+2026-11-27T03:52:54.048,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.32,0.00,0.000,,,28.12
+2026-11-27T03:52:56.718,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.02,0.00,0.000,,,30.79
+2026-11-27T03:53:00.798,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.08,0.00,0.000,,,34.87
+2026-11-27T03:53:01.485,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,to be in west of Osvaldo,,1.87,3.05,1.632,-1.363,0.000,35.56
+2026-11-27T03:53:02.418,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.05,0.00,0.000,,,36.49
+2026-11-27T03:53:11.881,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,Sometimes I have to ask,,2.01,2.89,1.436,-3.252,0.000,45.95
+2026-11-27T03:53:26.415,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.02,0.00,0.000,,,60.49

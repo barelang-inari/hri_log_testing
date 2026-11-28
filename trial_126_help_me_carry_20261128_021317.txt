@@ -1,0 +1,51 @@
+========================================================================
+Trial       : 126
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-28T02:13:17
+TXT Log     : /home/cyan/athome_hri_logs/trial_126_help_me_carry_20261128_021317.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_126_help_me_carry_20261128_021317.csv
+========================================================================
+[02:13:18.340] [ROBOT] i cant see you! please stand in front of me!
+[02:13:21.443] [TTS_DONE]
+[02:13:21.539] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[02:13:26.393] [TTS_DONE]
+[02:13:30.982] [USER:ACCEPTED] but follow me (audio=1.32s | lat=2.83s | rtf=2.144 | logp=-0.496 | nosp=0.000 | delay=4.59s)
+[02:13:31.038] [ROBOT] Okay, I am following you.
+[02:13:33.091] [TTS_DONE]
+[02:13:33.138] [ROBOT] Please walk slowly so that I can follow you from behind.
+[02:13:36.462] [TTS_DONE]
+[02:13:36.538] [ROBOT] Please say this is the location if you already in the location.
+[02:13:40.089] [TTS_DONE]
+[02:13:43.138] [ROBOT] Please say this is the location if you already in the location.
+[02:13:46.702] [TTS_DONE]
+[02:13:49.738] [ROBOT] Please say this is the location if you already in the location.
+[02:13:53.317] [TTS_DONE]
+[02:14:02.071] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.8dBFS | delay=8.75s)
+[02:14:24.459] [USER:ACCEPTED] This is the location. (audio=1.77s | lat=2.73s | rtf=1.540 | logp=-0.124 | nosp=0.000 | delay=31.14s)
+[02:14:24.639] [ROBOT] We have arrived. Stepping back to find you and the bag.
+[02:14:28.051] [TTS_DONE]
+[02:14:32.731] [ROBOT] Please point to the bag you want me to carry.
+[02:14:35.434] [TTS_DONE]
+[02:14:35.438] [ROBOT] Which bag should I take?
+[02:14:37.102] [TTS_DONE]
+[02:14:37.138] [ROBOT] I already know which bag you are pointing to. You are pointing to the bag on your right side.
+[02:14:42.390] [TTS_DONE]
+[02:15:01.588] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=6.99s | lat=0.00s | delay=19.20s)
+[02:15:04.091] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.97s | lat=0.00s | delay=21.70s)
+[02:15:26.638] [ROBOT] I have the bag. I am returning to the starting point.
+[02:15:27.257] [STT:REJECTED] It's going to be a challenge. (reason=low_logprob | raw="It's going to be a challenge." | audio=1.18s | lat=3.02s | rtf=2.566 | logp=-2.073 | nosp=0.000 | delay=0.62s)
+[02:15:29.813] [TTS_DONE]
+[02:15:45.563] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.1dBFS | delay=15.75s)
+[02:15:56.150] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.6dBFS | delay=26.34s)
+[02:16:11.586] [STT:REJECTED] we thought (reason=low_logprob | raw="we thought" | audio=1.86s | lat=2.61s | rtf=1.404 | logp=-2.728 | nosp=0.000 | delay=41.77s)
+[02:16:42.342] [ROBOT] I have returned to the starting point. I will put down the bag now.
+[02:16:46.388] [TTS_DONE]
+[02:16:53.848] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=6.99s | lat=0.00s | delay=7.46s)
+[02:16:55.869] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.04s | lat=0.00s | delay=9.48s)
+[02:16:59.156] [ROBOT] I have placed the bag down. Task completed.
+[02:17:02.555] [TTS_DONE]
+[02:17:20.310] [STT:REJECTED] Also, you fire it out. (reason=low_logprob | raw="Also, you fire it out." | audio=2.06s | lat=2.81s | rtf=1.364 | logp=-3.478 | nosp=0.000 | delay=17.75s)
+[02:17:25.832] [STT:REJECTED] Follow up! (reason=low_logprob | raw="Follow up!" | audio=2.12s | lat=2.84s | rtf=1.338 | logp=-2.099 | nosp=0.000 | delay=23.28s)
+[02:17:28.534] [STT:REJECTED] It's a (reason=low_logprob | raw="It's a" | audio=2.03s | lat=2.69s | rtf=1.326 | logp=-2.282 | nosp=0.000 | delay=25.98s)
+[02:17:34.465] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.23s | lat=0.00s | frames=2 | peak=-16.2dBFS | delay=31.91s)

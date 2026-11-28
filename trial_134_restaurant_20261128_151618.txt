@@ -1,0 +1,143 @@
+========================================================================
+Trial       : 134
+Task        : restaurant
+STT Backend : cpp
+Start Time  : 2026-11-28T15:16:18
+TXT Log     : /home/cyan/athome_hri_logs/trial_134_restaurant_20261128_151618.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_134_restaurant_20261128_151618.csv
+========================================================================
+[15:16:34.554] [ROBOT] If you would like to order, please wave your hand.
+[15:16:37.746] [TTS_DONE]
+[15:16:39.253] [ROBOT] I see you, I am coming.
+[15:16:41.325] [TTS_DONE]
+[15:16:51.413] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.2dBFS | delay=10.09s)
+[15:16:51.753] [ROBOT] Hello, welcome! May I take your order? Please say your items, separated by and. example, i order your order 1 and your order 2
+[15:17:01.566] [TTS_DONE]
+[15:17:07.785] [USER:ACCEPTED] My order is... (audio=1.89s | lat=3.05s | rtf=1.610 | logp=-0.302 | nosp=0.000 | delay=6.22s)
+[15:17:07.852] [ROBOT] Sorry, please tell me your order, separated by and.
+[15:17:10.616] [STT:DROPPED]  Cola and milk. (reason=tts_echo_or_muted | audio=1.78s | lat=2.82s | rtf=1.580 | logp=-0.446 | nosp=0.000 | delay=2.76s)
+[15:17:11.665] [TTS_DONE]
+[15:17:18.121] [USER:ACCEPTED] My order is milk and soda. (audio=3.02s | lat=2.89s | rtf=0.957 | logp=-0.156 | nosp=0.000 | delay=6.46s)
+[15:17:18.254] [ROBOT] Your order is Milk and Soda. Is that correct? Please say yes robot, or no robot.
+[15:17:24.198] [TTS_DONE]
+[15:17:29.065] [USER:ACCEPTED] Yes, or what? (audio=1.45s | lat=2.81s | rtf=1.934 | logp=-0.220 | nosp=0.000 | delay=4.87s)
+[15:17:29.152] [ROBOT] Thank you. I will go to the bar to get your order.
+[15:17:32.071] [TTS_DONE]
+[15:17:45.830] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.59s | lat=0.00s | frames=3 | peak=-19.1dBFS | delay=13.76s)
+[15:17:52.668] [STT:REJECTED] I've got three. (reason=low_logprob | raw="I've got three." | audio=1.74s | lat=2.69s | rtf=1.544 | logp=-1.313 | nosp=0.000 | delay=20.60s)
+[15:17:54.979] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.6dBFS | delay=22.91s)
+[15:17:59.421] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-19.3dBFS | delay=27.35s)
+[15:18:06.648] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=3 | peak=-20.5dBFS | delay=34.58s)
+[15:18:06.652] [ROBOT] Hello Barman. Please place the first item in front of my gripper, and the remaining items on my tray. When I ask if the tray is ready, please say yes robot, or no robot.
+[15:18:16.671] [TTS_DONE]
+[15:18:16.954] [ROBOT] The first customer ordered Milk and Soda. Please place Milk in front of my gripper.
+[15:18:22.126] [TTS_DONE]
+[15:18:31.514] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.23s | lat=0.00s | frames=4 | peak=-13.2dBFS | delay=9.39s)
+[15:18:32.685] [STT:REJECTED] it's a great deal (reason=low_logprob | raw="it's a great deal" | audio=1.58s | lat=2.84s | rtf=1.797 | logp=-1.777 | nosp=0.000 | delay=10.56s)
+[15:18:36.529] [ROBOT] Thank you. Please place Soda on the tray in front of me.
+[15:18:40.125] [TTS_DONE]
+[15:18:41.352] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.78s | lat=0.00s | frames=2 | peak=-18.7dBFS | delay=1.23s)
+[15:18:45.130] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.80s | lat=0.00s | frames=2 | peak=-14.9dBFS | delay=5.01s)
+[15:18:45.632] [USER:ACCEPTED] Release, (raw="Release, release." | audio=1.47s | lat=2.80s | rtf=1.907 | logp=-0.348 | nosp=0.000 | delay=5.51s)
+[15:18:45.660] [ROBOT] Is Soda placed on my tray? Please say yes robot, or no robot.
+[15:18:49.867] [TTS_DONE]
+[15:18:55.917] [USER:ACCEPTED] Yes, robot. (audio=2.76s | lat=2.85s | rtf=1.031 | logp=-0.232 | nosp=0.000 | delay=6.05s)
+[15:18:55.952] [ROBOT] Thank you. I will deliver the order to the customer.
+[15:18:59.360] [TTS_DONE]
+[15:19:14.614] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-19.1dBFS | delay=15.25s)
+[15:19:21.752] [ROBOT] Hello, here is your order.
+[15:19:24.111] [TTS_DONE]
+[15:19:28.998] [STT:REJECTED] Whatever you want to do with that. (reason=low_logprob | raw="Whatever you want to do with that." | audio=1.56s | lat=2.88s | rtf=1.848 | logp=-1.384 | nosp=0.000 | delay=4.89s)
+[15:19:29.606] [ROBOT] For Milk, please hold your hand under my gripper. Releasing on one, two, three.
+[15:19:34.783] [TTS_DONE]
+[15:19:36.005] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.78s | lat=0.00s | frames=2 | peak=-18.2dBFS | delay=1.22s)
+[15:19:37.052] [ROBOT] For Soda, please take it from my tray.
+[15:19:39.561] [TTS_DONE]
+[15:19:44.952] [ROBOT] Enjoy your order, thank you.
+[15:19:46.819] [STT:REJECTED] Amen. (reason=low_logprob | raw="Amen." | audio=1.65s | lat=2.77s | rtf=1.676 | logp=-1.676 | nosp=0.000 | delay=1.87s)
+[15:19:46.990] [TTS_DONE]
+[15:20:06.751] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.47s | lat=0.00s | frames=2 | peak=-20.7dBFS | delay=19.76s)
+[15:20:06.952] [ROBOT] If anyone else would like to order, please wave your hand.
+[15:20:10.331] [TTS_DONE]
+[15:20:11.354] [ROBOT] I see you, I am coming.
+[15:20:13.447] [TTS_DONE]
+[15:20:23.926] [STT:REJECTED] Fun. (reason=low_logprob | raw="Fun." | audio=2.25s | lat=2.72s | rtf=1.210 | logp=-5.668 | nosp=0.000 | delay=10.48s)
+[15:20:27.252] [ROBOT] Hello, welcome! May I take your order? Please say your items, separated by and. example, i order your order 1 and your order 2
+[15:20:35.975] [TTS_DONE]
+[15:20:37.530] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=2 | peak=-19.5dBFS | delay=1.56s)
+[15:20:43.122] [USER:ACCEPTED] I want to order pizza and cola. (audio=2.91s | lat=2.85s | rtf=0.978 | logp=-0.055 | nosp=0.000 | delay=7.15s)
+[15:20:43.252] [ROBOT] Your order is Pizza and Cola. Is that correct? Please say yes robot, or no robot.
+[15:20:49.134] [TTS_DONE]
+[15:20:51.209] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.65s | lat=0.00s | frames=4 | peak=-18.5dBFS | delay=2.08s)
+[15:20:59.554] [ROBOT] Your order is Pizza and Cola. Is that correct? Please say yes robot, or no robot.
+[15:21:05.068] [TTS_DONE]
+[15:21:10.262] [STT:REJECTED] yes robot (reason=low_logprob | raw="yes robot" | audio=1.48s | lat=2.76s | rtf=1.858 | logp=-1.078 | nosp=0.000 | delay=5.19s)
+[15:21:15.453] [ROBOT] Your order is Pizza and Cola. Is that correct? Please say yes robot, or no robot.
+[15:21:20.989] [TTS_DONE]
+[15:21:26.302] [USER:ACCEPTED] yes, or what? (audio=1.62s | lat=2.90s | rtf=1.788 | logp=-1.016 | nosp=0.000 | delay=5.31s)
+[15:21:26.353] [ROBOT] Thank you. I will go to the bar to get your order.
+[15:21:29.318] [TTS_DONE]
+[15:21:36.054] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.80s | lat=0.00s | frames=4 | peak=-20.8dBFS | delay=6.74s)
+[15:21:52.152] [ROBOT] The second customer ordered Pizza and Cola. Please place Pizza in front of my gripper.
+[15:21:57.786] [TTS_DONE]
+[15:22:07.908] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-19.7dBFS | delay=10.12s)
+[15:22:09.259] [ROBOT] Thank you. Please place Cola on the tray in front of me.
+[15:22:12.857] [TTS_DONE]
+[15:22:18.354] [ROBOT] Is Cola placed on my tray? Please say yes robot, or no robot.
+[15:22:23.101] [TTS_DONE]
+[15:22:29.218] [STT:REJECTED] Oh, God. (reason=low_logprob | raw="Oh, God." | audio=1.41s | lat=2.79s | rtf=1.982 | logp=-1.656 | nosp=0.000 | delay=6.12s)
+[15:22:32.018] [USER:ACCEPTED] Yes, robot (audio=1.83s | lat=2.79s | rtf=1.525 | logp=-0.337 | nosp=0.000 | delay=8.92s)
+[15:22:32.054] [ROBOT] Thank you. I will deliver the order to the customer.
+[15:22:35.484] [TTS_DONE]
+[15:22:39.678] [STT:REJECTED] Amen. (reason=low_logprob | raw="Amen." | audio=1.05s | lat=2.70s | rtf=2.568 | logp=-2.129 | nosp=0.000 | delay=4.19s)
+[15:22:42.488] [STT:REJECTED] Keep going. (reason=low_logprob | raw="Keep going." | audio=1.48s | lat=2.80s | rtf=1.886 | logp=-2.754 | nosp=0.000 | delay=7.00s)
+[15:22:49.753] [ROBOT] Hello, here is your order.
+[15:22:52.067] [TTS_DONE]
+[15:22:56.530] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-18.5dBFS | delay=4.46s)
+[15:22:58.693] [ROBOT] For Pizza, please hold your hand under my gripper. Releasing on one, two, three.
+[15:23:03.786] [TTS_DONE]
+[15:23:06.052] [ROBOT] For Cola, please take it from my tray.
+[15:23:08.693] [TTS_DONE]
+[15:23:14.055] [ROBOT] Enjoy your order, thank you.
+[15:23:16.125] [TTS_DONE]
+[15:23:33.652] [ROBOT] Restaurant task complete.
+[15:23:35.550] [TTS_DONE]
+[15:23:40.022] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.38s | lat=0.00s | frames=3 | peak=-13.7dBFS | delay=4.47s)
+[15:23:48.212] [STT:REJECTED] I'll bring you on the water. (reason=low_logprob | raw="I'll bring you on the water." | audio=1.52s | lat=2.88s | rtf=1.896 | logp=-1.816 | nosp=0.000 | delay=12.66s)
+[15:23:55.018] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.0dBFS | delay=19.47s)
+[15:24:06.206] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=3 | peak=-20.6dBFS | delay=30.66s)
+[15:24:09.086] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.65s | lat=0.00s | frames=3 | peak=-20.7dBFS | delay=33.54s)
+[15:24:10.706] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.2dBFS | delay=35.16s)
+[15:24:30.932] [STT:REJECTED] Ohh. (reason=low_logprob | raw="Ohh." | audio=1.04s | lat=2.69s | rtf=2.593 | logp=-4.141 | nosp=0.000 | delay=55.38s)
+[15:24:33.493] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-17.8dBFS | delay=57.94s)
+[15:24:36.615] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.7dBFS | delay=61.07s)
+[15:24:44.511] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-18.4dBFS | delay=68.96s)
+[15:24:49.644] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-17.8dBFS | delay=74.09s)
+[15:24:56.758] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.26s | lat=0.00s | frames=3 | peak=-19.5dBFS | delay=81.21s)
+[15:25:23.489] [STT:REJECTED] Ugh. (reason=low_logprob | raw="Ugh." | audio=0.76s | lat=3.97s | rtf=5.224 | logp=-1.590 | nosp=0.000 | delay=107.94s)
+[15:25:25.330] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.23s | lat=0.00s | frames=4 | peak=-18.9dBFS | delay=109.78s)
+[15:25:26.649] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=3 | peak=-15.5dBFS | delay=111.10s)
+[15:25:27.647] [USER:ACCEPTED] Woo. (raw="Woo. Woo." | audio=0.88s | lat=4.15s | rtf=4.740 | logp=-1.849 | nosp=0.000 | delay=112.10s)
+[15:25:30.641] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.1dBFS | delay=115.09s)
+[15:25:33.072] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.26s | lat=0.00s | frames=2 | peak=-21.8dBFS | delay=117.52s)
+[15:25:33.664] [STT:REJECTED] Pfff. (reason=low_logprob | raw="Pfff." | audio=0.78s | lat=4.03s | rtf=5.170 | logp=-1.859 | nosp=0.000 | delay=118.11s)
+[15:25:35.293] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-21.1dBFS | delay=119.74s)
+[15:25:37.635] [STT:REJECTED] While... (reason=low_logprob | raw="While..." | audio=1.32s | lat=3.96s | rtf=3.003 | logp=-3.900 | nosp=0.000 | delay=122.09s)
+[15:25:38.173] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-20.6dBFS | delay=122.62s)
+[15:25:51.346] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.9dBFS | delay=135.80s)
+[15:29:10.096] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.9dBFS | delay=334.55s)
+[15:29:17.295] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-15.4dBFS | delay=341.75s)
+[15:29:18.854] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.3dBFS | delay=343.30s)
+[15:29:25.184] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.8dBFS | delay=349.63s)
+[15:29:32.285] [STT:REJECTED] I'm sorry I didn't see that. (reason=low_logprob | raw="I'm sorry I didn't see that." | audio=2.43s | lat=4.15s | rtf=1.706 | logp=-1.715 | nosp=0.000 | delay=356.74s)
+[15:29:39.599] [STT:REJECTED] this is the small space (reason=low_logprob | raw="this is the small space" | audio=3.18s | lat=4.20s | rtf=1.320 | logp=-2.626 | nosp=0.000 | delay=364.05s)
+[15:29:41.204] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-18.0dBFS | delay=365.65s)
+[15:29:43.488] [STT:REJECTED] and (reason=low_logprob | raw="and" | audio=1.95s | lat=3.88s | rtf=1.988 | logp=-3.907 | nosp=0.000 | delay=367.94s)
+[15:29:45.132] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-17.2dBFS | delay=369.58s)
+[15:29:46.182] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-18.4dBFS | delay=370.63s)
+[15:30:00.670] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=2 | peak=-21.1dBFS | delay=385.12s)
+[15:30:06.820] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-20.7dBFS | delay=391.27s)
+[15:30:21.968] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.3dBFS | delay=406.42s)
+[15:30:23.288] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.5dBFS | delay=407.74s)
+[15:30:25.748] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-20.1dBFS | delay=410.20s)
+[15:30:45.014] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.44s | lat=0.00s | delay=429.46s)

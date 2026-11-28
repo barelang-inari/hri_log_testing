@@ -1,0 +1,24 @@
+========================================================================
+Trial       : 019
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T17:13:03
+TXT Log     : /home/cyan/athome_hri_logs/trial_019_help_me_carry_20261126_171303.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_019_help_me_carry_20261126_171303.csv
+========================================================================
+[17:13:05.001] [ROBOT] i cant see you! please stand in front of me!
+[17:13:08.189] [TTS_DONE]
+[17:13:08.199] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[17:13:13.051] [TTS_DONE]
+[17:13:13.052] [TTS_DONE]
+[17:13:14.830] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.99s | lat=0.00s | frames=4 | peak=-14.4dBFS | delay=1.78s)
+[17:13:43.267] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.90s | lat=0.00s | frames=3 | peak=-17.3dBFS | delay=30.21s)
+[17:13:43.927] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-18.6dBFS | delay=30.87s)
+[17:13:49.777] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-18.0dBFS | delay=36.72s)
+[17:14:00.630] [STT:REJECTED] Hello robot (reason=low_logprob | raw="Hello robot" | audio=1.32s | lat=2.90s | rtf=2.192 | logp=-0.776 | nosp=0.000 | delay=47.58s)
+[17:14:06.727] [USER:ACCEPTED] robot (raw="robot robot robot robot robot robot robot robot robot robot robot robot robot robot robot robot" | audio=6.09s | lat=3.15s | rtf=0.518 | logp=-0.294 | nosp=0.000 | delay=53.67s)
+[17:14:12.180] [USER:ACCEPTED] Check. 123. Hello. Check. 123. (raw="Check. Check 123. Hello. Hello. Hello. Check. Check 123." | audio=3.87s | lat=3.04s | rtf=0.784 | logp=-0.535 | nosp=0.000 | delay=59.13s)
+[17:14:14.834] [STT:REJECTED] hello hello hello hello Robert Robert Robert Robert Robert (reason=low_logprob | raw="hello hello hello hello Robert Robert Robert Robert Robert" | audio=3.18s | lat=2.64s | rtf=0.830 | logp=-0.773 | nosp=0.000 | delay=61.78s)
+[17:14:43.110] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-20.0dBFS | delay=90.06s)
+[17:14:43.800] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-19.6dBFS | delay=90.75s)
+[17:14:49.381] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.90s | lat=0.00s | frames=3 | peak=-16.1dBFS | delay=96.33s)

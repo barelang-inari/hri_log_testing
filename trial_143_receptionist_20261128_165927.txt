@@ -1,0 +1,119 @@
+========================================================================
+Trial       : 143
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-28T16:59:27
+TXT Log     : /home/cyan/athome_hri_logs/trial_143_receptionist_20261128_165927.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_143_receptionist_20261128_165927.csv
+========================================================================
+[16:59:29.438] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.99s | lat=0.00s | frames=3 | peak=-18.9dBFS)
+[16:59:32.984] [ROBOT] I am going to the door.
+[16:59:34.721] [TTS_DONE]
+[16:59:37.029] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-16.8dBFS | delay=2.31s)
+[16:59:38.648] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-15.1dBFS | delay=3.93s)
+[16:59:43.329] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-17.6dBFS | delay=8.61s)
+[16:59:43.414] [USER:ACCEPTED] Yeah. (audio=1.26s | lat=3.05s | rtf=2.418 | logp=-0.120 | nosp=0.000 | delay=8.69s)
+[16:59:44.198] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.23s | lat=0.00s | frames=2 | peak=-17.8dBFS | delay=9.48s)
+[16:59:55.297] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-18.3dBFS | delay=20.58s)
+[16:59:56.317] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-18.2dBFS | delay=21.60s)
+[17:00:02.380] [USER:ACCEPTED] Mira, (raw="Mira, mira, mira." | audio=3.21s | lat=2.94s | rtf=0.916 | logp=-0.240 | nosp=0.000 | delay=27.66s)
+[17:00:07.610] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-16.8dBFS | delay=32.89s)
+[17:00:09.229] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-18.2dBFS | delay=34.51s)
+[17:00:12.829] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-17.2dBFS | delay=38.11s)
+[17:00:18.588] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-17.3dBFS | delay=43.87s)
+[17:00:20.085] [ROBOT] I am going to the door.
+[17:00:21.812] [TTS_DONE]
+[17:00:23.688] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-17.9dBFS | delay=1.88s)
+[17:00:24.530] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-13.4dBFS | delay=2.72s)
+[17:00:26.418] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.3dBFS | delay=4.61s)
+[17:00:29.784] [ROBOT] Please stand in front of me.
+[17:00:31.884] [TTS_DONE]
+[17:00:37.884] [ROBOT] Please stand in front of me.
+[17:00:39.992] [TTS_DONE]
+[17:00:41.716] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-18.5dBFS | delay=1.72s)
+[17:00:56.558] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[17:00:59.607] [TTS_DONE]
+[17:00:59.684] [ROBOT] What is your name? Please say: my name is, then your name.
+[17:01:03.523] [TTS_DONE]
+[17:01:14.565] [USER:ACCEPTED] My name is Rian. (raw="Ok, I think we can see it. My name is Rian." | audio=6.48s | lat=3.59s | rtf=0.555 | logp=-1.125 | nosp=0.000 | delay=11.04s)
+[17:01:14.575] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.92s | lat=0.00s | delay=11.05s)
+[17:01:14.684] [ROBOT] Nice to meet you, Rian. What is your interest? Please say: my interest is, then your interest.
+[17:01:21.047] [TTS_DONE]
+[17:01:27.959] [USER:ACCEPTED] My interest is robotics. (audio=2.67s | lat=3.33s | rtf=1.245 | logp=-0.057 | nosp=0.000 | delay=6.91s)
+[17:01:28.086] [ROBOT] Rian, your interest is Robotics. Is that correct? Please say yes, correct, or no, wrong.
+[17:01:34.941] [TTS_DONE]
+[17:01:40.903] [USER:ACCEPTED] Yes, correct. (audio=1.52s | lat=3.23s | rtf=2.130 | logp=-0.129 | nosp=0.000 | delay=5.96s)
+[17:01:41.052] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.23s | lat=0.00s | frames=3 | peak=-17.9dBFS | delay=6.11s)
+[17:01:41.084] [ROBOT] Please follow me to the beverage area.
+[17:01:43.568] [TTS_DONE]
+[17:01:44.712] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.72s | lat=0.00s | frames=1 | peak=-20.8dBFS | delay=1.14s)
+[17:01:52.783] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.5dBFS | delay=9.21s)
+[17:01:56.892] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-14.0dBFS | delay=13.32s)
+[17:01:59.117] [STT:REJECTED] A few years ago. (reason=low_logprob | raw="A few years ago." | audio=2.40s | lat=3.02s | rtf=1.259 | logp=-3.109 | nosp=0.000 | delay=15.55s)
+[17:02:03.101] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-19.1dBFS | delay=19.53s)
+[17:02:07.360] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-17.5dBFS | delay=23.79s)
+[17:02:09.250] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=2 | peak=-21.0dBFS | delay=25.68s)
+[17:02:13.586] [ROBOT] This is the beverage area. Please stand on my left.
+[17:02:16.857] [TTS_DONE]
+[17:02:20.379] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-19.8dBFS | delay=3.52s)
+[17:02:23.026] [ROBOT] What is your favorite drink? Please say: my favorite drink is, then the drink.
+[17:02:28.026] [TTS_DONE]
+[17:02:33.879] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.4dBFS | delay=5.85s)
+[17:02:35.790] [USER:ACCEPTED] My favorite drink is water. (audio=2.64s | lat=3.31s | rtf=1.254 | logp=-0.179 | nosp=0.000 | delay=7.76s)
+[17:02:35.985] [ROBOT] Your favorite drink is Water. Is that correct or wrong?
+[17:02:39.633] [TTS_DONE]
+[17:02:44.803] [USER:ACCEPTED] Correct. (audio=1.10s | lat=3.18s | rtf=2.891 | logp=-0.057 | nosp=0.000 | delay=5.17s)
+[17:02:44.985] [ROBOT] Your Water is on the right of the table.
+[17:02:47.088] [TTS_DONE]
+[17:02:47.184] [ROBOT] Please follow me to the living room.
+[17:02:49.491] [TTS_DONE]
+[17:02:50.707] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.78s | lat=0.00s | frames=3 | peak=-21.0dBFS | delay=1.22s)
+[17:03:01.806] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.8dBFS | delay=12.32s)
+[17:03:03.556] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.07s | lat=0.00s | delay=14.07s)
+[17:03:04.865] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=2 | peak=-20.3dBFS | delay=15.37s)
+[17:03:13.371] [USER:ACCEPTED] Amen. (audio=1.40s | lat=2.70s | rtf=1.931 | logp=-0.490 | nosp=0.000 | delay=23.88s)
+[17:03:15.786] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-17.7dBFS | delay=26.30s)
+[17:03:18.246] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-19.6dBFS | delay=28.75s)
+[17:03:22.255] [STT:REJECTED] Woo-hoo! (reason=low_logprob | raw="Woo-hoo!" | audio=1.32s | lat=2.77s | rtf=2.094 | logp=-2.038 | nosp=0.000 | delay=32.76s)
+[17:03:30.424] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-18.5dBFS | delay=40.93s)
+[17:03:31.353] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-18.6dBFS | delay=41.86s)
+[17:03:34.884] [ROBOT] Please sit on the seat I am pointing at.
+[17:03:37.372] [TTS_DONE]
+[17:03:49.532] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.9dBFS | delay=12.16s)
+[17:03:50.403] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.3dBFS | delay=13.03s)
+[17:03:51.842] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.2dBFS | delay=14.47s)
+[17:03:55.836] [ROBOT] Hello Fahri, this is Rian. Rian's favorite drink is Water, and interest is Robotics.
+[17:04:01.841] [TTS_DONE]
+[17:04:01.884] [ROBOT] I am going to the door.
+[17:04:03.624] [TTS_DONE]
+[17:04:14.220] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.3dBFS | delay=10.60s)
+[17:04:33.907] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[17:04:36.956] [TTS_DONE]
+[17:04:36.984] [ROBOT] What is your name? Please say: my name is, then your name.
+[17:04:40.820] [TTS_DONE]
+[17:04:46.475] [USER:ACCEPTED] My name is Brian (audio=1.83s | lat=3.24s | rtf=1.765 | logp=-0.147 | nosp=0.000 | delay=5.65s)
+[17:04:46.585] [ROBOT] Nice to meet you, Brian. What is your interest? Please say: my interest is, then your interest.
+[17:04:52.916] [TTS_DONE]
+[17:04:58.426] [USER:ACCEPTED] Thank you, Robotex. (audio=1.74s | lat=3.34s | rtf=1.918 | logp=-0.445 | nosp=0.000 | delay=5.51s)
+[17:04:58.484] [ROBOT] Sorry, please say: my interest is, then your interest.
+[17:05:02.312] [TTS_DONE]
+[17:05:03.506] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.75s | lat=0.00s | frames=3 | peak=-11.6dBFS | delay=1.19s)
+[17:05:08.940] [USER:ACCEPTED] My end test is robotics. (audio=2.04s | lat=3.38s | rtf=1.659 | logp=-0.203 | nosp=0.000 | delay=6.63s)
+[17:05:09.084] [ROBOT] Brian, your interest is Robotics. Is that correct? Please say yes, correct, or no, wrong.
+[17:05:15.626] [TTS_DONE]
+[17:05:21.289] [STT:REJECTED] yes, correct. (reason=low_logprob | raw="yes, correct." | audio=1.71s | lat=3.19s | rtf=1.868 | logp=-1.069 | nosp=0.000 | delay=5.66s)
+[17:05:25.285] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.26s | lat=0.00s | frames=3 | peak=-19.3dBFS | delay=9.66s)
+[17:05:27.684] [ROBOT] Please say yes, correct, or no, wrong.
+[17:05:30.744] [TTS_DONE]
+[17:05:36.580] [USER:ACCEPTED] Yes, correct. (audio=1.89s | lat=3.10s | rtf=1.638 | logp=-0.154 | nosp=0.000 | delay=5.84s)
+[17:05:36.686] [ROBOT] Please follow me to the beverage area.
+[17:05:39.173] [TTS_DONE]
+[17:05:48.233] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-19.6dBFS | delay=9.06s)
+[17:05:55.737] [STT:REJECTED] Woo! (reason=low_logprob | raw="Woo!" | audio=0.94s | lat=2.87s | rtf=3.054 | logp=-2.564 | nosp=0.000 | delay=16.56s)
+[17:05:58.589] [STT:REJECTED] So, (reason=low_logprob | raw="So," | audio=1.80s | lat=2.84s | rtf=1.578 | logp=-2.202 | nosp=0.000 | delay=19.42s)
+[17:06:01.495] [STT:REJECTED] so (reason=low_logprob | raw="so" | audio=0.56s | lat=2.90s | rtf=5.209 | logp=-5.764 | nosp=0.000 | delay=22.32s)
+[17:06:02.722] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.1dBFS | delay=23.55s)
+[17:06:05.484] [ROBOT] Please follow me to the beverage area.
+[17:06:07.960] [TTS_DONE]
+[17:06:08.185] [ROBOT] This is the beverage area. Please stand on my left.
+[17:06:11.438] [TTS_DONE]

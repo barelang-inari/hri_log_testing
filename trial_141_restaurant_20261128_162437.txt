@@ -1,0 +1,33 @@
+========================================================================
+Trial       : 141
+Task        : restaurant
+STT Backend : cpp
+Start Time  : 2026-11-28T16:24:37
+TXT Log     : /home/cyan/athome_hri_logs/trial_141_restaurant_20261128_162437.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_141_restaurant_20261128_162437.csv
+========================================================================
+[16:24:38.232] [ROBOT] Hello everyone, I am Barelang Inari, your server. If you would like to order, please wave your hand.
+[16:24:40.689] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=4 | peak=-19.5dBFS | delay=2.46s)
+[16:24:52.148] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-18.5dBFS | delay=13.92s)
+[16:24:54.632] [ROBOT] If you would like to order, please wave your hand.
+[16:24:57.811] [TTS_DONE]
+[16:24:59.731] [ROBOT] If you would like to order, please wave your hand.
+[16:25:02.850] [TTS_DONE]
+[16:25:04.831] [ROBOT] If you would like to order, please wave your hand.
+[16:25:07.981] [TTS_DONE]
+[16:25:09.832] [ROBOT] If you would like to order, please wave your hand.
+[16:25:12.961] [TTS_DONE]
+[16:25:14.831] [ROBOT] If you would like to order, please wave your hand.
+[16:25:17.951] [TTS_DONE]
+[16:25:19.831] [ROBOT] If you would like to order, please wave your hand.
+[16:25:22.945] [TTS_DONE]
+[16:25:24.932] [ROBOT] If you would like to order, please wave your hand.
+[16:25:28.063] [TTS_DONE]
+[16:25:28.331] [ROBOT] I see you, I am coming.
+[16:25:30.427] [TTS_DONE]
+[16:25:41.373] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-18.2dBFS | delay=10.95s)
+[16:25:44.140] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.47s | lat=0.00s | delay=13.71s)
+[16:25:46.323] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.35s | lat=0.00s | frames=3 | peak=-16.5dBFS | delay=15.90s)
+[16:25:47.231] [ROBOT] Hello, welcome! May I take your order? Please say your items, separated by and. example, i order your order 1 and your order 2
+[16:25:55.951] [TTS_DONE]
+[16:26:00.031] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-18.9dBFS | delay=4.08s)

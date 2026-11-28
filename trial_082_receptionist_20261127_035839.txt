@@ -1,0 +1,32 @@
+========================================================================
+Trial       : 082
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T03:58:39
+TXT Log     : /home/cyan/athome_hri_logs/trial_082_receptionist_20261127_035839.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_082_receptionist_20261127_035839.csv
+========================================================================
+[03:58:41.639] [ROBOT] I am going to the door.
+[03:58:43.228] [TTS_DONE]
+[03:58:50.685] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=2 | peak=-19.3dBFS | delay=7.46s)
+[03:59:28.739] [ROBOT] I am going to the door.
+[03:59:30.461] [TTS_DONE]
+[03:59:32.262] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=2 | peak=-15.0dBFS | delay=1.80s)
+[03:59:43.408] [USER:ACCEPTED] Speed disini ya (audio=1.32s | lat=3.03s | rtf=2.292 | logp=-0.745 | nosp=0.000 | delay=12.95s)
+[03:59:44.890] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-19.3dBFS | delay=14.43s)
+[03:59:57.932] [STT:REJECTED] Boy, I came three times. (reason=low_logprob | raw="Boy, I came three times." | audio=2.12s | lat=2.98s | rtf=1.404 | logp=-2.458 | nosp=0.000 | delay=27.47s)
+[04:00:01.688] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=2 | peak=-21.6dBFS | delay=31.23s)
+[04:00:03.008] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[04:00:06.199] [TTS_DONE]
+[04:00:06.238] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:00:10.254] [TTS_DONE]
+[04:00:11.289] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.60s | lat=0.00s | frames=2 | peak=-14.8dBFS | delay=1.03s)
+[04:00:14.769] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.59s | lat=0.00s | frames=3 | peak=-18.7dBFS | delay=4.52s)
+[04:00:15.487] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-16.1dBFS | delay=5.23s)
+[04:00:16.808] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-19.4dBFS | delay=6.55s)
+[04:00:20.344] [STT:REJECTED] Castor. (reason=low_logprob | raw="Castor." | audio=1.23s | lat=2.75s | rtf=2.236 | logp=-3.460 | nosp=0.000 | delay=10.09s)
+[04:00:22.338] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:00:23.765] [STT:REJECTED] that's it. (reason=low_logprob | raw="that's it." | audio=3.63s | lat=2.89s | rtf=0.796 | logp=-2.374 | nosp=0.000 | delay=1.43s)
+[04:00:26.365] [TTS_DONE]
+[04:00:27.667] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=4 | peak=-20.9dBFS | delay=1.30s)
+[04:00:33.670] [STT:REJECTED] And then we just gave it to $0.7 million. (reason=low_logprob | raw="And then we just gave it to $0.7 million." | audio=2.52s | lat=3.02s | rtf=1.198 | logp=-1.548 | nosp=0.000 | delay=7.30s)

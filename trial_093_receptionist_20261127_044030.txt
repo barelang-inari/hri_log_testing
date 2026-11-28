@@ -1,0 +1,51 @@
+========================================================================
+Trial       : 093
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T04:40:30
+TXT Log     : /home/cyan/athome_hri_logs/trial_093_receptionist_20261127_044030.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_093_receptionist_20261127_044030.csv
+========================================================================
+[04:40:31.196] [ROBOT] I am going to the door.
+[04:40:36.396] [ROBOT] I am going to the door.
+[04:40:38.120] [TTS_DONE]
+[04:40:43.534] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.5dBFS | delay=5.41s)
+[04:40:44.433] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.4dBFS | delay=6.31s)
+[04:40:45.394] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-20.5dBFS | delay=7.27s)
+[04:40:47.163] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-21.8dBFS | delay=9.04s)
+[04:40:52.054] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.8dBFS | delay=13.93s)
+[04:40:56.253] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-19.5dBFS | delay=18.13s)
+[04:41:07.382] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-14.5dBFS | delay=29.26s)
+[04:41:12.033] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=2 | peak=-20.3dBFS | delay=33.91s)
+[04:41:23.496] [ROBOT] I am going to the door.
+[04:41:25.196] [TTS_DONE]
+[04:41:27.780] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-12.4dBFS | delay=2.58s)
+[04:41:30.660] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.4dBFS | delay=5.46s)
+[04:41:32.101] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-20.3dBFS | delay=6.91s)
+[04:41:33.419] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-14.6dBFS | delay=8.22s)
+[04:41:35.729] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.56s | lat=0.00s | frames=3 | peak=-17.7dBFS | delay=10.53s)
+[04:41:51.089] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-18.4dBFS | delay=25.89s)
+[04:41:51.200] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[04:41:54.387] [TTS_DONE]
+[04:41:54.395] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:41:58.398] [TTS_DONE]
+[04:42:09.016] [STT:REJECTED] It's a little bit like it. (reason=low_logprob | raw="It's a little bit like it." | audio=1.89s | lat=4.12s | rtf=2.181 | logp=-2.025 | nosp=0.000 | delay=10.62s)
+[04:42:10.496] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:42:14.521] [TTS_DONE]
+[04:42:22.496] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:42:26.524] [TTS_DONE]
+[04:42:34.596] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:42:38.651] [TTS_DONE]
+[04:42:46.596] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:42:50.673] [TTS_DONE]
+[04:42:54.650] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-18.7dBFS | delay=3.98s)
+[04:42:58.696] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:43:02.726] [TTS_DONE]
+[04:43:10.796] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:43:14.732] [TTS_DONE]
+[04:43:22.896] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:43:26.924] [TTS_DONE]
+[04:43:34.996] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:43:39.035] [TTS_DONE]
+[04:43:46.996] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:43:50.894] [TTS_DONE]

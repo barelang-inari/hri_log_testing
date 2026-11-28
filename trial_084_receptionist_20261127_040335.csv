@@ -1,0 +1,16 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T04:03:41.273,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T04:03:45.564,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.44,0.00,0.000,,,2.57
+2026-11-27T04:03:51.083,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,8.09
+2026-11-27T04:03:52.253,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,9.26
+2026-11-27T04:03:53.183,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,10.19
+2026-11-27T04:03:54.023,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,11.03
+2026-11-27T04:03:54.773,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,11.78
+2026-11-27T04:04:04.291,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T04:04:07.472,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T04:04:12.621,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,0.72,0.00,0.000,,,1.14
+2026-11-27T04:04:19.220,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.26,0.00,0.000,,,7.74
+2026-11-27T04:04:23.573,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:04:26.049,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please say: my name is, then your name.",www.dryanthepysml.com,,1.95,7.81,4.005,-3.584,0.000,2.48
+2026-11-27T04:04:32.780,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.02,0.00,0.000,,,5.16
+2026-11-27T04:04:35.672,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,

@@ -1,0 +1,96 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-28T15:16:39.253,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T15:16:51.413,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"I see you, I am coming.",,,1.14,0.00,0.000,,,10.09
+2026-11-28T15:16:51.753,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"I see you, I am coming.",,,,,,,,
+2026-11-28T15:17:07.785,1,asr_accepted,accepted,ok,restaurant,cpp,"Hello, welcome! May I take your order? Please say your items, separated by and. example, i order your order 1 and your order 2",My order is...,My order is...,1.89,3.05,1.610,-0.302,0.000,6.22
+2026-11-28T15:17:10.616,,dropped_tts_mute,dropped,tts_echo_or_muted,restaurant,cpp,"Sorry, please tell me your order, separated by and.",Cola and milk.,Cola and milk.,1.78,2.82,1.580,-0.446,0.000,2.76
+2026-11-28T15:17:18.121,2,asr_accepted,accepted,ok,restaurant,cpp,"Sorry, please tell me your order, separated by and.",My order is milk and soda.,My order is milk and soda.,3.02,2.89,0.957,-0.156,0.000,6.46
+2026-11-28T15:17:29.065,3,asr_accepted,accepted,ok,restaurant,cpp,"Your order is Milk and Soda. Is that correct? Please say yes robot, or no robot.","Yes, or what?","Yes, or what?",1.45,2.81,1.934,-0.220,0.000,4.87
+2026-11-28T15:17:45.830,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,1.59,0.00,0.000,,,13.76
+2026-11-28T15:17:52.668,,asr_rejected,rejected,low_logprob,restaurant,cpp,Thank you. I will go to the bar to get your order.,I've got three.,,1.74,2.69,1.544,-1.313,0.000,20.60
+2026-11-28T15:17:54.979,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,1.14,0.00,0.000,,,22.91
+2026-11-28T15:17:59.421,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,1.17,0.00,0.000,,,27.35
+2026-11-28T15:18:06.648,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,1.20,0.00,0.000,,,34.58
+2026-11-28T15:18:06.652,,robot_prompt_unanswered,unanswered,,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,,,,,,
+2026-11-28T15:18:16.954,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Hello Barman. Please place the first item in front of my gripper, and the remaining items on my tray. When I ask if the tray is ready, please say yes robot, or no robot.",,,,,,,,
+2026-11-28T15:18:31.514,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,The first customer ordered Milk and Soda. Please place Milk in front of my gripper.,,,1.23,0.00,0.000,,,9.39
+2026-11-28T15:18:32.685,,asr_rejected,rejected,low_logprob,restaurant,cpp,The first customer ordered Milk and Soda. Please place Milk in front of my gripper.,it's a great deal,,1.58,2.84,1.797,-1.777,0.000,10.56
+2026-11-28T15:18:36.529,,robot_prompt_unanswered,unanswered,,restaurant,cpp,The first customer ordered Milk and Soda. Please place Milk in front of my gripper.,,,,,,,,
+2026-11-28T15:18:41.352,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. Please place Soda on the tray in front of me.,,,0.78,0.00,0.000,,,1.23
+2026-11-28T15:18:45.130,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. Please place Soda on the tray in front of me.,,,1.80,0.00,0.000,,,5.01
+2026-11-28T15:18:45.632,4,asr_accepted,accepted,ok,restaurant,cpp,Thank you. Please place Soda on the tray in front of me.,"Release, release.","Release,",1.47,2.80,1.907,-0.348,0.000,5.51
+2026-11-28T15:18:55.917,5,asr_accepted,accepted,ok,restaurant,cpp,"Is Soda placed on my tray? Please say yes robot, or no robot.","Yes, robot.","Yes, robot.",2.76,2.85,1.031,-0.232,0.000,6.05
+2026-11-28T15:19:14.614,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will deliver the order to the customer.,,,1.14,0.00,0.000,,,15.25
+2026-11-28T15:19:21.752,,robot_prompt_unanswered,unanswered,,restaurant,cpp,Thank you. I will deliver the order to the customer.,,,,,,,,
+2026-11-28T15:19:28.998,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Hello, here is your order.",Whatever you want to do with that.,,1.56,2.88,1.848,-1.384,0.000,4.89
+2026-11-28T15:19:29.606,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Hello, here is your order.",,,,,,,,
+2026-11-28T15:19:36.005,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"For Milk, please hold your hand under my gripper. Releasing on one, two, three.",,,0.78,0.00,0.000,,,1.22
+2026-11-28T15:19:37.052,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"For Milk, please hold your hand under my gripper. Releasing on one, two, three.",,,,,,,,
+2026-11-28T15:19:44.952,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"For Soda, please take it from my tray.",,,,,,,,
+2026-11-28T15:19:46.819,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Enjoy your order, thank you.",Amen.,,1.65,2.77,1.676,-1.676,0.000,1.87
+2026-11-28T15:20:06.751,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"Enjoy your order, thank you.",,,1.47,0.00,0.000,,,19.76
+2026-11-28T15:20:06.952,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Enjoy your order, thank you.",,,,,,,,
+2026-11-28T15:20:11.354,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If anyone else would like to order, please wave your hand.",,,,,,,,
+2026-11-28T15:20:23.926,,asr_rejected,rejected,low_logprob,restaurant,cpp,"I see you, I am coming.",Fun.,,2.25,2.72,1.210,-5.668,0.000,10.48
+2026-11-28T15:20:27.252,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"I see you, I am coming.",,,,,,,,
+2026-11-28T15:20:37.530,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"Hello, welcome! May I take your order? Please say your items, separated by and. example, i order your order 1 and your order 2",,,1.11,0.00,0.000,,,1.56
+2026-11-28T15:20:43.122,6,asr_accepted,accepted,ok,restaurant,cpp,"Hello, welcome! May I take your order? Please say your items, separated by and. example, i order your order 1 and your order 2",I want to order pizza and cola.,I want to order pizza and cola.,2.91,2.85,0.978,-0.055,0.000,7.15
+2026-11-28T15:20:51.209,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"Your order is Pizza and Cola. Is that correct? Please say yes robot, or no robot.",,,1.65,0.00,0.000,,,2.08
+2026-11-28T15:20:59.554,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Your order is Pizza and Cola. Is that correct? Please say yes robot, or no robot.",,,,,,,,
+2026-11-28T15:21:10.262,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Your order is Pizza and Cola. Is that correct? Please say yes robot, or no robot.",yes robot,,1.48,2.76,1.858,-1.078,0.000,5.19
+2026-11-28T15:21:15.453,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Your order is Pizza and Cola. Is that correct? Please say yes robot, or no robot.",,,,,,,,
+2026-11-28T15:21:26.302,7,asr_accepted,accepted,ok,restaurant,cpp,"Your order is Pizza and Cola. Is that correct? Please say yes robot, or no robot.","yes, or what?","yes, or what?",1.62,2.90,1.788,-1.016,0.000,5.31
+2026-11-28T15:21:36.054,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,1.80,0.00,0.000,,,6.74
+2026-11-28T15:21:52.152,,robot_prompt_unanswered,unanswered,,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,,,,,,
+2026-11-28T15:22:07.908,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,The second customer ordered Pizza and Cola. Please place Pizza in front of my gripper.,,,1.14,0.00,0.000,,,10.12
+2026-11-28T15:22:09.259,,robot_prompt_unanswered,unanswered,,restaurant,cpp,The second customer ordered Pizza and Cola. Please place Pizza in front of my gripper.,,,,,,,,
+2026-11-28T15:22:18.354,,robot_prompt_unanswered,unanswered,,restaurant,cpp,Thank you. Please place Cola on the tray in front of me.,,,,,,,,
+2026-11-28T15:22:29.218,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Is Cola placed on my tray? Please say yes robot, or no robot.","Oh, God.",,1.41,2.79,1.982,-1.656,0.000,6.12
+2026-11-28T15:22:32.018,8,asr_accepted,accepted,ok,restaurant,cpp,"Is Cola placed on my tray? Please say yes robot, or no robot.","Yes, robot","Yes, robot",1.83,2.79,1.525,-0.337,0.000,8.92
+2026-11-28T15:22:39.678,,asr_rejected,rejected,low_logprob,restaurant,cpp,Thank you. I will deliver the order to the customer.,Amen.,,1.05,2.70,2.568,-2.129,0.000,4.19
+2026-11-28T15:22:42.488,,asr_rejected,rejected,low_logprob,restaurant,cpp,Thank you. I will deliver the order to the customer.,Keep going.,,1.48,2.80,1.886,-2.754,0.000,7.00
+2026-11-28T15:22:49.753,,robot_prompt_unanswered,unanswered,,restaurant,cpp,Thank you. I will deliver the order to the customer.,,,,,,,,
+2026-11-28T15:22:56.530,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"Hello, here is your order.",,,1.17,0.00,0.000,,,4.46
+2026-11-28T15:22:58.693,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Hello, here is your order.",,,,,,,,
+2026-11-28T15:23:06.052,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"For Pizza, please hold your hand under my gripper. Releasing on one, two, three.",,,,,,,,
+2026-11-28T15:23:14.055,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"For Cola, please take it from my tray.",,,,,,,,
+2026-11-28T15:23:33.652,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Enjoy your order, thank you.",,,,,,,,
+2026-11-28T15:23:40.022,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.38,0.00,0.000,,,4.47
+2026-11-28T15:23:48.212,,asr_rejected,rejected,low_logprob,restaurant,cpp,Restaurant task complete.,I'll bring you on the water.,,1.52,2.88,1.896,-1.816,0.000,12.66
+2026-11-28T15:23:55.018,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,19.47
+2026-11-28T15:24:06.206,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.20,0.00,0.000,,,30.66
+2026-11-28T15:24:09.086,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.65,0.00,0.000,,,33.54
+2026-11-28T15:24:10.706,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,35.16
+2026-11-28T15:24:30.932,,asr_rejected,rejected,low_logprob,restaurant,cpp,Restaurant task complete.,Ohh.,,1.04,2.69,2.593,-4.141,0.000,55.38
+2026-11-28T15:24:33.493,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,57.94
+2026-11-28T15:24:36.615,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,61.07
+2026-11-28T15:24:44.511,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.17,0.00,0.000,,,68.96
+2026-11-28T15:24:49.644,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,74.09
+2026-11-28T15:24:56.758,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.26,0.00,0.000,,,81.21
+2026-11-28T15:25:23.489,,asr_rejected,rejected,low_logprob,restaurant,cpp,Restaurant task complete.,Ugh.,,0.76,3.97,5.224,-1.590,0.000,107.94
+2026-11-28T15:25:25.330,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.23,0.00,0.000,,,109.78
+2026-11-28T15:25:26.649,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.29,0.00,0.000,,,111.10
+2026-11-28T15:25:27.647,9,asr_accepted,accepted,ok,restaurant,cpp,Restaurant task complete.,Woo. Woo.,Woo.,0.88,4.15,4.740,-1.849,0.000,112.10
+2026-11-28T15:25:30.641,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,115.09
+2026-11-28T15:25:33.072,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.26,0.00,0.000,,,117.52
+2026-11-28T15:25:33.664,,asr_rejected,rejected,low_logprob,restaurant,cpp,Restaurant task complete.,Pfff.,,0.78,4.03,5.170,-1.859,0.000,118.11
+2026-11-28T15:25:35.293,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.17,0.00,0.000,,,119.74
+2026-11-28T15:25:37.635,,asr_rejected,rejected,low_logprob,restaurant,cpp,Restaurant task complete.,While...,,1.32,3.96,3.003,-3.900,0.000,122.09
+2026-11-28T15:25:38.173,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.17,0.00,0.000,,,122.62
+2026-11-28T15:25:51.346,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,135.80
+2026-11-28T15:29:10.096,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,334.55
+2026-11-28T15:29:17.295,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.17,0.00,0.000,,,341.75
+2026-11-28T15:29:18.854,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,343.30
+2026-11-28T15:29:25.184,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,349.63
+2026-11-28T15:29:32.285,,asr_rejected,rejected,low_logprob,restaurant,cpp,Restaurant task complete.,I'm sorry I didn't see that.,,2.43,4.15,1.706,-1.715,0.000,356.74
+2026-11-28T15:29:39.599,,asr_rejected,rejected,low_logprob,restaurant,cpp,Restaurant task complete.,this is the small space,,3.18,4.20,1.320,-2.626,0.000,364.05
+2026-11-28T15:29:41.204,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,365.65
+2026-11-28T15:29:43.488,,asr_rejected,rejected,low_logprob,restaurant,cpp,Restaurant task complete.,and,,1.95,3.88,1.988,-3.907,0.000,367.94
+2026-11-28T15:29:45.132,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,369.58
+2026-11-28T15:29:46.182,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,370.63
+2026-11-28T15:30:00.670,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.20,0.00,0.000,,,385.12
+2026-11-28T15:30:06.820,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.17,0.00,0.000,,,391.27
+2026-11-28T15:30:21.968,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,406.42
+2026-11-28T15:30:23.288,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.14,0.00,0.000,,,407.74
+2026-11-28T15:30:25.748,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Restaurant task complete.,,,1.17,0.00,0.000,,,410.20
+2026-11-28T15:30:45.014,,dropped_silero_vad,dropped,silero_non_speech,restaurant,cpp,Restaurant task complete.,,,1.44,0.00,0.000,,,429.46

@@ -1,0 +1,14 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T20:03:49.891,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Nice to meet you.,,1.23,1.60,1.301,-1.039,0.000,4.44
+2026-11-26T20:03:53.030,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,It's a little too big.,,0.82,1.26,1.528,-2.630,0.000,7.58
+2026-11-26T20:03:56.653,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,So that's it.,,1.21,1.22,1.008,-2.188,0.000,11.20
+2026-11-26T20:03:59.300,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Sorry.,,0.68,1.17,1.709,-3.145,0.000,13.85
+2026-11-26T20:04:01.499,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Bye.,,1.25,1.40,1.113,-2.035,0.000,16.05
+2026-11-26T20:04:04.459,,dropped_silero_vad,dropped,silero_non_speech,receptionist,cpp,I am going to the door.,,,2.37,0.00,0.000,,,19.00
+2026-11-26T20:04:05.965,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.32,0.00,0.000,,,20.51
+2026-11-26T20:04:08.515,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.87,0.00,0.000,,,23.06
+2026-11-26T20:04:08.936,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,23.48
+2026-11-26T20:04:09.387,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,23.93
+2026-11-26T20:04:10.757,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,The camera is still right now.,,1.58,2.98,1.888,-2.274,0.000,25.30
+2026-11-26T20:04:13.730,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,A few years.,,1.18,2.96,2.519,-1.795,0.000,28.28
+2026-11-26T20:04:17.625,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,"OH, I'm gonna do it.",,3.49,3.25,0.932,-2.907,0.000,32.17

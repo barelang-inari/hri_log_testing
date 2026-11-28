@@ -1,0 +1,39 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-28T00:33:55.516,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,i cant see you! please stand in front of me!,,,,,,,,
+2026-11-28T00:34:06.336,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",for food,,1.83,3.24,1.772,-4.771,0.000,5.99
+2026-11-28T00:34:10.145,,asr_rejected,rejected,empty_whisper,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,4.08,3.41,0.835,,,9.80
+2026-11-28T00:34:14.090,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!","Listen to me, I'll let you go",,2.52,3.31,1.312,-1.777,0.000,13.75
+2026-11-28T00:34:17.321,1,asr_accepted,accepted,ok,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",How about follow me?,How about follow me?,1.68,3.22,1.921,-0.187,0.000,16.98
+2026-11-28T00:34:24.387,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,1.17,0.00,0.000,,,1.66
+2026-11-28T00:34:25.817,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,,,,,,
+2026-11-28T00:34:30.749,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.93,0.00,0.000,,,1.37
+2026-11-28T00:34:32.416,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-28T00:34:39.016,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-28T00:34:44.816,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-28T00:34:48.016,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,,,,,,
+2026-11-28T00:34:53.317,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,I see you. Resuming follow.,,,,,,,,
+2026-11-28T00:34:59.917,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-28T00:35:01.684,,dropped_tts_mute,dropped,tts_echo_or_muted,help_me_carry,cpp,Please say this is the location if you already in the location.,I did it.,I did it.,1.47,2.90,1.976,-0.693,0.000,1.77
+2026-11-28T00:35:06.516,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-28T00:35:11.463,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.93,0.00,0.000,,,1.37
+2026-11-28T00:35:16.317,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-28T00:35:19.516,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,,,,,,
+2026-11-28T00:35:24.916,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,I see you. Resuming follow.,,,,,,,,
+2026-11-28T00:35:28.516,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-28T00:36:05.616,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.14,0.00,0.000,,,33.99
+2026-11-28T00:36:08.076,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.17,0.00,0.000,,,36.45
+2026-11-28T00:36:10.448,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.41,0.00,0.000,,,38.82
+2026-11-28T00:36:22.598,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.14,0.00,0.000,,,50.97
+2026-11-28T00:36:37.508,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.14,0.00,0.000,,,65.88
+2026-11-28T00:36:46.416,2,asr_accepted,accepted,ok,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,I'm a person.,I'm a person.,1.21,2.71,2.247,-1.023,0.000,74.79
+2026-11-28T00:36:48.458,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.23,0.00,0.000,,,76.83
+2026-11-28T00:36:54.193,3,asr_accepted,accepted,ok,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,Yay!,Yay!,1.93,2.75,1.425,-0.833,0.000,82.56
+2026-11-28T00:36:56.841,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,me.,,0.72,2.64,3.684,-3.784,0.000,85.21
+2026-11-28T00:37:08.678,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.14,0.00,0.000,,,97.05
+2026-11-28T00:37:11.469,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.14,0.00,0.000,,,99.84
+2026-11-28T00:37:13.031,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.20,0.00,0.000,,,101.40
+2026-11-28T00:37:21.699,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.47,0.00,0.000,,,110.07
+2026-11-28T00:37:23.589,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.71,0.00,0.000,,,111.96
+2026-11-28T00:37:26.289,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.20,0.00,0.000,,,114.66
+2026-11-28T00:37:32.049,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.14,0.00,0.000,,,120.42
+2026-11-28T00:37:35.319,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,1.20,0.00,0.000,,,123.69

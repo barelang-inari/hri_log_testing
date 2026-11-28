@@ -1,0 +1,18 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T20:05:59.617,,dropped_silero_vad,dropped,silero_non_speech,receptionist,cpp,I am going to the door.,,,1.53,0.00,0.000,,,2.32
+2026-11-26T20:06:01.348,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.20,0.00,0.000,,,4.05
+2026-11-26T20:06:02.068,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.99,0.00,0.000,,,4.77
+2026-11-26T20:06:02.608,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.90,0.00,0.000,,,5.31
+2026-11-26T20:06:04.019,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.80,0.00,0.000,,,6.72
+2026-11-26T20:06:06.119,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.99,0.00,0.000,,,8.82
+2026-11-26T20:06:09.750,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,12.46
+2026-11-26T20:06:10.319,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,13.03
+2026-11-26T20:06:11.523,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Bye.,,1.32,3.11,2.352,-2.436,0.000,14.23
+2026-11-26T20:06:14.805,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,We'll be right back.,,1.20,3.10,2.583,-0.981,0.000,17.51
+2026-11-26T20:06:15.090,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.99,0.00,0.000,,,17.80
+2026-11-26T20:06:17.828,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,So,,0.81,3.01,3.704,-4.283,0.000,20.53
+2026-11-26T20:06:22.733,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Looking good.,,2.67,3.03,1.137,-3.724,0.000,25.44
+2026-11-26T20:06:26.583,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-26T20:06:29.196,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",Amen.,,1.45,3.03,2.087,-3.055,0.000,2.61
+2026-11-26T20:06:29.778,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-26T20:06:35.762,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,0.78,0.00,0.000,,,1.58

@@ -1,0 +1,9 @@
+========================================================================
+Trial       : 067
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T00:59:51
+TXT Log     : /home/cyan/athome_hri_logs/trial_067_receptionist_20261127_005951.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_067_receptionist_20261127_005951.csv
+========================================================================
+[00:59:53.877] [ROBOT] I am going to the door.

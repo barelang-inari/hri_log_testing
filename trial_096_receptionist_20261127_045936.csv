@@ -1,0 +1,20 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T04:59:40.923,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,4.51
+2026-11-27T04:59:41.610,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T04:59:42.852,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,"Damn, go be nice.",,1.29,2.79,2.163,-2.157,0.000,1.24
+2026-11-27T04:59:46.803,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.23,0.00,0.000,,,3.47
+2026-11-27T04:59:48.417,1,asr_accepted,accepted,ok,receptionist,cpp,I am going to the door.,Yeah.,Yeah.,1.14,2.66,2.333,-0.335,0.000,5.08
+2026-11-27T04:59:49.562,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,6.23
+2026-11-27T04:59:52.112,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.26,0.00,0.000,,,8.78
+2026-11-27T05:00:00.204,,dropped_tts_mute,dropped,tts_echo_or_muted,receptionist,cpp,Please stand in front of me.,Parrito. ¿Eh?,Parrito. ¿Eh?,1.80,2.92,1.624,-0.656,0.000,0.37
+2026-11-27T05:00:01.681,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.08,0.00,0.000,,,1.84
+2026-11-27T05:00:05.670,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please stand in front of me.,Looks like a scene.,,1.53,2.87,1.877,-2.642,0.000,5.83
+2026-11-27T05:00:05.710,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-27T05:00:08.501,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please stand in front of me.,Deep Pahri Joe,,1.54,2.82,1.836,-2.591,0.000,0.74
+2026-11-27T05:00:15.505,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please stand in front of me.,I think I'm gonna take more like this,,2.22,3.01,1.357,-2.315,0.000,7.74
+2026-11-27T05:00:18.509,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.02,0.00,0.000,,,10.75
+2026-11-27T05:00:18.999,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please stand in front of me.,LAUGHTER,,1.58,2.82,1.784,-1.202,0.000,11.24
+2026-11-27T05:00:21.666,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-27T05:00:21.743,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",LOL,,1.74,2.74,1.573,-5.503,0.000,0.08
+2026-11-27T05:00:24.910,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T05:00:32.248,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.02,0.00,0.000,,,3.33

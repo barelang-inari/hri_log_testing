@@ -1,0 +1,16 @@
+========================================================================
+Trial       : 014
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T17:06:08
+TXT Log     : /home/cyan/athome_hri_logs/trial_014_help_me_carry_20261126_170608.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_014_help_me_carry_20261126_170608.csv
+========================================================================
+[17:06:27.500] [USER:ACCEPTED] Robot, follow me. (audio=1.47s | lat=2.88s | rtf=1.953 | logp=-0.374 | nosp=0.000)
+[17:06:38.410] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=6 | peak=-14.1dBFS)
+[17:06:39.070] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=8 | peak=-13.5dBFS)
+[17:06:57.907] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-18.0dBFS)
+[17:07:04.536] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-19.6dBFS)
+[17:07:08.616] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-18.5dBFS)
+[17:07:11.614] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.90s | lat=0.00s | frames=2 | peak=-19.5dBFS)
+[17:07:13.684] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-20.0dBFS)

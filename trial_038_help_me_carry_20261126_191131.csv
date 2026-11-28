@@ -1,0 +1,37 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T19:11:35.777,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,i cant see you! please stand in front of me!,,,,,,,,
+2026-11-26T19:11:45.283,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",of what followed.,,1.11,2.73,2.462,-1.037,0.000,4.65
+2026-11-26T19:11:47.464,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,1.05,0.00,0.000,,,6.83
+2026-11-26T19:11:48.244,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,0.87,0.00,0.000,,,7.61
+2026-11-26T19:11:48.934,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,0.99,0.00,0.000,,,8.30
+2026-11-26T19:11:53.323,1,asr_accepted,accepted,ok,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!","Robot, follow me.","Robot, follow me.",1.47,2.61,1.771,-0.446,0.000,12.69
+2026-11-26T19:12:01.472,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,0.84,0.00,0.000,,,2.79
+2026-11-26T19:12:01.776,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,,,,,,
+2026-11-26T19:12:07.321,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,1.08,0.00,0.000,,,1.98
+2026-11-26T19:12:08.376,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-26T19:12:14.976,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-26T19:12:23.398,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.87,0.00,0.000,,,4.87
+2026-11-26T19:12:24.629,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.84,0.00,0.000,,,6.10
+2026-11-26T19:12:24.681,2,asr_accepted,accepted,ok,help_me_carry,cpp,Please say this is the location if you already in the location.,This is the location.,This is the location.,2.01,2.74,1.363,-0.123,0.000,6.15
+2026-11-26T19:12:30.689,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,We have arrived. Stepping back to find you and the bag.,,,,,,,,
+2026-11-26T19:12:33.477,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please point to the bag you want me to carry.,,,,,,,,
+2026-11-26T19:12:35.776,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Which bag should I take?,,,,,,,,
+2026-11-26T19:12:51.444,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I already know which bag you are pointing to. You are pointing to the bag on your right side.,,,0.87,0.00,0.000,,,10.42
+2026-11-26T19:13:01.313,3,asr_accepted,accepted,ok,help_me_carry,cpp,I already know which bag you are pointing to. You are pointing to the bag on your right side.,Peace. Peace. Peace.,Peace.,4.16,2.85,0.683,-1.478,0.000,20.29
+2026-11-26T19:13:05.662,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I already know which bag you are pointing to. You are pointing to the bag on your right side.,,,1.32,0.00,0.000,,,24.64
+2026-11-26T19:13:05.830,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,I already know which bag you are pointing to. You are pointing to the bag on your right side.,This is a place where,,0.94,2.73,2.900,-2.939,0.000,24.81
+2026-11-26T19:13:06.772,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I already know which bag you are pointing to. You are pointing to the bag on your right side.,,,0.84,0.00,0.000,,,25.75
+2026-11-26T19:13:31.129,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,1.02,0.00,0.000,,,2.58
+2026-11-26T19:13:32.299,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,1.56,0.00,0.000,,,3.75
+2026-11-26T19:13:41.215,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,1.20,0.00,0.000,,,12.67
+2026-11-26T19:13:46.705,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,0.87,0.00,0.000,,,18.16
+2026-11-26T19:13:47.514,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,1.14,0.00,0.000,,,18.97
+2026-11-26T19:14:20.930,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,0.84,0.00,0.000,,,52.38
+2026-11-26T19:14:21.440,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,0.87,0.00,0.000,,,52.89
+2026-11-26T19:14:23.483,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,0.87,0.00,0.000,,,54.94
+2026-11-26T19:14:31.191,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,0.96,0.00,0.000,,,62.64
+2026-11-26T19:14:47.629,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,I have the bag. I am returning to the starting point.,,,,,,,,
+2026-11-26T19:15:02.154,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,I have returned to the starting point. I will put down the bag now.,Game on.,,0.56,2.67,4.798,-3.391,0.000,10.49
+2026-11-26T19:15:02.162,,dropped_silero_vad,dropped,silero_non_speech,help_me_carry,cpp,I have returned to the starting point. I will put down the bag now.,,,1.47,0.00,0.000,,,10.50
+2026-11-26T19:15:04.257,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,I have returned to the starting point. I will put down the bag now.,,,,,,,,
+2026-11-26T19:15:21.523,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I have placed the bag down. Task completed.,,,0.84,0.00,0.000,,,13.88

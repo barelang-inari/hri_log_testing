@@ -1,0 +1,80 @@
+========================================================================
+Trial       : 070
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T01:46:56
+TXT Log     : /home/cyan/athome_hri_logs/trial_070_receptionist_20261127_014656.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_070_receptionist_20261127_014656.csv
+========================================================================
+[01:46:56.994] [ROBOT] I am going to the door.
+[01:47:21.971] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-13.7dBFS | delay=24.98s)
+[01:47:45.322] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[01:47:48.514] [TTS_DONE]
+[01:47:48.605] [ROBOT] What is your name? Please say: my name is, then your name.
+[01:47:52.868] [TTS_DONE]
+[01:47:58.094] [USER:ACCEPTED] My name is Andre. (audio=1.64s | lat=2.99s | rtf=1.816 | logp=-0.184 | nosp=0.000 | delay=5.23s)
+[01:47:58.205] [ROBOT] Nice to meet you, Andre. What is your interest? Please say: my interest is, then your interest.
+[01:48:04.910] [TTS_DONE]
+[01:48:12.965] [USER:ACCEPTED] my interest is futsal (audio=4.74s | lat=2.85s | rtf=0.602 | logp=-0.710 | nosp=0.000 | delay=8.05s)
+[01:48:13.107] [ROBOT] Andre, your interest is Futsal. Is that correct? Please say yes, correct, or no, wrong.
+[01:48:19.687] [TTS_DONE]
+[01:48:21.448] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=3 | peak=-12.1dBFS | delay=1.76s)
+[01:48:31.707] [ROBOT] Please say yes, correct, or no, wrong.
+[01:48:34.795] [TTS_DONE]
+[01:48:39.680] [USER:ACCEPTED] Yes, correct. (audio=1.48s | lat=2.84s | rtf=1.911 | logp=-0.136 | nosp=0.000 | delay=4.89s)
+[01:48:39.805] [ROBOT] Please follow me to the beverage area.
+[01:48:42.283] [TTS_DONE]
+[01:49:01.305] [ROBOT] This is the beverage area. Please stand on my left.
+[01:49:04.505] [TTS_DONE]
+[01:49:10.140] [ROBOT] What is your favorite drink? Please say: my favorite drink is, then the drink.
+[01:49:15.182] [TTS_DONE]
+[01:49:21.169] [USER:ACCEPTED] My favorite drink is soda. (audio=2.54s | lat=2.86s | rtf=1.126 | logp=-0.271 | nosp=0.000 | delay=5.99s)
+[01:49:21.305] [ROBOT] Your favorite drink is Soda. Is that correct? Please say yes, correct, or no, wrong.
+[01:49:27.349] [TTS_DONE]
+[01:49:32.636] [USER:ACCEPTED] Yes, correct. (audio=1.61s | lat=2.84s | rtf=1.761 | logp=-0.076 | nosp=0.000 | delay=5.29s)
+[01:49:32.806] [ROBOT] Your Soda is on the right of the table.
+[01:49:35.282] [TTS_DONE]
+[01:49:35.305] [ROBOT] Please follow me to the living room. A guest is waiting there.
+[01:49:38.866] [TTS_DONE]
+[01:50:02.033] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-19.9dBFS | delay=23.17s)
+[01:50:15.032] [ROBOT] Please sit on the seat I am pointing at.
+[01:50:17.584] [TTS_DONE]
+[01:50:21.905] [ROBOT] I am going to the door.
+[01:50:23.555] [TTS_DONE]
+[01:50:43.159] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=19.60s)
+[01:50:46.018] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[01:50:49.204] [TTS_DONE]
+[01:50:49.205] [ROBOT] What is your name? Please say: my name is, then your name.
+[01:50:53.173] [TTS_DONE]
+[01:50:58.632] [USER:ACCEPTED] My name is Iqbal (audio=1.96s | lat=2.95s | rtf=1.503 | logp=-0.060 | nosp=0.000 | delay=5.46s)
+[01:50:58.805] [ROBOT] Nice to meet you, Iqbal. What is your interest? Please say: my interest is, then your interest.
+[01:51:05.432] [TTS_DONE]
+[01:51:11.119] [USER:ACCEPTED] My interest is robotics. (audio=2.37s | lat=2.87s | rtf=1.211 | logp=-0.164 | nosp=0.000 | delay=5.69s)
+[01:51:11.305] [ROBOT] Iqbal, your interest is Robotics. Is that correct? Please say yes, correct, or no, wrong.
+[01:51:18.164] [TTS_DONE]
+[01:51:22.615] [USER:ACCEPTED] Correct. (audio=0.98s | lat=2.82s | rtf=2.868 | logp=-0.019 | nosp=0.000 | delay=4.45s)
+[01:51:22.805] [ROBOT] Please follow me to the beverage area.
+[01:51:25.289] [TTS_DONE]
+[01:51:46.408] [ROBOT] This is the beverage area. Please stand on my left.
+[01:51:49.578] [TTS_DONE]
+[01:51:55.246] [ROBOT] What is your favorite drink? Please say: my favorite drink is, then the drink.
+[01:52:00.058] [TTS_DONE]
+[01:52:06.068] [USER:ACCEPTED] My favorite drink is milk. (audio=2.23s | lat=2.83s | rtf=1.266 | logp=-0.078 | nosp=0.000 | delay=6.01s)
+[01:52:06.205] [ROBOT] Your favorite drink is Milk. Is that correct? Please say yes, correct, or no, wrong.
+[01:52:12.452] [TTS_DONE]
+[01:52:17.070] [USER:ACCEPTED] Yes, correct. (audio=1.29s | lat=2.89s | rtf=2.239 | logp=-0.065 | nosp=0.000 | delay=4.62s)
+[01:52:17.205] [ROBOT] Your Milk is on the left of the table.
+[01:52:19.498] [TTS_DONE]
+[01:52:19.505] [ROBOT] Please follow me to the living room. The first guest is Andre. He is male, wearing a black shirt and gray pants, with brown hair.
+[01:52:27.481] [TTS_DONE]
+[01:52:43.937] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.6dBFS | delay=16.46s)
+[01:52:57.187] [STT:REJECTED] Did you see who he is? (reason=low_logprob | raw="Did you see who he is?" | audio=1.44s | lat=2.98s | rtf=2.067 | logp=-1.435 | nosp=0.000 | delay=29.71s)
+[01:53:07.997] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-15.9dBFS | delay=40.52s)
+[01:53:09.039] [STT:REJECTED] Cursi duulia. (reason=low_logprob | raw="Cursi duulia." | audio=1.13s | lat=3.04s | rtf=2.686 | logp=-1.353 | nosp=0.000 | delay=41.56s)
+[01:53:24.522] [ROBOT] Please sit on the seat I am pointing at.
+[01:53:27.058] [TTS_DONE]
+[01:53:32.207] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-21.4dBFS | delay=5.15s)
+[01:53:32.867] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.6dBFS | delay=5.81s)
+[01:53:35.808] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=4 | peak=-18.9dBFS | delay=8.75s)
+[01:54:04.007] [ROBOT] Andre, this is Iqbal. Iqbal's favorite drink is Milk, and interest is Robotics.
+[01:54:09.645] [TTS_DONE]

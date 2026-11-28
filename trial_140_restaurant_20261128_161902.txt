@@ -1,0 +1,33 @@
+========================================================================
+Trial       : 140
+Task        : restaurant
+STT Backend : cpp
+Start Time  : 2026-11-28T16:19:02
+TXT Log     : /home/cyan/athome_hri_logs/trial_140_restaurant_20261128_161902.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_140_restaurant_20261128_161902.csv
+========================================================================
+[16:19:15.394] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.07s | lat=0.00s)
+[16:19:18.304] [ROBOT] If you would like to order, please wave your hand.
+[16:19:21.484] [TTS_DONE]
+[16:19:23.304] [ROBOT] If you would like to order, please wave your hand.
+[16:19:26.433] [TTS_DONE]
+[16:19:28.404] [ROBOT] If you would like to order, please wave your hand.
+[16:19:31.526] [TTS_DONE]
+[16:19:33.322] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-17.2dBFS | delay=1.80s)
+[16:19:33.504] [ROBOT] If you would like to order, please wave your hand.
+[16:19:36.630] [TTS_DONE]
+[16:19:38.504] [ROBOT] If you would like to order, please wave your hand.
+[16:19:41.625] [TTS_DONE]
+[16:19:43.604] [ROBOT] If you would like to order, please wave your hand.
+[16:19:46.744] [TTS_DONE]
+[16:19:48.334] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.14s | lat=0.00s | delay=1.59s)
+[16:19:48.605] [ROBOT] If you would like to order, please wave your hand.
+[16:19:51.735] [TTS_DONE]
+[16:19:53.704] [ROBOT] If you would like to order, please wave your hand.
+[16:19:56.812] [TTS_DONE]
+[16:19:58.705] [ROBOT] If you would like to order, please wave your hand.
+[16:20:01.846] [TTS_DONE]
+[16:20:03.804] [ROBOT] If you would like to order, please wave your hand.
+[16:20:06.925] [TTS_DONE]
+[16:20:08.119] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.75s | lat=0.00s | frames=2 | peak=-18.4dBFS | delay=1.19s)
+[16:20:08.905] [ROBOT] If you would like to order, please wave your hand.

@@ -1,0 +1,15 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-28T16:19:15.394,,dropped_silero_vad,dropped,silero_non_speech,restaurant,cpp,,,,2.07,0.00,0.000,,,
+2026-11-28T16:19:23.304,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:19:28.404,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:19:33.322,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"If you would like to order, please wave your hand.",,,1.17,0.00,0.000,,,1.80
+2026-11-28T16:19:33.504,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:19:38.504,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:19:43.604,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:19:48.334,,dropped_silero_vad,dropped,silero_non_speech,restaurant,cpp,"If you would like to order, please wave your hand.",,,1.14,0.00,0.000,,,1.59
+2026-11-28T16:19:48.605,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:19:53.704,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:19:58.705,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:20:03.804,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:20:08.119,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"If you would like to order, please wave your hand.",,,0.75,0.00,0.000,,,1.19
+2026-11-28T16:20:08.905,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,

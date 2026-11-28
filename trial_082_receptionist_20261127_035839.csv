@@ -1,0 +1,18 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T03:58:50.685,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.20,0.00,0.000,,,7.46
+2026-11-27T03:59:28.739,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T03:59:32.262,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.29,0.00,0.000,,,1.80
+2026-11-27T03:59:43.408,1,asr_accepted,accepted,ok,receptionist,cpp,I am going to the door.,Speed disini ya,Speed disini ya,1.32,3.03,2.292,-0.745,0.000,12.95
+2026-11-27T03:59:44.890,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.08,0.00,0.000,,,14.43
+2026-11-27T03:59:57.932,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,"Boy, I came three times.",,2.12,2.98,1.404,-2.458,0.000,27.47
+2026-11-27T04:00:01.688,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.08,0.00,0.000,,,31.23
+2026-11-27T04:00:06.238,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T04:00:11.289,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,0.60,0.00,0.000,,,1.03
+2026-11-27T04:00:14.769,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.59,0.00,0.000,,,4.52
+2026-11-27T04:00:15.487,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.05,0.00,0.000,,,5.23
+2026-11-27T04:00:16.808,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.05,0.00,0.000,,,6.55
+2026-11-27T04:00:20.344,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please say: my name is, then your name.",Castor.,,1.23,2.75,2.236,-3.460,0.000,10.09
+2026-11-27T04:00:22.338,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T04:00:23.765,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please say: my name is, then your name.",that's it.,,3.63,2.89,0.796,-2.374,0.000,1.43
+2026-11-27T04:00:27.667,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,0.87,0.00,0.000,,,1.30
+2026-11-27T04:00:33.670,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please say: my name is, then your name.",And then we just gave it to $0.7 million.,,2.52,3.02,1.198,-1.548,0.000,7.30

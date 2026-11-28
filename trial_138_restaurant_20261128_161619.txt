@@ -1,0 +1,17 @@
+========================================================================
+Trial       : 138
+Task        : restaurant
+STT Backend : cpp
+Start Time  : 2026-11-28T16:16:19
+TXT Log     : /home/cyan/athome_hri_logs/trial_138_restaurant_20261128_161619.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_138_restaurant_20261128_161619.csv
+========================================================================
+[16:16:34.986] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-16.2dBFS)
+[16:16:35.400] [ROBOT] If you would like to order, please wave your hand.
+[16:16:38.593] [TTS_DONE]
+[16:16:40.399] [ROBOT] If you would like to order, please wave your hand.
+[16:16:43.540] [TTS_DONE]
+[16:16:45.399] [ROBOT] If you would like to order, please wave your hand.
+[16:16:48.533] [TTS_DONE]
+[16:16:50.401] [ROBOT] If you would like to order, please wave your hand.
+[16:16:53.567] [TTS_DONE]

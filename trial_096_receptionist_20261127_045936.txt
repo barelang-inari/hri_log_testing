@@ -1,0 +1,34 @@
+========================================================================
+Trial       : 096
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T04:59:36
+TXT Log     : /home/cyan/athome_hri_logs/trial_096_receptionist_20261127_045936.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_096_receptionist_20261127_045936.csv
+========================================================================
+[04:59:36.414] [ROBOT] I am going to the door.
+[04:59:40.923] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-19.9dBFS | delay=4.51s)
+[04:59:41.610] [ROBOT] I am going to the door.
+[04:59:42.852] [STT:REJECTED] Damn, go be nice. (reason=low_logprob | raw="Damn, go be nice." | audio=1.29s | lat=2.79s | rtf=2.163 | logp=-2.157 | nosp=0.000 | delay=1.24s)
+[04:59:43.335] [TTS_DONE]
+[04:59:46.803] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.23s | lat=0.00s | frames=3 | peak=-18.3dBFS | delay=3.47s)
+[04:59:48.417] [USER:ACCEPTED] Yeah. (audio=1.14s | lat=2.66s | rtf=2.333 | logp=-0.335 | nosp=0.000 | delay=5.08s)
+[04:59:49.562] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.1dBFS | delay=6.23s)
+[04:59:52.112] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.26s | lat=0.00s | frames=2 | peak=-19.8dBFS | delay=8.78s)
+[04:59:57.710] [ROBOT] Please stand in front of me.
+[04:59:59.838] [TTS_DONE]
+[05:00:00.204] [STT:DROPPED]  Parrito. ¿Eh? (reason=tts_echo_or_muted | audio=1.80s | lat=2.92s | rtf=1.624 | logp=-0.656 | nosp=0.000 | delay=0.37s)
+[05:00:01.681] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-20.1dBFS | delay=1.84s)
+[05:00:05.670] [STT:REJECTED] Looks like a scene. (reason=low_logprob | raw="Looks like a scene." | audio=1.53s | lat=2.87s | rtf=1.877 | logp=-2.642 | nosp=0.000 | delay=5.83s)
+[05:00:05.710] [ROBOT] Please stand in front of me.
+[05:00:07.764] [TTS_DONE]
+[05:00:08.501] [STT:REJECTED] Deep Pahri Joe (reason=low_logprob | raw="Deep Pahri Joe" | audio=1.54s | lat=2.82s | rtf=1.836 | logp=-2.591 | nosp=0.000 | delay=0.74s)
+[05:00:15.505] [STT:REJECTED] I think I'm gonna take more like this (reason=low_logprob | raw="I think I'm gonna take more like this" | audio=2.22s | lat=3.01s | rtf=1.357 | logp=-2.315 | nosp=0.000 | delay=7.74s)
+[05:00:18.509] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.2dBFS | delay=10.75s)
+[05:00:18.999] [STT:REJECTED] LAUGHTER (reason=low_logprob | raw="LAUGHTER" | audio=1.58s | lat=2.82s | rtf=1.784 | logp=-1.202 | nosp=0.000 | delay=11.24s)
+[05:00:21.666] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[05:00:21.743] [STT:REJECTED] LOL (reason=low_logprob | raw="LOL" | audio=1.74s | lat=2.74s | rtf=1.573 | logp=-5.503 | nosp=0.000 | delay=0.08s)
+[05:00:24.860] [TTS_DONE]
+[05:00:24.910] [ROBOT] What is your name? Please say: my name is, then your name.
+[05:00:28.913] [TTS_DONE]
+[05:00:32.248] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.6dBFS | delay=3.33s)

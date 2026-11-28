@@ -1,0 +1,23 @@
+========================================================================
+Trial       : 023
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T17:33:08
+TXT Log     : /home/cyan/athome_hri_logs/trial_023_help_me_carry_20261126_173308.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_023_help_me_carry_20261126_173308.csv
+========================================================================
+[17:33:10.126] [ROBOT] i cant see you! please stand in front of me!
+[17:33:13.184] [TTS_DONE]
+[17:33:13.226] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[17:33:18.007] [TTS_DONE]
+[17:33:19.297] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.51s | lat=0.00s | frames=2 | peak=-15.9dBFS | delay=1.29s)
+[17:33:23.651] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-18.0dBFS | delay=5.64s)
+[17:33:23.820] [USER:ACCEPTED] Robot, follow me. (audio=1.11s | lat=3.45s | rtf=3.108 | logp=-0.152 | nosp=0.000 | delay=5.81s)
+[17:33:23.826] [ROBOT] Okay, I am following you. Please walk slowly so that I can follow you from behind.
+[17:33:28.992] [TTS_DONE]
+[17:33:29.993] [ROBOT] Person following is not ready.
+[17:33:32.088] [TTS_DONE]
+[17:33:38.239] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-16.7dBFS | delay=6.15s)
+[17:33:41.396] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-18.0dBFS | delay=9.31s)
+[17:34:01.826] [STT:REJECTED] Uh, (reason=low_logprob | raw="Uh," | audio=1.86s | lat=3.36s | rtf=1.804 | logp=-3.557 | nosp=0.000 | delay=29.74s)
+[17:34:06.439] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.96s | lat=0.00s | frames=3 | peak=-17.4dBFS | delay=34.35s)

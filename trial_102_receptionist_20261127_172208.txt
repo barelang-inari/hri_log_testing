@@ -1,0 +1,27 @@
+========================================================================
+Trial       : 102
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T17:22:08
+TXT Log     : /home/cyan/athome_hri_logs/trial_102_receptionist_20261127_172208.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_102_receptionist_20261127_172208.csv
+========================================================================
+[17:22:10.825] [ROBOT] I am going to the door.
+[17:22:33.187] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-19.7dBFS | delay=22.36s)
+[17:22:36.037] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.80s | lat=0.00s | frames=4 | peak=-19.1dBFS | delay=25.21s)
+[17:22:40.918] [STT:REJECTED] and (reason=low_logprob | raw="and" | audio=1.74s | lat=2.83s | rtf=1.623 | logp=-5.035 | nosp=0.000 | delay=30.09s)
+[17:22:43.116] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-16.0dBFS | delay=32.29s)
+[17:22:43.750] [STT:REJECTED] www.feyyaz.tv (reason=low_logprob | raw="www.feyyaz.tv" | audio=2.46s | lat=2.82s | rtf=1.147 | logp=-1.874 | nosp=0.000 | delay=32.92s)
+[17:22:45.526] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[17:22:46.985] [STT:REJECTED] C'mon. (reason=low_logprob | raw="C'mon." | audio=1.26s | lat=3.23s | rtf=2.563 | logp=-2.406 | nosp=0.000 | delay=1.46s)
+[17:22:48.735] [TTS_DONE]
+[17:22:48.825] [ROBOT] What is your name? Please say: my name is, then your name.
+[17:22:52.829] [TTS_DONE]
+[17:23:00.064] [STT:REJECTED] in America (reason=low_logprob | raw="in America" | audio=2.79s | lat=4.01s | rtf=1.436 | logp=-3.854 | nosp=0.000 | delay=7.23s)
+[17:23:03.960] [STT:REJECTED] We're going to talk to something (reason=low_logprob | raw="We're going to talk to something" | audio=2.24s | lat=3.88s | rtf=1.729 | logp=-3.120 | nosp=0.000 | delay=11.13s)
+[17:23:04.925] [ROBOT] What is your name? Please say: my name is, then your name.
+[17:23:07.900] [STT:REJECTED] And (reason=low_logprob | raw="And" | audio=1.89s | lat=3.93s | rtf=2.080 | logp=-3.929 | nosp=0.000 | delay=2.98s)
+[17:23:08.952] [TTS_DONE]
+[17:23:16.925] [ROBOT] What is your name? Please say: my name is, then your name.
+[17:23:17.106] [STT:REJECTED] Take a look at the microwave. (reason=low_logprob | raw="Take a look at the microwave." | audio=2.55s | lat=3.80s | rtf=1.490 | logp=-1.902 | nosp=0.000 | delay=0.18s)
+[17:23:20.944] [TTS_DONE]

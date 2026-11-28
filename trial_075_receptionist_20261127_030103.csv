@@ -1,0 +1,11 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T03:01:09.745,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.17,0.00,0.000,,,5.45
+2026-11-27T03:01:13.674,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.17,0.00,0.000,,,9.38
+2026-11-27T03:01:22.558,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,I'm fine and,,1.41,3.75,2.656,-1.145,0.000,18.26
+2026-11-27T03:01:25.465,1,asr_accepted,accepted,ok,receptionist,cpp,I am going to the door.,Solo.,Solo.,1.62,2.90,1.789,-0.906,0.000,21.17
+2026-11-27T03:01:28.019,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,23.72
+2026-11-27T03:01:49.694,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please stand in front of me.,,,,,,,,
+2026-11-27T03:01:53.788,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.02,0.00,0.000,,,2.04
+2026-11-27T03:01:56.338,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.14,0.00,0.000,,,4.59
+2026-11-27T03:02:01.230,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please stand in front of me.,is,,1.90,2.72,1.428,-5.682,0.000,9.48
+2026-11-27T03:02:01.257,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please stand in front of me.,,,1.02,0.00,0.000,,,9.51

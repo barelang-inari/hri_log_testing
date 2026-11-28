@@ -1,0 +1,10 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T04:16:31.016,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,26.64
+2026-11-27T04:16:36.238,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T04:16:39.473,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T04:16:48.470,1,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please say: my name is, then your name.",My name is Jackson.,My name is Jackson.,1.62,2.93,1.806,-0.311,0.000,4.98
+2026-11-27T04:16:55.944,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Nice to meet you, Jackson. What is your interest? Please say: my interest is, then your interest.",,,0.63,0.00,0.000,,,1.07
+2026-11-27T04:17:02.645,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Nice to meet you, Jackson. What is your interest? Please say: my interest is, then your interest.",Buh-buh-buh-buh.,,1.39,2.94,2.116,-1.338,0.000,7.78
+2026-11-27T04:17:03.894,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Nice to meet you, Jackson. What is your interest? Please say: my interest is, then your interest.",,,1.08,0.00,0.000,,,9.03
+2026-11-27T04:17:05.419,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Nice to meet you, Jackson. What is your interest? Please say: my interest is, then your interest.",and,,1.99,2.77,1.391,-3.657,0.000,10.55
+2026-11-27T04:17:06.872,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Nice to meet you, Jackson. What is your interest? Please say: my interest is, then your interest.",,,,,,,,

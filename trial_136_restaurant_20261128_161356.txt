@@ -1,0 +1,46 @@
+========================================================================
+Trial       : 136
+Task        : restaurant
+STT Backend : cpp
+Start Time  : 2026-11-28T16:13:56
+TXT Log     : /home/cyan/athome_hri_logs/trial_136_restaurant_20261128_161356.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_136_restaurant_20261128_161356.csv
+========================================================================
+[16:14:13.249] [ROBOT] If you would like to order, please wave your hand.
+[16:14:16.459] [TTS_DONE]
+[16:14:18.349] [ROBOT] If you would like to order, please wave your hand.
+[16:14:21.495] [TTS_DONE]
+[16:14:23.449] [ROBOT] If you would like to order, please wave your hand.
+[16:14:26.571] [TTS_DONE]
+[16:14:28.449] [ROBOT] If you would like to order, please wave your hand.
+[16:14:31.563] [TTS_DONE]
+[16:14:33.549] [ROBOT] If you would like to order, please wave your hand.
+[16:14:36.682] [TTS_DONE]
+[16:14:38.549] [ROBOT] If you would like to order, please wave your hand.
+[16:14:41.675] [TTS_DONE]
+[16:14:43.650] [ROBOT] If you would like to order, please wave your hand.
+[16:14:46.801] [TTS_DONE]
+[16:14:48.749] [ROBOT] If you would like to order, please wave your hand.
+[16:14:51.872] [TTS_DONE]
+[16:14:53.849] [ROBOT] If you would like to order, please wave your hand.
+[16:14:56.993] [TTS_DONE]
+[16:14:58.949] [ROBOT] If you would like to order, please wave your hand.
+[16:15:02.071] [TTS_DONE]
+[16:15:04.049] [ROBOT] If you would like to order, please wave your hand.
+[16:15:07.189] [TTS_DONE]
+[16:15:08.433] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.81s | lat=0.00s | frames=1 | peak=-19.4dBFS | delay=1.24s)
+[16:15:09.149] [ROBOT] If you would like to order, please wave your hand.
+[16:15:12.268] [TTS_DONE]
+[16:15:14.150] [ROBOT] If you would like to order, please wave your hand.
+[16:15:17.259] [TTS_DONE]
+[16:15:19.250] [ROBOT] If you would like to order, please wave your hand.
+[16:15:22.379] [TTS_DONE]
+[16:15:24.349] [ROBOT] If you would like to order, please wave your hand.
+[16:15:27.455] [TTS_DONE]
+[16:15:29.349] [ROBOT] If you would like to order, please wave your hand.
+[16:15:32.492] [TTS_DONE]
+[16:15:34.351] [ROBOT] If you would like to order, please wave your hand.
+[16:15:37.483] [TTS_DONE]
+[16:15:39.449] [ROBOT] If you would like to order, please wave your hand.
+[16:15:42.566] [TTS_DONE]
+[16:15:44.549] [ROBOT] If you would like to order, please wave your hand.

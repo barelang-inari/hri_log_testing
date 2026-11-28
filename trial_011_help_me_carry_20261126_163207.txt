@@ -1,0 +1,20 @@
+========================================================================
+Trial       : 011
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T16:32:07
+TXT Log     : /home/cyan/athome_hri_logs/trial_011_help_me_carry_20261126_163207.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_011_help_me_carry_20261126_163207.csv
+========================================================================
+[16:32:08.950] [ROBOT] i cant see you! please stand in front of me!
+[16:32:09.959] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=8 | peak=-20.8dBFS | delay=1.01s)
+[16:32:12.107] [TTS_DONE]
+[16:32:12.149] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[16:32:14.878] [STT:DROPPED]  Please stand in front of me. (reason=tts_echo_or_muted | audio=1.71s | lat=2.96s | rtf=1.731 | logp=-0.163 | nosp=0.000 | delay=2.73s)
+[16:32:17.314] [TTS_DONE]
+[16:32:20.188] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-26.1dBFS | delay=2.87s)
+[16:32:20.698] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-24.0dBFS | delay=3.38s)
+[16:32:23.998] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.35s | lat=0.00s | frames=10 | peak=-19.7dBFS | delay=6.68s)
+[16:32:25.438] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=8 | peak=-21.2dBFS | delay=8.12s)
+[16:32:30.057] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-24.1dBFS | delay=12.74s)
+[16:32:30.447] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-25.4dBFS | delay=13.13s)

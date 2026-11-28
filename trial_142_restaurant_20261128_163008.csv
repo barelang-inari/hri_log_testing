@@ -1,0 +1,51 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-28T16:30:17.358,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,,,,1.17,0.00,0.000,,,
+2026-11-28T16:30:18.078,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,,,,1.14,0.00,0.000,,,
+2026-11-28T16:30:19.208,,asr_rejected,rejected,low_logprob,restaurant,cpp,,So,,0.91,3.50,3.854,-4.891,0.000,
+2026-11-28T16:30:24.527,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,,,,1.14,0.00,0.000,,,
+2026-11-28T16:30:40.699,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"I see you, I am coming.",,,,,,,,
+2026-11-28T16:30:42.852,,dropped_tts_mute,dropped,tts_echo_or_muted,restaurant,cpp,"Hello, welcome! May I take your order? Please say your items, separated by and.",Everybody.,Everybody.,1.89,3.07,1.626,-0.882,0.000,2.15
+2026-11-28T16:30:53.332,1,asr_accepted,accepted,ok,restaurant,cpp,"Hello, welcome! May I take your order? Please say your items, separated by and.",My order is,My order is,1.86,3.36,1.805,-0.175,0.000,6.99
+2026-11-28T16:30:56.387,,dropped_tts_mute,dropped,tts_echo_or_muted,restaurant,cpp,"Sorry, please tell me your order, separated by and.",of visa and,of visa and,1.47,3.05,2.072,-1.034,0.000,2.98
+2026-11-28T16:31:03.142,2,asr_accepted,accepted,ok,restaurant,cpp,"Sorry, please tell me your order, separated by and.",Pizza and water.,Pizza and water.,1.92,3.45,1.795,-0.684,0.000,6.34
+2026-11-28T16:31:14.646,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Your order is Pizza and Water. Is that correct? Please say yes robot, or no robot.",yes I'm what,,1.42,3.44,2.419,-1.777,0.000,5.43
+2026-11-28T16:31:16.003,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"Your order is Pizza and Water. Is that correct? Please say yes robot, or no robot.",,,1.14,0.00,0.000,,,6.79
+2026-11-28T16:31:19.599,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Your order is Pizza and Water. Is that correct? Please say yes robot, or no robot.",,,,,,,,
+2026-11-28T16:31:30.799,3,asr_accepted,accepted,ok,restaurant,cpp,"Your order is Pizza and Water. Is that correct? Please say yes robot, or no robot.","Yes, robot.","Yes, robot.",1.74,3.45,1.981,-0.475,0.000,5.68
+2026-11-28T16:31:38.291,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,1.17,0.00,0.000,,,4.47
+2026-11-28T16:31:39.467,,asr_rejected,rejected,low_logprob,restaurant,cpp,Thank you. I will go to the bar to get your order.,I got screened my phone,,1.50,3.69,2.460,-2.138,0.000,5.64
+2026-11-28T16:31:41.801,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,1.17,0.00,0.000,,,7.98
+2026-11-28T16:31:54.523,,asr_rejected,rejected,low_logprob,restaurant,cpp,Thank you. I will go to the bar to get your order.,this is a victim,,2.38,3.73,1.569,-2.218,0.000,20.70
+2026-11-28T16:31:58.777,4,asr_accepted,accepted,ok,restaurant,cpp,Thank you. I will go to the bar to get your order.,I've hit a roll.,I've hit a roll.,1.59,3.77,2.364,-0.654,0.000,24.95
+2026-11-28T16:32:03.938,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will go to the bar to get your order.,,,1.14,0.00,0.000,,,30.11
+2026-11-28T16:32:16.998,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Hello Barman. Please place the first item in front of my gripper, and the remaining items on my tray. When I ask if the tray is ready, please say yes robot, or no robot.",,,,,,,,
+2026-11-28T16:32:38.678,,robot_prompt_unanswered,unanswered,,restaurant,cpp,The first customer ordered Pizza and Water. Please place Pizza in front of my gripper.,,,,,,,,
+2026-11-28T16:32:47.798,,robot_prompt_unanswered,unanswered,,restaurant,cpp,Thank you. Please place Water on the tray in front of me.,,,,,,,,
+2026-11-28T16:32:49.294,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Is Water placed on my tray? Please say yes robot, or no robot.",Probably,,1.21,3.68,3.048,-8.169,0.000,1.50
+2026-11-28T16:32:58.405,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Is Water placed on my tray? Please say yes robot, or no robot.",yes robot,,1.39,3.70,2.668,-1.342,0.000,6.14
+2026-11-28T16:33:02.698,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Is Water placed on my tray? Please say yes robot, or no robot.",,,,,,,,
+2026-11-28T16:33:13.095,5,asr_accepted,accepted,ok,restaurant,cpp,"Is Water placed on my tray? Please say yes robot, or no robot.","Yes, robot.","Yes, robot.",1.27,3.75,2.951,-0.374,0.000,6.16
+2026-11-28T16:33:31.201,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,Thank you. I will deliver the order to the customer.,,,1.17,0.00,0.000,,,14.78
+2026-11-28T16:33:35.798,,robot_prompt_unanswered,unanswered,,restaurant,cpp,Thank you. I will deliver the order to the customer.,,,,,,,,
+2026-11-28T16:33:37.177,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Hello, here is your order.",Haldir Haldir Haldir Haldir hera,,6.45,8.21,1.273,-2.407,0.000,1.38
+2026-11-28T16:33:40.240,,dropped_silero_vad,dropped,silero_non_speech,restaurant,cpp,"Hello, here is your order.",,,1.29,0.00,0.000,,,2.10
+2026-11-28T16:33:43.554,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Hello, here is your order.",,,,,,,,
+2026-11-28T16:33:50.898,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"For Pizza, please hold your hand under my gripper. Releasing on one, two, three.",,,,,,,,
+2026-11-28T16:33:56.429,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"For Water, please take it from my tray.",,,1.44,0.00,0.000,,,2.93
+2026-11-28T16:33:58.900,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"For Water, please take it from my tray.",,,,,,,,
+2026-11-28T16:34:06.538,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"Enjoy your order, thank you.",,,1.14,0.00,0.000,,,5.60
+2026-11-28T16:34:06.554,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Enjoy your order, thank you.",coffee,,2.28,2.89,1.266,-7.292,0.000,5.62
+2026-11-28T16:34:07.858,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"Enjoy your order, thank you.",,,1.17,0.00,0.000,,,6.92
+2026-11-28T16:34:09.245,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Enjoy your order, thank you.",daddy,,1.08,2.69,2.486,-8.723,0.000,8.31
+2026-11-28T16:34:15.445,,asr_rejected,rejected,low_logprob,restaurant,cpp,"Enjoy your order, thank you.",Shorty color pink glass,,1.54,2.87,1.865,-2.772,0.000,14.51
+2026-11-28T16:34:19.698,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Enjoy your order, thank you.",,,,,,,,
+2026-11-28T16:34:24.808,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"If anyone else would like to order, please wave your hand.",,,1.14,0.00,0.000,,,1.70
+2026-11-28T16:34:29.806,,asr_rejected,rejected,low_logprob,restaurant,cpp,"If anyone else would like to order, please wave your hand.","Salah, sir.",,1.44,3.22,2.234,-1.086,0.000,6.70
+2026-11-28T16:34:29.966,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"If anyone else would like to order, please wave your hand.",,,1.14,0.00,0.000,,,6.86
+2026-11-28T16:34:32.126,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"If anyone else would like to order, please wave your hand.",,,1.20,0.00,0.000,,,9.02
+2026-11-28T16:34:34.645,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"If anyone else would like to order, please wave your hand.",,,1.14,0.00,0.000,,,11.54
+2026-11-28T16:34:56.460,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If anyone else would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:34:57.685,,asr_rejected,rejected,low_logprob,restaurant,cpp,"If you would like to order, please wave your hand.",Amen.,,1.29,3.24,2.508,-2.801,0.000,1.23
+2026-11-28T16:35:27.410,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:35:40.400,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"I see you, I am coming.",,,1.14,0.00,0.000,,,10.85
+2026-11-28T16:35:42.375,,asr_rejected,rejected,blacklist,restaurant,cpp,"I see you, I am coming.",Comment it up? Huh? How did he say that? He didn't do that.,,4.93,3.33,0.674,-1.679,0.000,12.83

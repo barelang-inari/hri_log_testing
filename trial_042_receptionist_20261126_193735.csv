@@ -1,0 +1,163 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T19:38:02.168,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,not,,1.24,3.01,2.426,-7.238,0.000,25.89
+2026-11-26T19:38:05.197,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,I get a little bit more.,,2.44,3.02,1.239,-0.990,0.000,28.91
+2026-11-26T19:38:05.795,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.90,0.00,0.000,,,29.51
+2026-11-26T19:38:06.221,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,29.94
+2026-11-26T19:38:08.081,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,in that.,,0.92,2.87,3.123,-3.500,0.000,31.80
+2026-11-26T19:38:10.018,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.23,0.00,0.000,,,33.74
+2026-11-26T19:38:10.904,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Trust me.,,1.33,2.81,2.123,-3.612,0.000,34.62
+2026-11-26T19:38:16.076,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.96,0.00,0.000,,,39.79
+2026-11-26T19:38:17.356,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.87,0.00,0.000,,,41.07
+2026-11-26T19:38:19.233,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.14,0.00,0.000,,,42.95
+2026-11-26T19:38:25.035,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.96,0.00,0.000,,,48.75
+2026-11-26T19:38:25.675,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,49.39
+2026-11-26T19:38:26.486,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,50.20
+2026-11-26T19:38:41.460,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,65.18
+2026-11-26T19:38:42.973,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Yay. Thank you.,,2.17,3.08,1.420,-2.856,0.000,66.69
+2026-11-26T19:38:49.655,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-26T19:38:52.778,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-26T19:38:58.908,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,0.93,0.00,0.000,,,1.70
+2026-11-26T19:39:00.572,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,0.84,0.00,0.000,,,3.36
+2026-11-26T19:39:01.468,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,0.84,0.00,0.000,,,4.26
+2026-11-26T19:39:08.934,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,0.84,0.00,0.000,,,11.73
+2026-11-26T19:39:09.279,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T19:39:14.865,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,0.39,0.00,0.000,,,1.16
+2026-11-26T19:39:21.278,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T19:39:26.937,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,0.45,0.00,0.000,,,1.26
+2026-11-26T19:39:31.374,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,0.99,0.00,0.000,,,5.70
+2026-11-26T19:39:33.379,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T19:39:42.837,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",is John.,,1.17,3.14,2.683,-1.116,0.000,5.07
+2026-11-26T19:39:45.378,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",,,,,,,,
+2026-11-26T19:39:55.129,1,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",My name is John,My name is John,1.36,3.14,2.311,-0.136,0.000,5.35
+2026-11-26T19:40:03.157,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Nice to meet you, John. What is your interest? Please answer with: my interest is, then your interest.",,,0.69,0.00,0.000,,,1.51
+2026-11-26T19:40:07.328,2,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, John. What is your interest? Please answer with: my interest is, then your interest.",is swimming,is swimming,1.05,3.14,2.991,-0.383,0.000,5.69
+2026-11-26T19:40:14.633,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, your interest is Swimming. Is that correct? Please say robot yes, or robot no.",,,0.42,0.00,0.000,,,1.21
+2026-11-26T19:40:15.358,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, your interest is Swimming. Is that correct? Please say robot yes, or robot no.",,,0.75,0.00,0.000,,,1.94
+2026-11-26T19:40:16.042,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, your interest is Swimming. Is that correct? Please say robot yes, or robot no.",,,0.81,0.00,0.000,,,2.62
+2026-11-26T19:40:25.478,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"John, your interest is Swimming. Is that correct? Please say robot yes, or robot no.",,,,,,,,
+2026-11-26T19:40:33.867,3,asr_accepted,accepted,ok,receptionist,cpp,"Please say robot yes, or robot no.","Yes, robot.","Yes, robot.",1.29,3.23,2.500,-0.502,0.000,5.29
+2026-11-26T19:40:37.715,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,0.39,0.00,0.000,,,1.21
+2026-11-26T19:40:43.302,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,0.84,0.00,0.000,,,6.79
+2026-11-26T19:40:46.587,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.05,0.00,0.000,,,10.08
+2026-11-26T19:40:48.635,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.05,0.00,0.000,,,12.13
+2026-11-26T19:40:54.181,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,0.96,0.00,0.000,,,17.67
+2026-11-26T19:40:55.589,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,0.93,0.00,0.000,,,19.08
+2026-11-26T19:40:56.379,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-26T19:40:59.626,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-26T19:41:03.225,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,There are 3 drinks on the table.,,,0.72,0.00,0.000,,,1.48
+2026-11-26T19:41:07.492,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,There are 3 drinks on the table.,,,1.26,0.00,0.000,,,5.75
+2026-11-26T19:41:07.578,,robot_prompt_unanswered,unanswered,,receptionist,cpp,There are 3 drinks on the table.,,,,,,,,
+2026-11-26T19:41:08.062,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your favorite drink? Please answer with: my favorite drink is, then the drink.",OK?,,0.88,2.95,3.367,-1.327,0.000,0.48
+2026-11-26T19:41:16.195,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your favorite drink? Please answer with: my favorite drink is, then the drink.",,,0.60,0.00,0.000,,,3.43
+2026-11-26T19:41:17.219,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your favorite drink? Please answer with: my favorite drink is, then the drink.",,,0.90,0.00,0.000,,,4.45
+2026-11-26T19:41:18.133,4,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please answer with: my favorite drink is, then the drink.",red ring is,red ring is,1.23,3.34,2.714,-0.338,0.000,5.36
+2026-11-26T19:41:21.220,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Sorry, please say: my favorite drink is, then the drink.",Meal,,0.75,3.08,4.121,-1.601,0.000,3.04
+2026-11-26T19:41:27.885,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Sorry, please say: my favorite drink is, then the drink.",,,1.14,0.00,0.000,,,5.69
+2026-11-26T19:41:28.939,5,asr_accepted,accepted,ok,receptionist,cpp,"Sorry, please say: my favorite drink is, then the drink.",My favorite drink is milk.,My favorite drink is milk.,2.52,3.34,1.327,-0.246,0.000,6.74
+2026-11-26T19:41:38.166,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Your favorite drink is Milk. Is that correct? Please say robot yes, or robot no.",,,1.29,0.00,0.000,,,3.17
+2026-11-26T19:41:39.318,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Your favorite drink is Milk. Is that correct? Please say robot yes, or robot no.",,,0.87,0.00,0.000,,,4.32
+2026-11-26T19:41:40.269,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Your favorite drink is Milk. Is that correct? Please say robot yes, or robot no.",Robot? Yes.,,1.17,3.29,2.813,-0.880,0.000,5.27
+2026-11-26T19:41:40.769,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Your favorite drink is Milk. Is that correct? Please say robot yes, or robot no.",,,0.84,0.00,0.000,,,5.77
+2026-11-26T19:41:42.774,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Your favorite drink is Milk. Is that correct? Please say robot yes, or robot no.",,,0.93,0.00,0.000,,,7.78
+2026-11-26T19:41:44.950,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Your favorite drink is Milk. Is that correct? Please say robot yes, or robot no.",,,1.14,0.00,0.000,,,9.95
+2026-11-26T19:41:46.187,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Your favorite drink is Milk. Is that correct? Please say robot yes, or robot no.",,,0.90,0.00,0.000,,,11.19
+2026-11-26T19:41:47.078,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Your favorite drink is Milk. Is that correct? Please say robot yes, or robot no.",,,,,,,,
+2026-11-26T19:41:53.781,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,1.20,0.00,0.000,,,3.66
+2026-11-26T19:41:54.886,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Please say robot yes, or robot no.",robots,,0.87,3.11,3.570,-4.610,0.000,4.76
+2026-11-26T19:41:54.976,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,0.84,0.00,0.000,,,4.85
+2026-11-26T19:41:58.262,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,0.84,0.00,0.000,,,8.14
+2026-11-26T19:41:59.079,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Please say robot yes, or robot no.",,,,,,,,
+2026-11-26T19:42:07.830,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Please say robot yes, or robot no.",Robot yes,,1.53,3.12,2.038,-1.331,0.000,5.69
+2026-11-26T19:42:08.628,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,0.87,0.00,0.000,,,6.49
+2026-11-26T19:42:09.396,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,1.08,0.00,0.000,,,7.26
+2026-11-26T19:42:11.059,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Please say robot yes, or robot no.",this is a robot,,1.74,3.22,1.850,-1.011,0.000,8.92
+2026-11-26T19:42:11.178,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Please say robot yes, or robot no.",,,,,,,,
+2026-11-26T19:42:19.877,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Please say robot yes, or robot no.",yes robot,,1.65,3.18,1.925,-1.101,0.000,5.65
+2026-11-26T19:42:21.982,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,1.05,0.00,0.000,,,7.75
+2026-11-26T19:42:22.707,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,1.08,0.00,0.000,,,8.48
+2026-11-26T19:42:23.181,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Please say robot yes, or robot no.",,,,,,,,
+2026-11-26T19:42:24.408,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Please say robot yes, or robot no.","Hello, yes, yes.",,1.29,3.01,2.330,-1.116,0.000,1.23
+2026-11-26T19:42:30.642,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,1.26,0.00,0.000,,,4.33
+2026-11-26T19:42:31.623,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,1.08,0.00,0.000,,,5.31
+2026-11-26T19:42:32.499,6,asr_accepted,accepted,ok,receptionist,cpp,"Please say robot yes, or robot no.","Yes, robot.","Yes, robot.",1.44,3.22,2.233,-0.218,0.000,6.19
+2026-11-26T19:42:35.079,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Your Milk is on the left of the table.,,,,,,,,
+2026-11-26T19:42:40.244,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,0.75,0.00,0.000,,,1.50
+2026-11-26T19:42:42.801,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,0.84,0.00,0.000,,,4.06
+2026-11-26T19:42:44.931,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,I don't know.,,1.41,2.76,1.959,-1.056,0.000,6.19
+2026-11-26T19:42:49.200,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,0.84,0.00,0.000,,,10.45
+2026-11-26T19:42:51.888,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,0.84,0.00,0.000,,,13.14
+2026-11-26T19:42:53.211,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,0.84,0.00,0.000,,,14.47
+2026-11-26T19:42:55.984,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,0.84,0.00,0.000,,,17.24
+2026-11-26T19:43:12.110,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,0.84,0.00,0.000,,,33.37
+2026-11-26T19:43:12.514,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,,,,,,
+2026-11-26T19:43:20.663,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello Yesaya, this is John. He is male, wearing a black shirt, with black hair. Favorite drink is Milk, and interest is Swimming.",,,,,,,,
+2026-11-26T19:43:27.853,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.39,0.00,0.000,,,1.17
+2026-11-26T19:43:37.751,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,11.07
+2026-11-26T19:43:45.515,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.20,0.00,0.000,,,18.83
+2026-11-26T19:43:46.553,,asr_rejected,rejected,low_logprob,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",Follow me!,,1.95,2.65,1.357,-3.135,0.000,19.87
+2026-11-26T19:43:51.019,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.02,0.00,0.000,,,24.34
+2026-11-26T19:43:55.682,,asr_rejected,rejected,low_logprob,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.","ah, because I'm going to",,1.50,2.86,1.908,-2.019,0.000,29.00
+2026-11-26T19:43:56.565,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.47,0.00,0.000,,,29.88
+2026-11-26T19:43:59.082,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.41,0.00,0.000,,,32.40
+2026-11-26T19:44:00.107,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.08,0.00,0.000,,,33.43
+2026-11-26T19:44:03.092,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,36.41
+2026-11-26T19:44:05.390,,asr_rejected,rejected,low_logprob,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",Wait a time.,,1.30,2.88,2.212,-2.208,0.000,38.71
+2026-11-26T19:44:06.633,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.50,0.00,0.000,,,39.95
+2026-11-26T19:44:08.724,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,42.04
+2026-11-26T19:44:10.089,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.47,0.00,0.000,,,43.41
+2026-11-26T19:44:11.083,,asr_rejected,rejected,low_logprob,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",Kurang lama pressure time.,,1.32,2.78,2.106,-1.837,0.000,44.40
+2026-11-26T19:44:13.162,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.38,0.00,0.000,,,46.48
+2026-11-26T19:44:14.660,,asr_rejected,rejected,low_logprob,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",So I don't know.,,1.24,2.82,2.279,-0.861,0.000,47.98
+2026-11-26T19:44:16.959,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,50.28
+2026-11-26T19:44:18.366,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.17,0.00,0.000,,,51.68
+2026-11-26T19:44:19.773,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.90,0.00,0.000,,,53.09
+2026-11-26T19:44:20.286,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.90,0.00,0.000,,,53.60
+2026-11-26T19:44:21.139,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.87,0.00,0.000,,,54.46
+2026-11-26T19:44:25.405,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.96,0.00,0.000,,,58.72
+2026-11-26T19:44:26.514,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.38,0.00,0.000,,,59.83
+2026-11-26T19:44:27.666,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.99,0.00,0.000,,,60.98
+2026-11-26T19:44:29.502,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.99,0.00,0.000,,,62.82
+2026-11-26T19:44:29.885,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,63.20
+2026-11-26T19:44:30.780,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,64.10
+2026-11-26T19:44:31.676,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.99,0.00,0.000,,,64.99
+2026-11-26T19:44:35.772,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.87,0.00,0.000,,,69.09
+2026-11-26T19:44:41.033,7,asr_accepted,accepted,ok,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",Amen.,Amen.,1.42,2.73,1.924,-0.498,0.000,74.35
+2026-11-26T19:44:42.342,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,75.66
+2026-11-26T19:44:43.537,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,76.86
+2026-11-26T19:44:44.902,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.23,0.00,0.000,,,78.22
+2026-11-26T19:44:45.670,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.90,0.00,0.000,,,78.99
+2026-11-26T19:44:46.779,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.93,0.00,0.000,,,80.10
+2026-11-26T19:44:47.590,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.05,0.00,0.000,,,80.91
+2026-11-26T19:44:55.357,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,88.68
+2026-11-26T19:44:57.189,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.87,0.00,0.000,,,90.51
+2026-11-26T19:44:58.127,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,91.45
+2026-11-26T19:45:00.389,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.02,0.00,0.000,,,93.71
+2026-11-26T19:45:08.878,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,102.20
+2026-11-26T19:45:10.116,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.87,0.00,0.000,,,103.43
+2026-11-26T19:45:11.523,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.50,0.00,0.000,,,104.84
+2026-11-26T19:45:12.035,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,105.35
+2026-11-26T19:45:13.145,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.20,0.00,0.000,,,106.46
+2026-11-26T19:45:15.407,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.87,0.00,0.000,,,108.73
+2026-11-26T19:45:18.691,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.11,0.00,0.000,,,112.01
+2026-11-26T19:45:20.781,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,114.10
+2026-11-26T19:45:21.336,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,114.65
+2026-11-26T19:45:28.290,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,121.61
+2026-11-26T19:45:31.234,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,124.55
+2026-11-26T19:45:33.836,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,127.15
+2026-11-26T19:45:35.457,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,128.78
+2026-11-26T19:45:39.510,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.14,0.00,0.000,,,132.83
+2026-11-26T19:45:40.620,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.02,0.00,0.000,,,133.94
+2026-11-26T19:45:45.142,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,138.46
+2026-11-26T19:45:46.592,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.11,0.00,0.000,,,139.91
+2026-11-26T19:45:47.659,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.08,0.00,0.000,,,140.98
+2026-11-26T19:45:47.736,,asr_rejected,rejected,low_logprob,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",Going to the podium.,,1.81,3.05,1.688,-2.941,0.000,141.05
+2026-11-26T19:45:53.248,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.62,0.00,0.000,,,146.57
+2026-11-26T19:45:56.959,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,150.28
+2026-11-26T19:45:59.007,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,152.33
+2026-11-26T19:45:59.196,,asr_rejected,rejected,low_logprob,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",I don't know,,2.94,3.08,1.047,-1.261,0.000,152.51
+2026-11-26T19:46:00.714,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.47,0.00,0.000,,,154.03
+2026-11-26T19:46:01.865,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.99,0.00,0.000,,,155.18
+2026-11-26T19:46:04.937,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,158.26
+2026-11-26T19:46:09.161,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,162.48
+2026-11-26T19:46:13.683,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,167.00
+2026-11-26T19:46:22.258,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"John, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,0.84,0.00,0.000,,,175.58

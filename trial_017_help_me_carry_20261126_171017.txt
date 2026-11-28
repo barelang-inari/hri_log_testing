@@ -1,0 +1,10 @@
+========================================================================
+Trial       : 017
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T17:10:17
+TXT Log     : /home/cyan/athome_hri_logs/trial_017_help_me_carry_20261126_171017.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_017_help_me_carry_20261126_171017.csv
+========================================================================
+[17:10:30.593] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-17.9dBFS)
+[17:10:36.234] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-18.2dBFS)

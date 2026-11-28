@@ -1,0 +1,11 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T15:57:28.381,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,0.87,0.00,0.000,,,
+2026-11-26T15:57:29.581,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,0.84,0.00,0.000,,,
+2026-11-26T15:57:33.692,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,i cant see you! please stand in front of me!,,,,,,,,
+2026-11-26T15:57:37.292,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,i cant see you! please stand in front of me!,,,,,,,,
+2026-11-26T15:57:42.720,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!",,,0.66,0.00,0.000,,,1.45
+2026-11-26T15:57:53.129,1,asr_accepted,accepted,ok,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!","Follow me, robot.","Follow me, robot.",1.35,3.59,2.653,-0.256,0.000,11.86
+2026-11-26T15:57:59.817,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,0.54,0.00,0.000,,,1.32
+2026-11-26T15:58:01.592,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,,,,,,
+2026-11-26T15:58:08.125,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.84,0.00,0.000,,,2.98
+2026-11-26T15:58:08.192,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,

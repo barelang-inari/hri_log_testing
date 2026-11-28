@@ -1,0 +1,60 @@
+========================================================================
+Trial       : 048
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-26T20:26:42
+TXT Log     : /home/cyan/athome_hri_logs/trial_048_receptionist_20261126_202642.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_048_receptionist_20261126_202642.csv
+========================================================================
+[20:26:44.734] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.54s | lat=0.00s | frames=1 | peak=-26.9dBFS)
+[20:26:45.807] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.65s | lat=0.00s | frames=10 | peak=-22.7dBFS)
+[20:26:46.767] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.23s | lat=0.00s | frames=8 | peak=-22.0dBFS)
+[20:26:50.569] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=3.60s | lat=0.00s)
+[20:26:51.778] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-23.2dBFS)
+[20:26:55.497] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.90s | lat=0.00s | frames=3 | peak=-22.7dBFS)
+[20:26:57.209] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=4 | peak=-22.9dBFS)
+[20:26:58.143] [STT:REJECTED] we're going to make you look at yourself (reason=low_logprob | raw="we're going to make you look at yourself" | audio=2.04s | lat=3.17s | rtf=1.554 | logp=-2.689 | nosp=0.000)
+[20:26:58.468] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=9 | peak=-21.1dBFS)
+[20:26:59.248] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=4 | peak=-21.8dBFS)
+[20:27:04.087] [STT:REJECTED] Speaker 1, 2 year old. (reason=low_logprob | raw="Speaker 1, 2 year old." | audio=1.74s | lat=2.97s | rtf=1.706 | logp=-2.921 | nosp=0.000)
+[20:27:05.218] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-21.6dBFS)
+[20:27:07.872] [STT:REJECTED] I don't know any of them. (reason=low_logprob | raw="I don't know any of them." | audio=2.19s | lat=3.08s | rtf=1.406 | logp=-1.400 | nosp=0.000)
+[20:27:07.889] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.93s | lat=0.00s | frames=4 | peak=-18.4dBFS)
+[20:27:08.668] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=2 | peak=-22.2dBFS)
+[20:27:10.825] [STT:REJECTED] Por favor. (reason=low_logprob | raw="Por favor." | audio=0.84s | lat=2.94s | rtf=3.487 | logp=-3.837 | nosp=0.000)
+[20:27:10.834] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.68s | lat=0.00s)
+[20:27:15.148] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=2 | peak=-22.1dBFS)
+[20:27:15.838] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.7dBFS)
+[20:27:21.388] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=6 | peak=-22.4dBFS)
+[20:27:24.988] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=7 | peak=-21.1dBFS)
+[20:27:25.438] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.5dBFS)
+[20:27:25.887] [STT:REJECTED] CAUSE (reason=low_logprob | raw="CAUSE" | audio=0.84s | lat=2.93s | rtf=3.468 | logp=-3.639 | nosp=0.000)
+[20:27:29.068] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=5 | peak=-20.9dBFS)
+[20:27:30.832] [STT:REJECTED] Sorry. (reason=low_logprob | raw="Sorry." | audio=0.49s | lat=2.77s | rtf=5.633 | logp=-2.325 | nosp=0.000)
+[20:27:32.069] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-24.0dBFS)
+[20:27:32.819] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-22.9dBFS)
+[20:27:33.617] [STT:REJECTED] So (reason=low_logprob | raw="So" | audio=1.20s | lat=2.78s | rtf=2.323 | logp=-4.244 | nosp=0.000)
+[20:27:33.809] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.99s | lat=0.00s | frames=2 | peak=-22.4dBFS)
+[20:27:34.410] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.96s | lat=0.00s | frames=4 | peak=-22.9dBFS)
+[20:27:35.368] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-13.5dBFS)
+[20:27:39.928] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-22.4dBFS)
+[20:27:44.279] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.62s | lat=0.00s | frames=5 | peak=-22.7dBFS)
+[20:27:47.458] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=5 | peak=-20.9dBFS)
+[20:27:47.808] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[20:27:50.999] [TTS_DONE]
+[20:27:51.041] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[20:27:55.444] [TTS_DONE]
+[20:27:56.938] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.72s | lat=0.00s | frames=3 | peak=-22.7dBFS | delay=1.49s)
+[20:27:58.318] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=6 | peak=-16.2dBFS | delay=2.87s)
+[20:27:58.708] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.3dBFS | delay=3.26s)
+[20:28:00.598] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=2 | peak=-23.9dBFS | delay=5.15s)
+[20:28:02.638] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-24.0dBFS | delay=7.19s)
+[20:28:03.058] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-22.8dBFS | delay=7.61s)
+[20:28:06.809] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.93s | lat=0.00s | frames=2 | peak=-24.0dBFS | delay=11.36s)
+[20:28:07.541] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[20:28:08.913] [STT:REJECTED] but we have not responded yet (reason=low_logprob | raw="but we have not responded yet" | audio=3.51s | lat=2.72s | rtf=0.775 | logp=-1.475 | nosp=0.000 | delay=1.37s)
+[20:28:11.998] [TTS_DONE]
+[20:28:14.098] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.2dBFS | delay=2.10s)
+[20:28:15.567] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.41s | lat=0.00s | frames=7 | peak=-21.8dBFS | delay=3.57s)
+[20:28:18.627] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.62s | lat=0.00s | frames=6 | peak=-17.9dBFS | delay=6.63s)
+[20:28:19.541] [ROBOT] What is your name? Please answer with: my name is, then your name.

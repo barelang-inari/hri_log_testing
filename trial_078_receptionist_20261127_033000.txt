@@ -1,0 +1,11 @@
+========================================================================
+Trial       : 078
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T03:30:00
+TXT Log     : /home/cyan/athome_hri_logs/trial_078_receptionist_20261127_033000.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_078_receptionist_20261127_033000.csv
+========================================================================
+[03:30:00.971] [ROBOT] I am going to the door.
+[03:30:06.170] [ROBOT] I am going to the door.
+[03:30:07.884] [TTS_DONE]

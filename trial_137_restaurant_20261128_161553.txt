@@ -1,0 +1,9 @@
+========================================================================
+Trial       : 137
+Task        : restaurant
+STT Backend : cpp
+Start Time  : 2026-11-28T16:15:53
+TXT Log     : /home/cyan/athome_hri_logs/trial_137_restaurant_20261128_161553.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_137_restaurant_20261128_161553.csv
+========================================================================
+[16:15:55.316] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-21.1dBFS)

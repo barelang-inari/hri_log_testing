@@ -1,0 +1,18 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T17:31:32.494,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,i cant see you! please stand in front of me!,,,,,,,,
+2026-11-26T17:31:38.973,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,0.84,0.00,0.000,,,1.62
+2026-11-26T17:31:42.543,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,0.84,0.00,0.000,,,5.19
+2026-11-26T17:31:54.422,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,1.05,0.00,0.000,,,17.07
+2026-11-26T17:31:55.412,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,0.84,0.00,0.000,,,18.06
+2026-11-26T17:31:56.252,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,0.84,0.00,0.000,,,18.90
+2026-11-26T17:32:12.390,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,0.87,0.00,0.000,,,35.04
+2026-11-26T17:32:13.470,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,1.47,0.00,0.000,,,36.12
+2026-11-26T17:32:18.780,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,1.14,0.00,0.000,,,41.43
+2026-11-26T17:32:25.619,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,1.17,0.00,0.000,,,48.26
+2026-11-26T17:32:26.793,1,asr_accepted,accepted,ok,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!","Robot, follow me.","Robot, follow me.",1.59,2.84,1.786,-0.288,0.000,49.44
+2026-11-26T17:32:32.990,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,,,,,,
+2026-11-26T17:32:42.207,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,1.29,0.00,0.000,,,6.97
+2026-11-26T17:32:46.317,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,1.05,0.00,0.000,,,11.08
+2026-11-26T17:32:49.706,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,14.47
+2026-11-26T17:32:50.576,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,1.02,0.00,0.000,,,15.34
+2026-11-26T17:32:54.356,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,19.12

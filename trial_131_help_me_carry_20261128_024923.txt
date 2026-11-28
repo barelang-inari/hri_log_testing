@@ -1,0 +1,50 @@
+========================================================================
+Trial       : 131
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-28T02:49:23
+TXT Log     : /home/cyan/athome_hri_logs/trial_131_help_me_carry_20261128_024923.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_131_help_me_carry_20261128_024923.csv
+========================================================================
+[02:49:26.289] [ROBOT] i cant see you! please stand in front of me!
+[02:49:29.473] [TTS_DONE]
+[02:49:29.489] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[02:49:34.342] [TTS_DONE]
+[02:49:40.796] [USER:ACCEPTED] Robert, follow me. (audio=2.00s | lat=3.82s | rtf=1.913 | logp=-0.080 | nosp=0.000 | delay=6.45s)
+[02:49:40.889] [ROBOT] Okay, I am following you.
+[02:49:42.987] [TTS_DONE]
+[02:49:42.989] [ROBOT] Please walk slowly so that I can follow you from behind.
+[02:49:46.314] [TTS_DONE]
+[02:49:46.389] [ROBOT] Please say this is the location if you already in the location.
+[02:49:49.942] [TTS_DONE]
+[02:49:52.989] [ROBOT] Please say this is the location if you already in the location.
+[02:49:56.555] [TTS_DONE]
+[02:49:59.589] [ROBOT] Please say this is the location if you already in the location.
+[02:50:03.126] [TTS_DONE]
+[02:50:17.200] [USER:ACCEPTED] This is the location. (audio=1.72s | lat=2.81s | rtf=1.637 | logp=-0.031 | nosp=0.000 | delay=14.07s)
+[02:50:17.389] [ROBOT] We have arrived. Stepping back to find you and the bag.
+[02:50:20.788] [TTS_DONE]
+[02:50:24.611] [ROBOT] Please point to the bag you want me to carry.
+[02:50:27.313] [TTS_DONE]
+[02:50:27.389] [ROBOT] Which bag should I take?
+[02:50:29.065] [TTS_DONE]
+[02:50:29.689] [ROBOT] I already know which bag you are pointing to. You are pointing to the bag on your left side.
+[02:50:34.950] [TTS_DONE]
+[02:50:52.599] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=6.99s | lat=0.00s | delay=17.65s)
+[02:50:55.277] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=3.12s | lat=0.00s | delay=20.33s)
+[02:51:17.589] [ROBOT] I have the bag. I am returning to the starting point.
+[02:51:20.766] [TTS_DONE]
+[02:51:37.618] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-20.4dBFS | delay=16.85s)
+[02:51:39.531] [STT:REJECTED] First is the focus (reason=low_logprob | raw="First is the focus" | audio=1.68s | lat=2.83s | rtf=1.686 | logp=-1.137 | nosp=0.000 | delay=18.76s)
+[02:51:40.198] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.47s | lat=0.00s | frames=4 | peak=-18.4dBFS | delay=19.43s)
+[02:51:52.617] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-13.0dBFS | delay=31.85s)
+[02:52:11.875] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-17.7dBFS | delay=51.11s)
+[02:52:33.474] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=72.71s)
+[02:52:49.071] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.71s | lat=0.00s | frames=4 | peak=-17.7dBFS | delay=88.31s)
+[02:52:49.591] [ROBOT] I have returned to the starting point. I will put down the bag now.
+[02:52:53.609] [TTS_DONE]
+[02:53:03.815] [STT:REJECTED] So (reason=low_logprob | raw="So" | audio=1.10s | lat=2.69s | rtf=2.441 | logp=-3.797 | nosp=0.000 | delay=10.21s)
+[02:53:03.824] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.13s | lat=0.00s | delay=10.21s)
+[02:53:06.399] [ROBOT] I have placed the bag down. Task completed.
+[02:53:09.800] [TTS_DONE]
+[02:53:17.149] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=7.35s)

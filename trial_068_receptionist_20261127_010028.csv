@@ -1,0 +1,84 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T01:00:55.609,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.11,0.00,0.000,,,24.67
+2026-11-27T01:00:58.304,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T01:01:01.539,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T01:01:10.924,1,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",My name is Alex.,My name is Alex.,1.59,2.91,1.832,-0.137,0.000,4.96
+2026-11-27T01:01:24.001,2,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Alex. What is your interest? Please answer with: my interest is, then your interest.",My interest is food salt.,My interest is food salt.,2.76,2.79,1.010,-0.918,0.000,5.99
+2026-11-27T01:01:35.956,3,asr_accepted,accepted,ok,receptionist,cpp,"Alex, your interest is Food Salt. Is that correct? Please say robot yes, or robot no.","Robot, yes.","Robot, yes.",1.74,2.84,1.631,-0.704,0.000,5.01
+2026-11-27T01:01:53.625,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the beverage area.,the robot is this or are you,,2.92,2.94,1.009,-1.880,0.000,14.99
+2026-11-27T01:01:55.070,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.02,0.00,0.000,,,16.44
+2026-11-27T01:01:57.290,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.08,0.00,0.000,,,18.66
+2026-11-27T01:01:57.538,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-27T01:02:00.735,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-27T01:02:05.299,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,There are 3 drinks on the table.,,,1.02,0.00,0.000,,,2.48
+2026-11-27T01:02:08.226,,robot_prompt_unanswered,unanswered,,receptionist,cpp,There are 3 drinks on the table.,,,,,,,,
+2026-11-27T01:02:19.612,4,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please answer with: my favorite drink is, then the drink.",My favorite drink is water,My favorite drink is water,2.70,2.99,1.106,-0.209,0.000,6.13
+2026-11-27T01:02:30.200,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Your favorite drink is Water. Is that correct? Please say robot yes, or robot no.",Robot yes,,1.56,2.90,1.862,-1.655,0.000,4.92
+2026-11-27T01:02:36.018,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Your favorite drink is Water. Is that correct? Please say robot yes, or robot no.",,,1.02,0.00,0.000,,,10.74
+2026-11-27T01:02:37.338,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Your favorite drink is Water. Is that correct? Please say robot yes, or robot no.",,,,,,,,
+2026-11-27T01:02:44.026,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,1.05,0.00,0.000,,,3.72
+2026-11-27T01:02:45.182,5,asr_accepted,accepted,ok,receptionist,cpp,"Please say robot yes, or robot no.","Robot, yes.","Robot, yes.",1.59,2.86,1.798,-0.582,0.000,4.88
+2026-11-27T01:02:47.639,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Your Water is on the right of the table.,,,,,,,,
+2026-11-27T01:02:55.626,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,this is a little bit,,1.05,2.95,2.811,-2.517,0.000,4.44
+2026-11-27T01:02:58.647,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,"Wait, it's up.",,1.44,3.01,2.092,-1.196,0.000,7.46
+2026-11-27T01:03:01.529,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,WHAT?!,,1.35,2.87,2.123,-2.707,0.000,10.34
+2026-11-27T01:03:01.635,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.05,0.00,0.000,,,10.45
+2026-11-27T01:03:04.154,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.05,0.00,0.000,,,12.96
+2026-11-27T01:03:05.326,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.02,0.00,0.000,,,14.14
+2026-11-27T01:03:06.003,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,ERROR,,1.95,2.86,1.466,-3.942,0.000,14.81
+2026-11-27T01:03:16.268,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,"HAPPA SIVOLI, SAY MAN LA HAWAI",,5.28,3.24,0.614,-2.634,0.000,25.08
+2026-11-27T01:03:19.402,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,Mucha! Where did I go?,,3.12,3.12,0.999,-2.164,0.000,28.21
+2026-11-27T01:03:22.404,6,asr_accepted,accepted,ok,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,"Jai, jai, jai","Jai,",2.46,2.99,1.215,-0.802,0.000,31.21
+2026-11-27T01:03:25.183,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.56,0.00,0.000,,,33.99
+2026-11-27T01:03:25.349,7,asr_accepted,accepted,ok,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,Bravo!,Bravo!,2.35,2.93,1.248,-0.876,0.000,34.16
+2026-11-27T01:03:26.323,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the living room. A guest is waiting there.,,,1.08,0.00,0.000,,,35.13
+2026-11-27T01:03:35.715,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello Yesaya, this is Alex. He is male, wearing a black shirt, with black hair. Favorite drink is Water, and interest is Food Salt.",,,,,,,,
+2026-11-27T01:03:43.541,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Alex, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.02,0.00,0.000,,,1.64
+2026-11-27T01:03:46.871,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Alex, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.17,0.00,0.000,,,4.97
+2026-11-27T01:03:48.191,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Alex, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.","Tell us, what's wrong?",,1.41,3.02,2.137,-2.061,0.000,6.29
+2026-11-27T01:03:51.616,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Alex, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",I'll go upstairs first,,1.63,2.94,1.806,-2.049,0.000,9.71
+2026-11-27T01:03:54.510,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Alex, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",Palada.,,1.20,2.89,2.407,-4.917,0.000,12.61
+2026-11-27T01:03:56.350,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Alex, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.08,0.00,0.000,,,14.45
+2026-11-27T01:03:57.790,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Alex, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.08,0.00,0.000,,,15.89
+2026-11-27T01:03:58.692,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Alex, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,,,,,,
+2026-11-27T01:04:05.538,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please sit on the seat I am pointing at.,,,,,,,,
+2026-11-27T01:04:06.727,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Ach!,,1.26,2.87,2.278,-3.625,0.000,1.19
+2026-11-27T01:04:10.000,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.05,0.00,0.000,,,2.84
+2026-11-27T01:04:26.656,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T01:04:29.938,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T01:04:39.485,8,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please answer with: my name is, then your name.",My name is Brian.,My name is Brian.,1.77,2.90,1.637,-0.074,0.000,5.12
+2026-11-27T01:04:52.271,9,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Brian. What is your interest? Please answer with: my interest is, then your interest.",my interest is robotics.,my interest is robotics.,2.61,2.81,1.077,-0.577,0.000,5.87
+2026-11-27T01:05:03.949,10,asr_accepted,accepted,ok,receptionist,cpp,"Brian, your interest is Robotics. Is that correct? Please say robot yes, or robot no.","Robot, yes.","Robot, yes.",1.84,2.82,1.538,-0.499,0.000,5.20
+2026-11-27T01:05:06.844,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the beverage area.,Absolutely.,,1.26,2.89,2.292,-2.661,0.000,0.23
+2026-11-27T01:05:14.946,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.02,0.00,0.000,,,8.33
+2026-11-27T01:05:16.324,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.05,0.00,0.000,,,9.71
+2026-11-27T01:05:20.644,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.05,0.00,0.000,,,14.03
+2026-11-27T01:05:21.274,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please follow me to the beverage area.,,,1.08,0.00,0.000,,,14.66
+2026-11-27T01:05:26.000,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please follow me to the beverage area.,Nice to meet you.,,1.77,2.74,1.547,-1.937,0.000,19.39
+2026-11-27T01:05:26.038,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-27T01:05:28.835,,asr_rejected,rejected,low_logprob,receptionist,cpp,This is the beverage area. Please stand on my left.,I don't think that's right.,,1.52,2.83,1.864,-1.317,0.000,2.80
+2026-11-27T01:05:29.221,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-27T01:05:33.423,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,There are 2 drinks on the table.,,,1.41,0.00,0.000,,,2.11
+2026-11-27T01:05:34.832,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,There are 2 drinks on the table.,,,1.17,0.00,0.000,,,3.52
+2026-11-27T01:05:37.114,,robot_prompt_unanswered,unanswered,,receptionist,cpp,There are 2 drinks on the table.,,,,,,,,
+2026-11-27T01:05:47.638,11,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please answer with: my favorite drink is, then the drink.",My favorite drink is soda.,My favorite drink is soda.,1.86,2.96,1.590,-0.221,0.000,5.27
+2026-11-27T01:05:47.749,,dropped_tts_mute,dropped,tts_echo_or_muted,receptionist,cpp,"Your favorite drink is Soda. Is that correct? Please say robot yes, or robot no.",,,2.76,0.00,0.000,,,0.01
+2026-11-27T01:05:57.947,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Your favorite drink is Soda. Is that correct? Please say robot yes, or robot no.",But yes,,1.11,2.74,2.468,-1.740,0.000,4.30
+2026-11-27T01:05:58.441,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Your favorite drink is Soda. Is that correct? Please say robot yes, or robot no.",,,1.02,0.00,0.000,,,4.79
+2026-11-27T01:06:05.738,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Your favorite drink is Soda. Is that correct? Please say robot yes, or robot no.",,,,,,,,
+2026-11-27T01:06:11.640,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please say robot yes, or robot no.",,,1.38,0.00,0.000,,,2.94
+2026-11-27T01:06:13.252,12,asr_accepted,accepted,ok,receptionist,cpp,"Please say robot yes, or robot no.","Robot, yes.","Robot, yes.",1.20,2.90,2.413,-0.253,0.000,4.55
+2026-11-27T01:06:15.938,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Your Soda is on the right of the table.,,,,,,,,
+2026-11-27T01:06:27.783,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",of what's bling?,,1.53,2.81,1.840,-2.183,0.000,4.79
+2026-11-27T01:06:36.328,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",,,1.02,0.00,0.000,,,13.33
+2026-11-27T01:06:38.157,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",,,1.05,0.00,0.000,,,15.16
+2026-11-27T01:06:40.587,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",,,1.02,0.00,0.000,,,17.59
+2026-11-27T01:06:46.017,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",,,1.05,0.00,0.000,,,23.02
+2026-11-27T01:06:47.734,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",Lots of event to take care of that.,,3.63,2.84,0.782,-1.363,0.000,24.74
+2026-11-27T01:06:48.297,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",,,1.11,0.00,0.000,,,25.30
+2026-11-27T01:06:49.197,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",,,1.02,0.00,0.000,,,26.20
+2026-11-27T01:06:50.626,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",highlight that for everyone.,,1.89,2.88,1.525,-3.605,0.000,27.63
+2026-11-27T01:06:59.156,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",,,1.59,0.00,0.000,,,36.16
+2026-11-27T01:07:00.407,13,asr_accepted,accepted,ok,receptionist,cpp,"Please follow me to the living room. The first guest is Alex. He is male, wearing a black shirt, with black hair.",Did you need that?,Did you need that?,1.62,2.86,1.767,-0.394,0.000,37.41
+2026-11-27T01:07:08.604,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello Yesaya, this is Brian. He is male, wearing a black shirt. Favorite drink is Soda, and interest is Robotics.",,,,,,,,
+2026-11-27T01:07:21.804,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"Brian, this is our host, Yesaya. Favorite drink is Coke, and interest is Robotics.",,,1.02,0.00,0.000,,,7.49

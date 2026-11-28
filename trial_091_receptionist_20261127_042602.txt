@@ -1,0 +1,10 @@
+========================================================================
+Trial       : 091
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T04:26:02
+TXT Log     : /home/cyan/athome_hri_logs/trial_091_receptionist_20261127_042602.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_091_receptionist_20261127_042602.csv
+========================================================================
+[04:26:02.616] [ROBOT] I am going to the door.
+[04:26:19.943] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.6dBFS | delay=17.33s)

@@ -1,0 +1,21 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T17:54:40.202,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,,Robot for Login,,1.92,1.69,0.878,-1.275,0.000,
+2026-11-26T17:54:46.623,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,0.48,0.00,0.000,,,
+2026-11-26T17:54:51.295,1,asr_accepted,accepted,ok,help_me_carry,cpp,,"Robot, follow me.","Robot, follow me.",1.35,3.37,2.497,-0.245,0.000,
+2026-11-26T17:54:57.901,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,0.51,0.00,0.000,,,1.28
+2026-11-26T17:54:58.681,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,0.87,0.00,0.000,,,2.06
+2026-11-26T17:54:59.601,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,,,,,,
+2026-11-26T17:55:06.136,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,1.17,0.00,0.000,,,2.91
+2026-11-26T17:55:06.298,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-26T17:55:11.401,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.72,0.00,0.000,,,1.51
+2026-11-26T17:55:12.481,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,1.02,0.00,0.000,,,2.59
+2026-11-26T17:55:12.901,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-26T17:55:20.401,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.84,0.00,0.000,,,3.77
+2026-11-26T17:55:21.210,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,1.23,0.00,0.000,,,4.58
+2026-11-26T17:55:23.467,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.93,0.00,0.000,,,6.84
+2026-11-26T17:55:26.373,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.99,0.00,0.000,,,9.74
+2026-11-26T17:55:30.209,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,0.87,0.00,0.000,,,13.58
+2026-11-26T17:55:32.999,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,1.56,0.00,0.000,,,16.37
+2026-11-26T17:55:35.490,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Please say this is the location if you already in the location.,,,1.41,0.00,0.000,,,18.86
+2026-11-26T17:55:35.602,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-26T17:55:40.469,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,I lost sight of you. Please stand in front of me.,,,0.81,0.00,0.000,,,1.59

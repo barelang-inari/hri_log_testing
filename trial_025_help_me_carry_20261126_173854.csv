@@ -1,0 +1,32 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T17:39:00.440,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,i cant see you! please stand in front of me!,,,,,,,,
+2026-11-26T17:39:03.537,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,i cant see you! please stand in front of me!,,,,,,,,
+2026-11-26T17:39:14.740,1,asr_accepted,accepted,ok,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",Robot follow me.,Robot follow me.,1.32,3.43,2.591,-0.545,0.000,6.41
+2026-11-26T17:39:21.021,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,"Okay, I am following you. Please walk slowly so that I can follow you from behind.",,,,,,,,
+2026-11-26T17:39:24.577,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.69,0.00,0.000,,,1.47
+2026-11-26T17:39:26.880,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,1.35,0.00,0.000,,,3.77
+2026-11-26T17:39:27.989,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,1.11,0.00,0.000,,,4.88
+2026-11-26T17:39:28.885,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,1.08,0.00,0.000,,,5.77
+2026-11-26T17:39:36.096,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,12.98
+2026-11-26T17:39:39.893,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,16.78
+2026-11-26T17:39:40.746,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.87,0.00,0.000,,,17.63
+2026-11-26T17:39:44.372,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,21.26
+2026-11-26T17:39:45.367,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,Person following is not ready.,Music,,1.71,3.25,1.897,-7.710,0.000,22.26
+2026-11-26T17:39:48.821,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,Person following is not ready.,So now I'm going to get,,1.59,3.45,2.168,-2.003,0.000,25.71
+2026-11-26T17:39:58.111,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.87,0.00,0.000,,,35.00
+2026-11-26T17:39:59.560,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,36.45
+2026-11-26T17:40:01.523,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.87,0.00,0.000,,,38.41
+2026-11-26T17:40:13.341,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,50.23
+2026-11-26T17:40:33.479,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,70.37
+2026-11-26T17:40:38.555,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,1.02,0.00,0.000,,,75.44
+2026-11-26T17:40:41.713,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.90,0.00,0.000,,,78.60
+2026-11-26T17:40:44.613,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,1.38,0.00,0.000,,,81.50
+2026-11-26T17:40:45.126,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,82.02
+2026-11-26T17:40:45.895,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.93,0.00,0.000,,,82.78
+2026-11-26T17:40:46.704,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,83.59
+2026-11-26T17:40:47.134,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,84.02
+2026-11-26T17:40:52.941,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,Person following is not ready.,And,,1.89,3.28,1.737,-5.183,0.000,89.83
+2026-11-26T17:41:03.175,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.84,0.00,0.000,,,100.06
+2026-11-26T17:41:08.943,,dropped_silero_vad,dropped,silero_non_speech,help_me_carry,cpp,Person following is not ready.,,,1.89,0.00,0.000,,,105.83
+2026-11-26T17:41:09.401,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,0.90,0.00,0.000,,,106.29
+2026-11-26T17:41:22.882,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,Person following is not ready.,,,1.62,0.00,0.000,,,119.77

@@ -1,0 +1,111 @@
+========================================================================
+Trial       : 052
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T20:42:58
+TXT Log     : /home/cyan/athome_hri_logs/trial_052_help_me_carry_20261126_204258.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_052_help_me_carry_20261126_204258.csv
+========================================================================
+[20:43:00.100] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.39s | lat=0.00s | frames=1 | peak=-26.6dBFS)
+[20:43:00.666] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.57s | lat=0.00s | frames=5 | peak=-26.1dBFS)
+[20:43:01.664] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[20:43:06.548] [TTS_DONE]
+[20:43:14.982] [STT:REJECTED] but follow me. (reason=low_logprob | raw="but follow me." | audio=1.48s | lat=2.77s | rtf=1.866 | logp=-1.703 | nosp=0.000 | delay=8.43s)
+[20:43:17.691] [STT:REJECTED] Amen. (reason=low_logprob | raw="Amen." | audio=1.67s | lat=2.61s | rtf=1.564 | logp=-3.190 | nosp=0.000 | delay=11.14s)
+[20:43:20.003] [STT:REJECTED] We're going to have a quick break. (reason=low_logprob | raw="We're going to have a quick break." | audio=0.94s | lat=2.30s | rtf=2.446 | logp=-2.032 | nosp=0.000 | delay=13.45s)
+[20:43:22.144] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.5dBFS | delay=15.60s)
+[20:43:23.746] [USER:ACCEPTED] Robot, follow me. (audio=1.75s | lat=2.70s | rtf=1.541 | logp=-0.459 | nosp=0.000 | delay=17.20s)
+[20:43:23.752] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.35s | lat=0.00s | delay=17.20s)
+[20:43:23.764] [ROBOT] Okay, I am following you. Please walk slowly so that I can follow you from behind.
+[20:43:29.068] [TTS_DONE]
+[20:43:30.303] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.45s | lat=0.00s | frames=2 | peak=-23.1dBFS | delay=1.23s)
+[20:43:32.164] [ROBOT] Please say this is the location if you already in the location.
+[20:43:35.727] [TTS_DONE]
+[20:43:38.764] [ROBOT] Please say this is the location if you already in the location.
+[20:43:42.339] [TTS_DONE]
+[20:43:45.364] [ROBOT] Please say this is the location if you already in the location.
+[20:43:48.950] [TTS_DONE]
+[20:43:52.081] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.5dBFS | delay=3.13s)
+[20:43:59.281] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.7dBFS | delay=10.33s)
+[20:43:59.821] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.1dBFS | delay=10.87s)
+[20:44:02.610] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=2 | peak=-22.8dBFS | delay=13.66s)
+[20:44:04.800] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-24.0dBFS | delay=15.85s)
+[20:44:09.571] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.9dBFS | delay=20.62s)
+[20:44:11.737] [USER:ACCEPTED] This is the location. (audio=1.64s | lat=2.73s | rtf=1.665 | logp=-0.053 | nosp=0.000 | delay=22.79s)
+[20:44:11.864] [ROBOT] We have arrived. Stepping back to find you and the bag.
+[20:44:15.254] [TTS_DONE]
+[20:44:17.665] [ROBOT] Please point to the bag you want me to carry.
+[20:44:20.412] [TTS_DONE]
+[20:44:20.464] [ROBOT] Which bag should I take?
+[20:44:22.118] [TTS_DONE]
+[20:44:24.065] [ROBOT] I already know which bag you are pointing to. You are pointing to the bag on your right side.
+[20:44:29.329] [TTS_DONE]
+[20:44:30.568] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.45s | lat=0.00s | frames=2 | peak=-23.8dBFS | delay=1.24s)
+[20:44:31.858] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.99s | lat=0.00s | frames=2 | peak=-22.7dBFS | delay=2.53s)
+[20:44:36.147] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-22.8dBFS | delay=6.82s)
+[20:44:36.979] [STT:REJECTED] Exactly. (reason=low_logprob | raw="Exactly." | audio=0.82s | lat=2.62s | rtf=3.179 | logp=-3.418 | nosp=0.000 | delay=7.65s)
+[20:44:37.557] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.0dBFS | delay=8.23s)
+[20:44:38.337] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.90s | lat=0.00s | frames=3 | peak=-20.8dBFS | delay=9.01s)
+[20:44:39.731] [STT:REJECTED] We'll be right back. (reason=low_logprob | raw="We'll be right back." | audio=1.59s | lat=2.75s | rtf=1.726 | logp=-1.025 | nosp=0.000 | delay=10.40s)
+[20:44:40.918] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-23.3dBFS | delay=11.59s)
+[20:44:48.871] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=6.99s | lat=0.00s | delay=19.54s)
+[20:44:51.550] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=3.15s | lat=0.00s | delay=22.22s)
+[20:45:02.913] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.38s | lat=0.00s | delay=33.58s)
+[20:45:06.864] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.8dBFS | delay=37.54s)
+[20:45:11.244] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.2dBFS | delay=41.92s)
+[20:45:13.864] [ROBOT] I have the bag. I am returning to the starting point.
+[20:45:17.043] [TTS_DONE]
+[20:45:18.863] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.99s | lat=0.00s | frames=2 | peak=-23.5dBFS | delay=1.82s)
+[20:45:19.583] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-22.2dBFS | delay=2.54s)
+[20:45:22.642] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.93s | lat=0.00s | frames=3 | peak=-22.0dBFS | delay=5.60s)
+[20:45:23.392] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=7 | peak=-21.9dBFS | delay=6.35s)
+[20:45:24.668] [STT:REJECTED] Yay! (reason=low_logprob | raw="Yay!" | audio=0.97s | lat=2.58s | rtf=2.660 | logp=-3.928 | nosp=0.000 | delay=7.63s)
+[20:45:27.052] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-24.7dBFS | delay=10.01s)
+[20:45:29.784] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=3 | peak=-22.6dBFS | delay=12.74s)
+[20:45:31.941] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=2 | peak=-26.5dBFS | delay=14.90s)
+[20:45:32.451] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-25.1dBFS | delay=15.41s)
+[20:45:33.411] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=2 | peak=-23.1dBFS | delay=16.37s)
+[20:45:35.961] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-20.2dBFS | delay=18.92s)
+[20:45:41.001] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=2 | peak=-23.6dBFS | delay=23.96s)
+[20:45:43.040] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=26.00s)
+[20:45:43.820] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-21.8dBFS | delay=26.78s)
+[20:45:46.373] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.99s | lat=0.00s | frames=2 | peak=-23.2dBFS | delay=29.33s)
+[20:45:48.051] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.90s | lat=0.00s | frames=2 | peak=-24.7dBFS | delay=31.01s)
+[20:45:48.472] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-26.6dBFS | delay=31.43s)
+[20:45:49.610] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.99s | lat=0.00s | frames=4 | peak=-22.0dBFS | delay=32.57s)
+[20:45:50.631] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=5 | peak=-24.9dBFS | delay=33.59s)
+[20:45:52.579] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-20.6dBFS | delay=35.54s)
+[20:45:52.972] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-24.6dBFS | delay=35.93s)
+[20:45:55.610] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.56s | lat=0.00s | frames=6 | peak=-21.2dBFS | delay=38.57s)
+[20:45:56.630] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-21.5dBFS | delay=39.59s)
+[20:45:58.129] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.56s | lat=0.00s | frames=7 | peak=-19.2dBFS | delay=41.09s)
+[20:45:59.060] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=9 | peak=-22.5dBFS | delay=42.02s)
+[20:46:04.338] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.41s | lat=0.00s | frames=7 | peak=-21.8dBFS | delay=47.30s)
+[20:46:05.146] [STT:REJECTED] Probably not. (reason=low_logprob | raw="Probably not." | audio=1.95s | lat=2.49s | rtf=1.278 | logp=-3.509 | nosp=0.000 | delay=48.10s)
+[20:46:06.768] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-22.1dBFS | delay=49.73s)
+[20:46:08.091] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=7 | peak=-20.1dBFS | delay=51.05s)
+[20:46:08.166] [ROBOT] I have returned to the starting point. I will put down the bag now.
+[20:46:12.216] [TTS_DONE]
+[20:46:22.481] [STT:REJECTED] So (reason=low_logprob | raw="So" | audio=0.56s | lat=2.45s | rtf=4.400 | logp=-4.643 | nosp=0.000 | delay=10.26s)
+[20:46:22.489] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.80s | lat=0.00s | delay=10.27s)
+[20:46:24.898] [ROBOT] I have placed the bag down. Task completed.
+[20:46:28.291] [TTS_DONE]
+[20:46:30.376] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-24.6dBFS | delay=2.09s)
+[20:46:42.015] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=4 | peak=-20.2dBFS | delay=13.72s)
+[20:46:42.945] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.38s | lat=0.00s | frames=7 | peak=-21.7dBFS | delay=14.65s)
+[20:46:43.665] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=5 | peak=-22.0dBFS | delay=15.37s)
+[20:46:44.595] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.96s | lat=0.00s | frames=5 | peak=-20.7dBFS | delay=16.30s)
+[20:46:45.104] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.90s | lat=0.00s | frames=3 | peak=-21.9dBFS | delay=16.81s)
+[20:46:46.004] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.26s | lat=0.00s | frames=7 | peak=-20.8dBFS | delay=17.71s)
+[20:46:46.634] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-23.4dBFS | delay=18.34s)
+[20:46:49.485] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=3 | peak=-22.5dBFS | delay=21.19s)
+[20:46:53.834] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=6 | peak=-22.4dBFS | delay=25.54s)
+[20:46:54.553] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.99s | lat=0.00s | frames=2 | peak=-23.7dBFS | delay=26.26s)
+[20:46:59.830] [STT:REJECTED] I don't know what to do for a barista. (reason=low_logprob | raw="I don't know what to do for a barista." | audio=1.56s | lat=2.74s | rtf=1.758 | logp=-1.273 | nosp=0.000 | delay=31.54s)
+[20:47:02.203] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.93s | lat=0.00s | frames=2 | peak=-22.9dBFS | delay=33.91s)
+[20:47:04.572] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.96s | lat=0.00s | frames=3 | peak=-22.1dBFS | delay=36.28s)
+[20:47:05.353] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.4dBFS | delay=37.06s)
+[20:47:05.982] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.6dBFS | delay=37.69s)
+[20:47:09.973] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.3dBFS | delay=41.68s)
+[20:47:11.022] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-23.1dBFS | delay=42.73s)
+[20:47:12.132] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=4 | peak=-23.2dBFS | delay=43.84s)

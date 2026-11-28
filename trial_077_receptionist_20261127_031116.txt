@@ -1,0 +1,113 @@
+========================================================================
+Trial       : 077
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T03:11:16
+TXT Log     : /home/cyan/athome_hri_logs/trial_077_receptionist_20261127_031116.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_077_receptionist_20261127_031116.csv
+========================================================================
+[03:11:18.996] [ROBOT] I am going to the door.
+[03:11:20.574] [TTS_DONE]
+[03:11:24.976] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-17.7dBFS | delay=4.40s)
+[03:11:33.096] [ROBOT] Please stand in front of me.
+[03:11:35.215] [TTS_DONE]
+[03:11:41.197] [ROBOT] Please stand in front of me.
+[03:11:42.821] [STT:REJECTED] Right. (reason=low_logprob | raw="Right." | audio=1.27s | lat=2.96s | rtf=2.329 | logp=-2.750 | nosp=0.000 | delay=1.62s)
+[03:11:43.262] [TTS_DONE]
+[03:11:53.654] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-18.1dBFS | delay=10.39s)
+[03:11:55.865] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[03:11:59.046] [TTS_DONE]
+[03:11:59.096] [ROBOT] What is your name? Please say: my name is, then your name.
+[03:12:03.092] [TTS_DONE]
+[03:12:07.449] [USER:ACCEPTED] His name is Zo. (audio=1.08s | lat=2.84s | rtf=2.631 | logp=-1.040 | nosp=0.000 | delay=4.36s)
+[03:12:07.596] [ROBOT] Nice to meet you, Zo. What is your interest? Please say: my interest is, then your interest.
+[03:12:14.317] [TTS_DONE]
+[03:12:17.142] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-17.9dBFS | delay=2.83s)
+[03:12:18.812] [USER:ACCEPTED] is... (audio=1.32s | lat=2.74s | rtf=2.076 | logp=-0.475 | nosp=0.000 | delay=4.49s)
+[03:12:18.896] [ROBOT] Sorry, please say: my interest is, then your interest.
+[03:12:22.681] [TTS_DONE]
+[03:12:27.511] [STT:REJECTED] Hintrass is robotics. (reason=low_logprob | raw="Hintrass is robotics." | audio=1.50s | lat=2.89s | rtf=1.927 | logp=-2.134 | nosp=0.000 | delay=4.83s)
+[03:12:30.899] [ROBOT] Sorry, please say: my interest is, then your interest.
+[03:12:34.721] [TTS_DONE]
+[03:12:39.747] [USER:ACCEPTED] interest is robotics (audio=1.77s | lat=2.83s | rtf=1.597 | logp=-0.132 | nosp=0.000 | delay=5.03s)
+[03:12:39.896] [ROBOT] Zo, your interest is Robotics. Is that correct? Please say yes, correct, or no, wrong.
+[03:12:46.502] [TTS_DONE]
+[03:12:51.586] [USER:ACCEPTED] Yes, correct. (audio=1.46s | lat=2.90s | rtf=1.984 | logp=-0.161 | nosp=0.000 | delay=5.08s)
+[03:12:51.696] [ROBOT] Please follow me to the beverage area.
+[03:12:54.177] [TTS_DONE]
+[03:13:02.409] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.4dBFS | delay=8.23s)
+[03:13:13.396] [ROBOT] This is the beverage area. Please stand on my left.
+[03:13:16.616] [TTS_DONE]
+[03:13:22.356] [ROBOT] What is your favorite drink? Please say: my favorite drink is, then the drink.
+[03:13:27.200] [TTS_DONE]
+[03:13:32.633] [USER:ACCEPTED] My favorite drink is water. (audio=2.00s | lat=2.85s | rtf=1.429 | logp=-0.110 | nosp=0.000 | delay=5.43s)
+[03:13:32.800] [ROBOT] Your favorite drink is Water. Is that correct or wrong?
+[03:13:36.354] [TTS_DONE]
+[03:13:41.499] [USER:ACCEPTED] Yes, correct. (audio=1.34s | lat=2.81s | rtf=2.106 | logp=-0.362 | nosp=0.000 | delay=5.15s)
+[03:13:41.696] [ROBOT] Your Water is on the right of the table.
+[03:13:43.967] [TTS_DONE]
+[03:13:43.997] [ROBOT] Please follow me to the living room.
+[03:13:46.265] [TTS_DONE]
+[03:14:25.848] [ROBOT] Please sit on the seat I am pointing at.
+[03:14:28.387] [TTS_DONE]
+[03:14:32.696] [ROBOT] I am going to the door.
+[03:14:34.317] [TTS_DONE]
+[03:14:51.541] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-12.9dBFS | delay=17.22s)
+[03:14:53.307] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[03:14:56.485] [TTS_DONE]
+[03:14:56.496] [ROBOT] What is your name? Please say: my name is, then your name.
+[03:15:00.497] [TTS_DONE]
+[03:15:05.261] [USER:ACCEPTED] is there (audio=1.53s | lat=2.79s | rtf=1.826 | logp=-0.812 | nosp=0.000 | delay=4.76s)
+[03:15:05.296] [ROBOT] Sorry, please say: my name is, then your name.
+[03:15:08.645] [TTS_DONE]
+[03:15:14.177] [USER:ACCEPTED] My name is Yeh Saya. (audio=1.93s | lat=3.00s | rtf=1.555 | logp=-0.555 | nosp=0.000 | delay=5.53s)
+[03:15:14.296] [ROBOT] Nice to meet you, Yeh Saya. What is your interest? Please say: my interest is, then your interest.
+[03:15:20.469] [TTS_DONE]
+[03:15:25.133] [USER:ACCEPTED] interest this (audio=1.38s | lat=2.84s | rtf=2.056 | logp=-0.261 | nosp=0.000 | delay=4.66s)
+[03:15:25.196] [ROBOT] Sorry, please say: my interest is, then your interest.
+[03:15:28.031] [STT:DROPPED]  Nonton film. (reason=tts_echo_or_muted | audio=1.64s | lat=2.89s | rtf=1.758 | logp=-0.344 | nosp=0.000 | delay=2.83s)
+[03:15:29.001] [TTS_DONE]
+[03:15:32.129] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=4 | peak=-9.2dBFS | delay=3.13s)
+[03:15:33.658] [USER:ACCEPTED] my interest this (audio=1.41s | lat=2.81s | rtf=1.993 | logp=-0.336 | nosp=0.000 | delay=4.66s)
+[03:15:33.696] [ROBOT] Sorry, please say: my interest is, then your interest.
+[03:15:37.495] [TTS_DONE]
+[03:15:42.327] [USER:ACCEPTED] is swimming. (audio=1.48s | lat=2.84s | rtf=1.914 | logp=-0.393 | nosp=0.000 | delay=4.83s)
+[03:15:42.496] [ROBOT] Yeh Saya, your interest is Swimming. Is that correct? Please say yes, correct, or no, wrong.
+[03:15:49.147] [TTS_DONE]
+[03:15:53.460] [STT:REJECTED] Deporting Humanity. (reason=low_logprob | raw="Deporting Humanity." | audio=0.75s | lat=3.00s | rtf=4.008 | logp=-4.870 | nosp=0.000 | delay=4.31s)
+[03:16:01.196] [ROBOT] Please say yes, correct, or no, wrong.
+[03:16:04.160] [TTS_DONE]
+[03:16:09.433] [USER:ACCEPTED] Correct. (audio=1.20s | lat=2.92s | rtf=2.441 | logp=-0.453 | nosp=0.000 | delay=5.27s)
+[03:16:09.596] [ROBOT] Please follow me to the beverage area.
+[03:16:12.090] [TTS_DONE]
+[03:16:21.567] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.9dBFS | delay=9.48s)
+[03:16:31.596] [ROBOT] This is the beverage area. Please stand on my left.
+[03:16:34.777] [TTS_DONE]
+[03:16:40.713] [ROBOT] What is your favorite drink? Please say: my favorite drink is, then the drink.
+[03:16:45.537] [TTS_DONE]
+[03:16:51.764] [USER:ACCEPTED] My favorite drink is water. (audio=2.76s | lat=2.88s | rtf=1.043 | logp=-0.310 | nosp=0.000 | delay=6.23s)
+[03:16:51.896] [ROBOT] Your favorite drink is Water. Is that correct or wrong?
+[03:16:55.506] [TTS_DONE]
+[03:17:00.749] [USER:ACCEPTED] Correct. (raw="Hai. Correct." | audio=1.05s | lat=2.97s | rtf=2.834 | logp=-2.524 | nosp=0.000 | delay=5.24s)
+[03:17:00.896] [ROBOT] Your Water is on the left of the table.
+[03:17:03.160] [TTS_DONE]
+[03:17:03.197] [ROBOT] Please follow me to the living room.
+[03:17:05.465] [TTS_DONE]
+[03:17:05.466] [ROBOT] The first guest is Zo. He is male, wearing a black shirt and black pants, with black hair.
+[03:17:11.650] [TTS_DONE]
+[03:17:17.992] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.6dBFS | delay=6.34s)
+[03:17:21.202] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.6dBFS | delay=9.55s)
+[03:17:52.753] [ROBOT] Please sit on the seat I am pointing at.
+[03:17:55.297] [TTS_DONE]
+[03:18:03.616] [STT:REJECTED] Also it (reason=low_logprob | raw="Also it" | audio=1.33s | lat=2.84s | rtf=2.134 | logp=-1.643 | nosp=0.000 | delay=8.32s)
+[03:18:10.578] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.5dBFS | delay=15.28s)
+[03:18:14.357] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-16.2dBFS | delay=19.06s)
+[03:18:22.799] [ROBOT] hello, Zo, this is Yeh Saya. Yeh Saya's favorite drink is Water, and interest is Swimming.
+[03:18:29.024] [TTS_DONE]
+[03:18:34.979] [ROBOT] hello, Yeh Saya, this is Zo. Zo's favorite drink is Water, and interest is Robotics.
+[03:18:40.912] [TTS_DONE]
+[03:18:40.996] [ROBOT] Fahri and Zo share the same interest: Robotics.
+[03:18:44.498] [TTS_DONE]
+[03:18:44.596] [ROBOT] All guests are seated and introduced. Task complete.
+[03:18:48.169] [TTS_DONE]
+[03:18:55.597] [STT:REJECTED] Turn it up (reason=low_logprob | raw="Turn it up" | audio=1.61s | lat=2.98s | rtf=1.851 | logp=-3.336 | nosp=0.000 | delay=7.43s)

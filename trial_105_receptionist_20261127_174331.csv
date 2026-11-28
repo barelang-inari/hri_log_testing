@@ -1,0 +1,7 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T17:43:38.878,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.29,0.00,0.000,,,3.84
+2026-11-27T17:43:40.945,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Set up the first part,,1.92,2.90,1.509,-2.402,0.000,5.91
+2026-11-27T17:43:43.317,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.17,0.00,0.000,,,8.28
+2026-11-27T17:43:47.696,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.20,0.00,0.000,,,12.66
+2026-11-27T17:43:48.956,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.14,0.00,0.000,,,13.92
+2026-11-27T17:43:50.606,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.14,0.00,0.000,,,15.57

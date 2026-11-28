@@ -1,0 +1,55 @@
+========================================================================
+Trial       : 122
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-28T01:36:54
+TXT Log     : /home/cyan/athome_hri_logs/trial_122_help_me_carry_20261128_013654.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_122_help_me_carry_20261128_013654.csv
+========================================================================
+[01:36:56.459] [ROBOT] i cant see you! please stand in front of me!
+[01:36:59.547] [TTS_DONE]
+[01:36:59.559] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[01:37:04.408] [TTS_DONE]
+[01:37:09.825] [USER:ACCEPTED] Robot, follow me. (audio=1.74s | lat=2.89s | rtf=1.662 | logp=-0.215 | nosp=0.000 | delay=5.42s)
+[01:37:09.859] [ROBOT] Okay, I am following you.
+[01:37:11.905] [TTS_DONE]
+[01:37:11.959] [ROBOT] Please walk slowly so that I can follow you from behind.
+[01:37:15.319] [TTS_DONE]
+[01:37:15.360] [ROBOT] Please say this is the location if you already in the location.
+[01:37:18.947] [TTS_DONE]
+[01:37:21.959] [ROBOT] Please say this is the location if you already in the location.
+[01:37:25.515] [TTS_DONE]
+[01:37:26.753] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.81s | lat=0.00s | frames=1 | peak=-21.9dBFS | delay=1.24s)
+[01:37:28.560] [ROBOT] Please say this is the location if you already in the location.
+[01:37:32.129] [TTS_DONE]
+[01:37:49.119] [USER:ACCEPTED] This is the location. (audio=2.12s | lat=2.74s | rtf=1.289 | logp=-0.085 | nosp=0.000 | delay=16.99s)
+[01:37:49.260] [ROBOT] We have arrived. Stepping back to find you and the bag.
+[01:37:52.672] [TTS_DONE]
+[01:37:55.239] [ROBOT] Please point to the bag you want me to carry.
+[01:37:57.960] [TTS_DONE]
+[01:37:58.059] [ROBOT] Which bag should I take?
+[01:37:59.712] [TTS_DONE]
+[01:37:59.759] [ROBOT] I already know which bag you are pointing to. You are pointing to the bag on your right side.
+[01:38:05.041] [TTS_DONE]
+[01:38:07.341] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-19.7dBFS | delay=2.30s)
+[01:38:24.180] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=6.99s | lat=0.00s | delay=19.14s)
+[01:38:26.612] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.91s | lat=0.00s | delay=21.57s)
+[01:38:48.859] [ROBOT] I have the bag. I am returning to the starting point.
+[01:38:52.022] [TTS_DONE]
+[01:39:17.415] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=3 | peak=-18.7dBFS | delay=25.39s)
+[01:39:22.005] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.2dBFS | delay=29.98s)
+[01:39:26.955] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-15.3dBFS | delay=34.93s)
+[01:39:35.086] [STT:REJECTED] A year of Maragawa. (reason=low_logprob | raw="A year of Maragawa." | audio=1.44s | lat=2.81s | rtf=1.954 | logp=-1.649 | nosp=0.000 | delay=43.06s)
+[01:39:44.700] [STT:REJECTED] in (reason=low_logprob | raw="in" | audio=2.52s | lat=2.70s | rtf=1.072 | logp=-6.547 | nosp=0.000 | delay=52.68s)
+[01:40:05.502] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.4dBFS | delay=73.48s)
+[01:40:16.711] [ROBOT] I have returned to the starting point. I will put down the bag now.
+[01:40:18.143] [STT:REJECTED] I love that you'd be ready to go. (reason=low_logprob | raw="I love that you'd be ready to go." | audio=1.47s | lat=2.70s | rtf=1.839 | logp=-1.457 | nosp=0.000 | delay=1.43s)
+[01:40:20.727] [TTS_DONE]
+[01:40:30.877] [STT:REJECTED] laughter (reason=low_logprob | raw="laughter" | audio=0.73s | lat=2.70s | rtf=3.704 | logp=-4.486 | nosp=0.000 | delay=10.15s)
+[01:40:30.886] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.92s | lat=0.00s | delay=10.16s)
+[01:40:33.480] [ROBOT] I have placed the bag down. Task completed.
+[01:40:36.871] [TTS_DONE]
+[01:40:47.292] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-15.2dBFS | delay=10.42s)
+[01:40:49.131] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-17.7dBFS | delay=12.26s)
+[01:40:50.810] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.0dBFS | delay=13.94s)
+[01:40:57.290] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.5dBFS | delay=20.42s)

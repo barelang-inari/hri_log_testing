@@ -1,0 +1,16 @@
+========================================================================
+Trial       : 105
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T17:43:31
+TXT Log     : /home/cyan/athome_hri_logs/trial_105_receptionist_20261127_174331.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_105_receptionist_20261127_174331.csv
+========================================================================
+[17:43:33.401] [ROBOT] I am going to the door.
+[17:43:35.037] [TTS_DONE]
+[17:43:38.878] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=3 | peak=-19.6dBFS | delay=3.84s)
+[17:43:40.945] [STT:REJECTED] Set up the first part (reason=low_logprob | raw="Set up the first part" | audio=1.92s | lat=2.90s | rtf=1.509 | logp=-2.402 | nosp=0.000 | delay=5.91s)
+[17:43:43.317] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-15.4dBFS | delay=8.28s)
+[17:43:47.696] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=3 | peak=-18.2dBFS | delay=12.66s)
+[17:43:48.956] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.3dBFS | delay=13.92s)
+[17:43:50.606] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=15.57s)

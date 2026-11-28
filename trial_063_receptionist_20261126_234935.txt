@@ -1,0 +1,33 @@
+========================================================================
+Trial       : 063
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-26T23:49:35
+TXT Log     : /home/cyan/athome_hri_logs/trial_063_receptionist_20261126_234935.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_063_receptionist_20261126_234935.csv
+========================================================================
+[23:49:37.866] [ROBOT] I am going to the door.
+[23:49:56.567] [ROBOT] Please stand in front of me.
+[23:49:58.693] [TTS_DONE]
+[23:50:09.789] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[23:50:12.998] [TTS_DONE]
+[23:50:13.066] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:50:17.484] [TTS_DONE]
+[23:50:29.566] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:50:34.037] [TTS_DONE]
+[23:50:41.666] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:50:46.130] [TTS_DONE]
+[23:50:53.666] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:50:58.139] [TTS_DONE]
+[23:51:05.666] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:51:10.163] [TTS_DONE]
+[23:51:17.766] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:51:22.251] [TTS_DONE]
+[23:51:29.866] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:51:34.331] [TTS_DONE]
+[23:51:41.866] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:51:46.336] [TTS_DONE]
+[23:51:53.966] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:51:58.449] [TTS_DONE]
+[23:52:05.966] [ROBOT] What is your name? Please answer with: my name is, then your name.
+[23:52:10.518] [TTS_DONE]

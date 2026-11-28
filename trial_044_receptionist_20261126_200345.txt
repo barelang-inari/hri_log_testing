@@ -1,0 +1,22 @@
+========================================================================
+Trial       : 044
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-26T20:03:45
+TXT Log     : /home/cyan/athome_hri_logs/trial_044_receptionist_20261126_200345.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_044_receptionist_20261126_200345.csv
+========================================================================
+[20:03:45.454] [ROBOT] I am going to the door.
+[20:03:49.891] [STT:REJECTED] Nice to meet you. (reason=low_logprob | raw="Nice to meet you." | audio=1.23s | lat=1.60s | rtf=1.301 | logp=-1.039 | nosp=0.000 | delay=4.44s)
+[20:03:53.030] [STT:REJECTED] It's a little too big. (reason=low_logprob | raw="It's a little too big." | audio=0.82s | lat=1.26s | rtf=1.528 | logp=-2.630 | nosp=0.000 | delay=7.58s)
+[20:03:56.653] [STT:REJECTED] So that's it. (reason=low_logprob | raw="So that's it." | audio=1.21s | lat=1.22s | rtf=1.008 | logp=-2.188 | nosp=0.000 | delay=11.20s)
+[20:03:59.300] [STT:REJECTED] Sorry. (reason=low_logprob | raw="Sorry." | audio=0.68s | lat=1.17s | rtf=1.709 | logp=-3.145 | nosp=0.000 | delay=13.85s)
+[20:04:01.499] [STT:REJECTED] Bye. (reason=low_logprob | raw="Bye." | audio=1.25s | lat=1.40s | rtf=1.113 | logp=-2.035 | nosp=0.000 | delay=16.05s)
+[20:04:04.459] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.37s | lat=0.00s | delay=19.00s)
+[20:04:05.965] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.32s | lat=0.00s | frames=8 | peak=-20.6dBFS | delay=20.51s)
+[20:04:08.515] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-20.3dBFS | delay=23.06s)
+[20:04:08.936] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-21.7dBFS | delay=23.48s)
+[20:04:09.387] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-22.2dBFS | delay=23.93s)
+[20:04:10.757] [STT:REJECTED] The camera is still right now. (reason=low_logprob | raw="The camera is still right now." | audio=1.58s | lat=2.98s | rtf=1.888 | logp=-2.274 | nosp=0.000 | delay=25.30s)
+[20:04:13.730] [STT:REJECTED] A few years. (reason=low_logprob | raw="A few years." | audio=1.18s | lat=2.96s | rtf=2.519 | logp=-1.795 | nosp=0.000 | delay=28.28s)
+[20:04:17.625] [STT:REJECTED] OH, I'm gonna do it. (reason=low_logprob | raw="OH, I'm gonna do it." | audio=3.49s | lat=3.25s | rtf=0.932 | logp=-2.907 | nosp=0.000 | delay=32.17s)

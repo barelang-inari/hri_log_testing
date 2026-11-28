@@ -1,0 +1,16 @@
+========================================================================
+Trial       : 051
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T20:42:16
+TXT Log     : /home/cyan/athome_hri_logs/trial_051_help_me_carry_20261126_204216.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_051_help_me_carry_20261126_204216.csv
+========================================================================
+[20:42:18.583] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[20:42:23.473] [TTS_DONE]
+[20:42:28.711] [STT:REJECTED] Did you make the timer? (reason=low_logprob | raw="Did you make the timer?" | audio=1.10s | lat=2.58s | rtf=2.342 | logp=-1.257 | nosp=0.000 | delay=5.24s)
+[20:42:28.716] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.11s | lat=0.00s | delay=5.24s)
+[20:42:32.419] [STT:REJECTED] See you next year. (reason=low_logprob | raw="See you next year." | audio=2.15s | lat=2.72s | rtf=1.263 | logp=-1.830 | nosp=0.000 | delay=8.95s)
+[20:42:37.759] [STT:REJECTED] The timeout got there too? (reason=low_logprob | raw="The timeout got there too?" | audio=3.62s | lat=2.78s | rtf=0.768 | logp=-2.304 | nosp=0.000 | delay=14.29s)
+[20:42:39.650] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-21.7dBFS | delay=16.18s)
+[20:42:41.249] [STT:REJECTED] Homo has passed it. Global提供 robot, that's not you. (reason=low_logprob | raw="Homo has passed it. Global提供 robot, that's not you." | audio=3.15s | lat=2.99s | rtf=0.951 | logp=-2.493 | nosp=0.000 | delay=17.78s)

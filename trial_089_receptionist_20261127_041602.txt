@@ -1,0 +1,22 @@
+========================================================================
+Trial       : 089
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T04:16:02
+TXT Log     : /home/cyan/athome_hri_logs/trial_089_receptionist_20261127_041602.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_089_receptionist_20261127_041602.csv
+========================================================================
+[04:16:04.373] [ROBOT] I am going to the door.
+[04:16:31.016] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.1dBFS | delay=26.64s)
+[04:16:36.238] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[04:16:39.434] [TTS_DONE]
+[04:16:39.473] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:16:43.491] [TTS_DONE]
+[04:16:48.470] [USER:ACCEPTED] My name is Jackson. (audio=1.62s | lat=2.93s | rtf=1.806 | logp=-0.311 | nosp=0.000 | delay=4.98s)
+[04:16:48.572] [ROBOT] Nice to meet you, Jackson. What is your interest? Please say: my interest is, then your interest.
+[04:16:54.869] [TTS_DONE]
+[04:16:55.944] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.63s | lat=0.00s | frames=1 | peak=-21.7dBFS | delay=1.07s)
+[04:17:02.645] [STT:REJECTED] Buh-buh-buh-buh. (reason=low_logprob | raw="Buh-buh-buh-buh." | audio=1.39s | lat=2.94s | rtf=2.116 | logp=-1.338 | nosp=0.000 | delay=7.78s)
+[04:17:03.894] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-19.0dBFS | delay=9.03s)
+[04:17:05.419] [STT:REJECTED] and (reason=low_logprob | raw="and" | audio=1.99s | lat=2.77s | rtf=1.391 | logp=-3.657 | nosp=0.000 | delay=10.55s)
+[04:17:06.872] [ROBOT] Sorry, please say: my interest is, then your interest.

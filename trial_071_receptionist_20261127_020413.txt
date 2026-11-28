@@ -1,0 +1,91 @@
+========================================================================
+Trial       : 071
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T02:04:13
+TXT Log     : /home/cyan/athome_hri_logs/trial_071_receptionist_20261127_020413.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_071_receptionist_20261127_020413.csv
+========================================================================
+[02:04:14.338] [ROBOT] I am going to the door.
+[02:04:38.553] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[02:04:41.747] [TTS_DONE]
+[02:04:41.836] [ROBOT] What is your name? Please say: my name is, then your name.
+[02:04:45.844] [TTS_DONE]
+[02:04:51.199] [USER:ACCEPTED] My name is Jonathan. (audio=1.92s | lat=2.98s | rtf=1.549 | logp=-0.267 | nosp=0.000 | delay=5.35s)
+[02:04:51.336] [ROBOT] Nice to meet you, Jonathan. What is your interest? Please say: my interest is, then your interest.
+[02:04:57.910] [TTS_DONE]
+[02:05:03.446] [USER:ACCEPTED] my interest is swimming (audio=2.22s | lat=2.87s | rtf=1.293 | logp=-0.233 | nosp=0.000 | delay=5.54s)
+[02:05:03.636] [ROBOT] Jonathan, your interest is Swimming. Is that correct? Please say yes, correct, or no, wrong.
+[02:05:10.201] [TTS_DONE]
+[02:05:11.276] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.63s | lat=0.00s | frames=3 | peak=-12.1dBFS | delay=1.08s)
+[02:05:14.884] [USER:ACCEPTED] Correct. (audio=0.68s | lat=2.76s | rtf=4.041 | logp=-0.222 | nosp=0.000 | delay=4.68s)
+[02:05:15.036] [ROBOT] Please follow me to the beverage area.
+[02:05:17.548] [TTS_DONE]
+[02:05:37.236] [ROBOT] This is the beverage area. Please stand on my left.
+[02:05:40.431] [TTS_DONE]
+[02:05:46.000] [ROBOT] What is your favorite drink? Please say: my favorite drink is, then the drink.
+[02:05:50.836] [TTS_DONE]
+[02:05:56.180] [USER:ACCEPTED] and the favorite drink is milk. (audio=1.77s | lat=2.99s | rtf=1.686 | logp=-0.656 | nosp=0.000 | delay=5.34s)
+[02:05:56.336] [ROBOT] Your favorite drink is Milk. Is that correct? Please say yes, correct, or no, wrong.
+[02:06:02.230] [TTS_DONE]
+[02:06:07.049] [USER:ACCEPTED] Yes, correct. (audio=1.36s | lat=2.85s | rtf=2.100 | logp=-0.203 | nosp=0.000 | delay=4.82s)
+[02:06:07.236] [ROBOT] Your Milk is on the left of the table.
+[02:06:09.517] [TTS_DONE]
+[02:06:09.536] [ROBOT] Please follow me to the living room. A guest is waiting there.
+[02:06:13.102] [TTS_DONE]
+[02:06:16.160] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-21.0dBFS | delay=3.06s)
+[02:06:27.503] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-21.5dBFS | delay=14.40s)
+[02:06:28.250] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=2 | peak=-20.3dBFS | delay=15.15s)
+[02:06:53.664] [ROBOT] Please sit on the seat I am pointing at.
+[02:06:56.209] [TTS_DONE]
+[02:07:00.537] [ROBOT] I am going to the door.
+[02:07:02.183] [TTS_DONE]
+[02:07:24.199] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[02:07:27.381] [TTS_DONE]
+[02:07:27.436] [ROBOT] What is your name? Please say: my name is, then your name.
+[02:07:31.438] [TTS_DONE]
+[02:07:35.934] [USER:ACCEPTED] My name is... (audio=1.26s | lat=2.79s | rtf=2.216 | logp=-0.226 | nosp=0.000 | delay=4.50s)
+[02:07:35.936] [ROBOT] Sorry, please say: my name is, then your name.
+[02:07:35.941] [STT:DROPPED]  (dropped_tts_mute) (reason=tts_echo_or_muted | audio=1.17s | lat=0.00s | delay=0.00s)
+[02:07:39.286] [TTS_DONE]
+[02:07:45.013] [USER:ACCEPTED] My name is Abdul. (audio=2.04s | lat=2.80s | rtf=1.375 | logp=-0.053 | nosp=0.000 | delay=5.73s)
+[02:07:45.136] [ROBOT] Nice to meet you, Abdul. What is your interest? Please say: my interest is, then your interest.
+[02:07:52.061] [TTS_DONE]
+[02:07:58.712] [USER:ACCEPTED] My interest is electrical. (audio=2.94s | lat=2.77s | rtf=0.940 | logp=-0.283 | nosp=0.000 | delay=6.65s)
+[02:07:58.836] [ROBOT] Abdul, your interest is Electrical. Is that correct? Please say yes, correct, or no, wrong.
+[02:08:05.579] [TTS_DONE]
+[02:08:10.227] [USER:ACCEPTED] Correct. (audio=1.20s | lat=2.74s | rtf=2.283 | logp=-0.036 | nosp=0.000 | delay=4.65s)
+[02:08:10.336] [ROBOT] Please follow me to the beverage area.
+[02:08:12.872] [TTS_DONE]
+[02:08:33.036] [ROBOT] This is the beverage area. Please stand on my left.
+[02:08:36.226] [TTS_DONE]
+[02:08:41.661] [ROBOT] What is your favorite drink? Please say: my favorite drink is, then the drink.
+[02:08:46.547] [TTS_DONE]
+[02:08:52.700] [USER:ACCEPTED] My favorite drink is soda. (audio=2.51s | lat=2.94s | rtf=1.171 | logp=-0.190 | nosp=0.000 | delay=6.15s)
+[02:08:52.836] [ROBOT] Your favorite drink is Soda. Is that correct? Please say yes, correct, or no, wrong.
+[02:08:58.589] [TTS_DONE]
+[02:09:03.110] [USER:ACCEPTED] Chloric. (audio=1.04s | lat=2.91s | rtf=2.813 | logp=-0.641 | nosp=0.000 | delay=4.52s)
+[02:09:03.136] [ROBOT] Please say yes, correct, or no, wrong.
+[02:09:06.044] [TTS_DONE]
+[02:09:11.345] [USER:ACCEPTED] Yes, correct. (audio=1.74s | lat=2.93s | rtf=1.682 | logp=-0.041 | nosp=0.000 | delay=5.30s)
+[02:09:11.536] [ROBOT] Your Soda is on the center of the table.
+[02:09:13.818] [TTS_DONE]
+[02:09:13.836] [ROBOT] Please follow me to the living room. The first guest is Jonathan. He is male, wearing a black shirt, gray pants, and a hat, with black hair.
+[02:09:22.692] [TTS_DONE]
+[02:09:37.537] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=14.84s)
+[02:09:53.098] [STT:REJECTED] Host do it again. (reason=low_logprob | raw="Host do it again." | audio=1.41s | lat=2.95s | rtf=2.095 | logp=-1.549 | nosp=0.000 | delay=30.41s)
+[02:09:54.546] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.23s | lat=0.00s | frames=4 | peak=-17.6dBFS | delay=31.85s)
+[02:10:15.353] [ROBOT] Please sit on the seat I am pointing at.
+[02:10:17.898] [TTS_DONE]
+[02:10:27.214] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=4 | peak=-17.6dBFS | delay=9.32s)
+[02:10:34.683] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=4 | peak=-18.2dBFS | delay=16.78s)
+[02:10:53.239] [ROBOT] Jonathan, this is Abdul. Abdul's favorite drink is Soda, and interest is Electrical.
+[02:10:58.766] [TTS_DONE]
+[02:11:06.181] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=2 | peak=-21.3dBFS | delay=7.41s)
+[02:11:06.413] [STT:REJECTED] Instead of a cow? (reason=low_logprob | raw="Instead of a cow?" | audio=1.20s | lat=2.93s | rtf=2.447 | logp=-2.851 | nosp=0.000 | delay=7.65s)
+[02:11:06.638] [ROBOT] Abdul, this is Jonathan. Jonathan's favorite drink is Milk, and interest is Swimming.
+[02:11:12.184] [TTS_DONE]
+[02:11:12.336] [ROBOT] All guests are seated and introduced. Task complete.
+[02:11:16.070] [TTS_DONE]
+[02:11:24.331] [STT:REJECTED] I'm going as I didn't come in (reason=low_logprob | raw="I'm going as I didn't come in" | audio=1.23s | lat=3.05s | rtf=2.483 | logp=-1.336 | nosp=0.000 | delay=8.26s)
+[02:11:28.829] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=4 | peak=-14.8dBFS | delay=12.76s)

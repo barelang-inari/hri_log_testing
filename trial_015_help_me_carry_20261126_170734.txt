@@ -1,0 +1,8 @@
+========================================================================
+Trial       : 015
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T17:07:34
+TXT Log     : /home/cyan/athome_hri_logs/trial_015_help_me_carry_20261126_170734.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_015_help_me_carry_20261126_170734.csv
+========================================================================

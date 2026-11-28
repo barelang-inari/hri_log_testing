@@ -1,0 +1,10 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T04:45:04.275,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,30.01
+2026-11-27T04:45:05.203,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,30.94
+2026-11-27T04:45:11.568,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,What do you think?,,1.47,2.94,1.998,-1.159,0.000,37.30
+2026-11-27T04:45:21.065,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T04:45:21.754,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",Would you like to rotate the camera?,,1.38,2.83,2.045,-1.810,0.000,0.69
+2026-11-27T04:45:24.263,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T04:45:34.691,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.02,0.00,0.000,,,6.46
+2026-11-27T04:45:35.590,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.20,0.00,0.000,,,7.36
+2026-11-27T04:45:40.263,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,

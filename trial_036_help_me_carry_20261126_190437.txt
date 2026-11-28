@@ -1,0 +1,51 @@
+========================================================================
+Trial       : 036
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T19:04:37
+TXT Log     : /home/cyan/athome_hri_logs/trial_036_help_me_carry_20261126_190437.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_036_help_me_carry_20261126_190437.csv
+========================================================================
+[19:04:40.355] [ROBOT] i cant see you! please stand in front of me!
+[19:04:43.544] [TTS_DONE]
+[19:04:43.554] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[19:04:48.407] [TTS_DONE]
+[19:04:53.080] [USER:ACCEPTED] of what follow me. (audio=1.05s | lat=2.83s | rtf=2.695 | logp=-0.325 | nosp=0.000 | delay=4.67s)
+[19:04:53.153] [ROBOT] Okay, I am following you. Please walk slowly so that I can follow you from behind.
+[19:04:58.437] [TTS_DONE]
+[19:05:01.453] [ROBOT] Please say this is the location if you already in the location.
+[19:05:05.007] [TTS_DONE]
+[19:05:08.053] [ROBOT] Please say this is the location if you already in the location.
+[19:05:11.627] [TTS_DONE]
+[19:05:14.653] [ROBOT] Please say this is the location if you already in the location.
+[19:05:18.235] [TTS_DONE]
+[19:05:23.458] [USER:ACCEPTED] This is the location. (audio=1.41s | lat=2.76s | rtf=1.949 | logp=-0.070 | nosp=0.000 | delay=5.22s)
+[19:05:23.653] [ROBOT] We have arrived. Stepping back to find you and the bag.
+[19:05:26.970] [TTS_DONE]
+[19:05:30.035] [ROBOT] Please point to the bag you want me to carry.
+[19:05:32.732] [TTS_DONE]
+[19:05:32.754] [ROBOT] Which bag should I take?
+[19:05:34.396] [TTS_DONE]
+[19:05:35.154] [ROBOT] I already know which bag you are pointing to. You are pointing to the bag on your right side.
+[19:05:40.417] [TTS_DONE]
+[19:05:51.175] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.90s | lat=0.00s | frames=3 | peak=-18.9dBFS | delay=10.76s)
+[19:06:00.298] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=6.99s | lat=0.00s | delay=19.88s)
+[19:06:02.677] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.85s | lat=0.00s | delay=22.26s)
+[19:06:09.924] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.93s | lat=0.00s | frames=4 | peak=-14.7dBFS | delay=29.51s)
+[19:06:14.245] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.90s | lat=0.00s | frames=3 | peak=-18.2dBFS | delay=33.83s)
+[19:06:20.845] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-19.3dBFS | delay=40.43s)
+[19:06:22.795] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-18.9dBFS | delay=42.38s)
+[19:06:24.453] [ROBOT] I have the bag. I am returning to the starting point.
+[19:06:27.625] [TTS_DONE]
+[19:06:29.095] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.69s | lat=0.00s | frames=1 | peak=-19.3dBFS | delay=1.47s)
+[19:06:47.405] [ROBOT] I have returned to the starting point. I will put down the bag now.
+[19:06:51.438] [TTS_DONE]
+[19:06:59.244] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=6.99s | lat=0.00s | delay=7.81s)
+[19:07:00.657] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=1.44s | lat=0.00s | delay=9.22s)
+[19:07:03.163] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-17.4dBFS | delay=11.73s)
+[19:07:04.109] [ROBOT] I have placed the bag down. Task completed.
+[19:07:07.502] [TTS_DONE]
+[19:07:12.519] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-14.2dBFS | delay=5.02s)
+[19:07:14.619] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=2 | peak=-19.2dBFS | delay=7.12s)
+[19:07:17.468] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.93s | lat=0.00s | frames=2 | peak=-16.8dBFS | delay=9.97s)
+[19:07:18.788] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.53s | lat=0.00s | frames=9 | peak=-17.1dBFS | delay=11.29s)

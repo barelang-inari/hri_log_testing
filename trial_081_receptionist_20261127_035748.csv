@@ -1,0 +1,4 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T03:57:51.234,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,,,,1.05,0.00,0.000,,,
+2026-11-27T03:57:53.154,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,,,,1.02,0.00,0.000,,,
+2026-11-27T03:57:59.874,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,,,,1.02,0.00,0.000,,,

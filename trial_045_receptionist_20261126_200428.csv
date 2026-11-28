@@ -1,0 +1,26 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T20:04:50.864,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,20.84
+2026-11-26T20:04:53.714,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,23.70
+2026-11-26T20:04:55.499,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,is that?,,0.76,3.00,3.951,-2.479,0.000,25.48
+2026-11-26T20:05:07.883,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,And this is your name.,,1.74,3.12,1.788,-2.791,0.000,37.86
+2026-11-26T20:05:09.441,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,39.42
+2026-11-26T20:05:10.714,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,at all.,,0.81,2.83,3.479,-2.957,0.000,40.70
+2026-11-26T20:05:10.729,,dropped_silero_vad,dropped,silero_non_speech,receptionist,cpp,I am going to the door.,,,2.85,0.00,0.000,,,40.71
+2026-11-26T20:05:11.079,,dropped_silero_vad,dropped,silero_non_speech,receptionist,cpp,I am going to the door.,,,2.07,0.00,0.000,,,41.06
+2026-11-26T20:05:12.800,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.56,0.00,0.000,,,42.78
+2026-11-26T20:05:17.237,,dropped_silero_vad,dropped,silero_non_speech,receptionist,cpp,I am going to the door.,,,4.86,0.00,0.000,,,47.22
+2026-11-26T20:05:18.333,,dropped_silero_vad,dropped,silero_non_speech,receptionist,cpp,I am going to the door.,,,1.41,0.00,0.000,,,48.31
+2026-11-26T20:05:18.747,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,48.73
+2026-11-26T20:05:19.948,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.87,0.00,0.000,,,49.93
+2026-11-26T20:05:22.590,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.87,0.00,0.000,,,52.57
+2026-11-26T20:05:24.395,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,Congratulations.,,1.68,2.63,1.566,-2.820,0.000,54.38
+2026-11-26T20:05:28.173,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,So,,2.22,2.87,1.292,-3.397,0.000,58.15
+2026-11-26T20:05:28.455,,dropped_silero_vad,dropped,silero_non_speech,receptionist,cpp,I am going to the door.,,,2.43,0.00,0.000,,,58.44
+2026-11-26T20:05:30.187,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.90,0.00,0.000,,,60.17
+2026-11-26T20:05:30.666,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,60.65
+2026-11-26T20:05:31.867,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.84,0.00,0.000,,,61.85
+2026-11-26T20:05:32.602,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,So.,,1.68,2.86,1.702,-2.459,0.000,62.58
+2026-11-26T20:05:33.098,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.29,0.00,0.000,,,63.08
+2026-11-26T20:05:34.149,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.41,0.00,0.000,,,64.13
+2026-11-26T20:05:34.477,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-26T20:05:37.718,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,

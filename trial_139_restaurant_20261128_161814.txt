@@ -1,0 +1,16 @@
+========================================================================
+Trial       : 139
+Task        : restaurant
+STT Backend : cpp
+Start Time  : 2026-11-28T16:18:14
+TXT Log     : /home/cyan/athome_hri_logs/trial_139_restaurant_20261128_161814.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_139_restaurant_20261128_161814.csv
+========================================================================
+[16:18:15.134] [ROBOT] Hello everyone, I am Barelang Inari, your server. If you would like to order, please wave your hand.
+[16:18:31.537] [ROBOT] If you would like to order, please wave your hand.
+[16:18:34.725] [TTS_DONE]
+[16:18:36.633] [ROBOT] If you would like to order, please wave your hand.
+[16:18:39.761] [TTS_DONE]
+[16:18:41.232] [ROBOT] I see you, I am coming.
+[16:18:43.301] [TTS_DONE]
+[16:18:46.557] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.26s | lat=0.00s | frames=2 | peak=-17.1dBFS | delay=3.26s)

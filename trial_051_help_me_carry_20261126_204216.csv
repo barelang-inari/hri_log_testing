@@ -1,0 +1,7 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T20:42:28.711,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",Did you make the timer?,,1.10,2.58,2.342,-1.257,0.000,5.24
+2026-11-26T20:42:28.716,,dropped_silero_vad,dropped,silero_non_speech,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,1.11,0.00,0.000,,,5.24
+2026-11-26T20:42:32.419,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",See you next year.,,2.15,2.72,1.263,-1.830,0.000,8.95
+2026-11-26T20:42:37.759,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",The timeout got there too?,,3.62,2.78,0.768,-2.304,0.000,14.29
+2026-11-26T20:42:39.650,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,0.87,0.00,0.000,,,16.18
+2026-11-26T20:42:41.249,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!","Homo has passed it. Global提供 robot, that's not you.",,3.15,2.99,0.951,-2.493,0.000,17.78

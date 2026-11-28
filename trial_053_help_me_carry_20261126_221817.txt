@@ -1,0 +1,17 @@
+========================================================================
+Trial       : 053
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T22:18:17
+TXT Log     : /home/cyan/athome_hri_logs/trial_053_help_me_carry_20261126_221817.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_053_help_me_carry_20261126_221817.csv
+========================================================================
+[22:18:18.851] [ROBOT] i cant see you! please stand in front of me!
+[22:18:21.918] [TTS_DONE]
+[22:18:22.851] [ROBOT] i cant see you! please stand in front of me!
+[22:18:25.973] [TTS_DONE]
+[22:18:26.951] [ROBOT] i cant see you! please stand in front of me!
+[22:18:30.069] [TTS_DONE]
+[22:18:30.951] [ROBOT] i cant see you! please stand in front of me!
+[22:18:34.079] [TTS_DONE]
+[22:18:35.051] [ROBOT] i cant see you! please stand in front of me!

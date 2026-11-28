@@ -1,0 +1,8 @@
+========================================================================
+Trial       : 066
+Task        : restaurant
+STT Backend : cpp
+Start Time  : 2026-11-27T00:59:25
+TXT Log     : /home/cyan/athome_hri_logs/trial_066_restaurant_20261127_005925.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_066_restaurant_20261127_005925.csv
+========================================================================

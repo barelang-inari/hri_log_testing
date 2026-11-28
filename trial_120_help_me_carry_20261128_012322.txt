@@ -1,0 +1,36 @@
+========================================================================
+Trial       : 120
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-28T01:23:22
+TXT Log     : /home/cyan/athome_hri_logs/trial_120_help_me_carry_20261128_012322.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_120_help_me_carry_20261128_012322.csv
+========================================================================
+[01:23:25.430] [ROBOT] i cant see you! please stand in front of me!
+[01:23:28.612] [TTS_DONE]
+[01:23:29.430] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[01:23:34.288] [TTS_DONE]
+[01:23:35.487] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.75s | lat=0.00s | frames=1 | peak=-21.1dBFS | delay=1.20s)
+[01:23:36.927] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.35s | lat=0.00s | frames=4 | peak=-17.4dBFS | delay=2.64s)
+[01:23:42.454] [STT:REJECTED] Exactly. (reason=low_logprob | raw="Exactly." | audio=2.67s | lat=3.28s | rtf=1.230 | logp=-5.474 | nosp=0.000 | delay=8.17s)
+[01:23:42.718] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-18.5dBFS | delay=8.43s)
+[01:23:45.409] [STT:REJECTED] Mmm. Yes. (reason=low_logprob | raw="Mmm. Yes." | audio=1.59s | lat=2.95s | rtf=1.854 | logp=-3.079 | nosp=0.000 | delay=11.12s)
+[01:23:47.276] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.95s | lat=0.00s | frames=4 | peak=-15.6dBFS | delay=12.99s)
+[01:23:48.606] [STT:REJECTED] Leave it on me, just leave it alone (reason=low_logprob | raw="Leave it on me, just leave it alone" | audio=1.83s | lat=3.06s | rtf=1.672 | logp=-2.456 | nosp=0.000 | delay=14.32s)
+[01:23:52.698] [STT:REJECTED] Thanks for having me. (reason=low_logprob | raw="Thanks for having me." | audio=2.22s | lat=3.10s | rtf=1.395 | logp=-1.780 | nosp=0.000 | delay=18.41s)
+[01:23:56.231] [STT:REJECTED] Ooh, that's very good. (reason=low_logprob | raw="Ooh, that's very good." | audio=1.26s | lat=3.01s | rtf=2.388 | logp=-1.537 | nosp=0.000 | delay=21.94s)
+[01:24:02.156] [STT:REJECTED] MALE SPEAKER 1 (reason=low_logprob | raw="MALE SPEAKER 1" | audio=1.71s | lat=2.96s | rtf=1.733 | logp=-1.698 | nosp=0.000 | delay=27.87s)
+[01:24:05.019] [STT:REJECTED] what I do? (reason=low_logprob | raw="what I do?" | audio=1.68s | lat=2.86s | rtf=1.700 | logp=-2.343 | nosp=0.000 | delay=30.73s)
+[01:24:08.187] [STT:REJECTED] I don't know if I'm going to throw it off the top. (reason=low_logprob | raw="I don't know if I'm going to throw it off the top." | audio=1.74s | lat=3.16s | rtf=1.816 | logp=-1.788 | nosp=0.000 | delay=33.90s)
+[01:24:13.642] [USER:ACCEPTED] Follow me. (audio=1.47s | lat=2.87s | rtf=1.952 | logp=-0.121 | nosp=0.000 | delay=39.35s)
+[01:24:13.730] [ROBOT] Okay, I am following you.
+[01:24:16.010] [TTS_DONE]
+[01:24:16.030] [ROBOT] Please walk slowly so that I can follow you from behind.
+[01:24:19.555] [TTS_DONE]
+[01:24:19.630] [ROBOT] Please say this is the location if you already in the location.
+[01:24:23.178] [TTS_DONE]
+[01:24:26.230] [ROBOT] Please say this is the location if you already in the location.
+[01:24:29.792] [TTS_DONE]
+[01:24:32.830] [ROBOT] Please say this is the location if you already in the location.
+[01:24:35.310] [STT:REJECTED] Haha. (reason=low_logprob | raw="Haha." | audio=1.20s | lat=3.18s | rtf=2.659 | logp=-4.135 | nosp=0.000 | delay=2.48s)
+[01:24:36.406] [TTS_DONE]

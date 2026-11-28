@@ -1,0 +1,72 @@
+========================================================================
+Trial       : 124
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-28T01:53:04
+TXT Log     : /home/cyan/athome_hri_logs/trial_124_help_me_carry_20261128_015304.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_124_help_me_carry_20261128_015304.csv
+========================================================================
+[01:53:08.120] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[01:53:13.253] [TTS_DONE]
+[01:53:19.009] [USER:ACCEPTED] Robot, follow me. (audio=2.37s | lat=2.94s | rtf=1.239 | logp=-0.351 | nosp=0.000 | delay=5.76s)
+[01:53:19.020] [ROBOT] Okay, I am following you.
+[01:53:21.074] [TTS_DONE]
+[01:53:21.120] [ROBOT] Please walk slowly so that I can follow you from behind.
+[01:53:24.489] [TTS_DONE]
+[01:53:24.520] [ROBOT] Please say this is the location if you already in the location.
+[01:53:28.071] [TTS_DONE]
+[01:53:29.585] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=1.51s)
+[01:53:31.120] [ROBOT] Please say this is the location if you already in the location.
+[01:53:34.687] [TTS_DONE]
+[01:53:34.722] [ROBOT] I lost sight of you. Please stand in front of me.
+[01:53:37.842] [TTS_DONE]
+[01:53:37.920] [ROBOT] I see you. Resuming follow.
+[01:53:40.188] [TTS_DONE]
+[01:53:40.220] [ROBOT] Please walk slowly so that I can follow you from behind.
+[01:53:43.568] [TTS_DONE]
+[01:53:43.620] [ROBOT] Please say this is the location if you already in the location.
+[01:53:47.186] [TTS_DONE]
+[01:53:49.414] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.41s | lat=0.00s | frames=4 | peak=-19.7dBFS | delay=2.23s)
+[01:53:50.221] [ROBOT] Please say this is the location if you already in the location.
+[01:53:53.800] [TTS_DONE]
+[01:53:56.820] [ROBOT] Please say this is the location if you already in the location.
+[01:53:58.930] [STT:REJECTED] it's like (reason=low_logprob | raw="it's like" | audio=1.32s | lat=3.21s | rtf=2.431 | logp=-2.830 | nosp=0.000 | delay=2.11s)
+[01:54:00.371] [TTS_DONE]
+[01:54:01.953] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-22.0dBFS | delay=1.58s)
+[01:54:08.163] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=2 | peak=-20.6dBFS | delay=7.79s)
+[01:54:09.333] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.59s | lat=0.00s | frames=3 | peak=-20.2dBFS | delay=8.96s)
+[01:54:13.472] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=3 | peak=-17.9dBFS | delay=13.10s)
+[01:54:14.723] [STT:REJECTED] Bye. (reason=low_logprob | raw="Bye." | audio=0.43s | lat=2.67s | rtf=6.248 | logp=-1.325 | nosp=0.000 | delay=14.35s)
+[01:54:16.054] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.4dBFS | delay=15.68s)
+[01:54:20.928] [STT:REJECTED] Listen to me. (reason=low_logprob | raw="Listen to me." | audio=0.65s | lat=2.74s | rtf=4.198 | logp=-3.075 | nosp=0.000 | delay=20.56s)
+[01:54:27.917] [USER:ACCEPTED] This is the location. (audio=1.56s | lat=2.80s | rtf=1.792 | logp=-0.156 | nosp=0.000 | delay=27.55s)
+[01:54:28.020] [ROBOT] We have arrived. Stepping back to find you and the bag.
+[01:54:31.395] [TTS_DONE]
+[01:54:35.873] [ROBOT] Please point to the bag you want me to carry.
+[01:54:36.234] [STT:REJECTED] you (reason=low_logprob | raw="you" | audio=1.16s | lat=2.84s | rtf=2.436 | logp=-2.216 | nosp=0.000 | delay=0.36s)
+[01:54:38.568] [TTS_DONE]
+[01:54:38.620] [ROBOT] Which bag should I take?
+[01:54:40.270] [TTS_DONE]
+[01:54:40.520] [ROBOT] I already know which bag you are pointing to. You are pointing to the bag on your left side.
+[01:54:45.820] [TTS_DONE]
+[01:55:04.892] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=6.99s | lat=0.00s | delay=19.07s)
+[01:55:10.244] [STT:REJECTED] is the team. (reason=low_logprob | raw="is the team." | audio=0.88s | lat=2.82s | rtf=3.220 | logp=-2.161 | nosp=0.000 | delay=24.42s)
+[01:55:29.721] [ROBOT] I have the bag. I am returning to the starting point.
+[01:55:32.901] [TTS_DONE]
+[01:55:50.607] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-21.2dBFS | delay=17.71s)
+[01:56:21.443] [STT:REJECTED] Huh? (reason=blacklist | raw="Huh?" | audio=1.52s | lat=2.69s | rtf=1.768 | logp=-0.370 | nosp=0.000 | delay=48.54s)
+[01:56:24.137] [USER:ACCEPTED] I just... (audio=1.29s | lat=2.69s | rtf=2.078 | logp=-1.019 | nosp=0.000 | delay=51.24s)
+[01:56:28.701] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-17.8dBFS | delay=55.80s)
+[01:56:42.978] [STT:REJECTED] I'll just move on to the same as . (reason=low_logprob | raw="I'll just move on to the same as ." | audio=2.70s | lat=2.90s | rtf=1.072 | logp=-2.068 | nosp=0.000 | delay=70.08s)
+[01:56:45.020] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=2 | peak=-19.6dBFS | delay=72.12s)
+[01:56:51.426] [STT:REJECTED] get out. (reason=low_logprob | raw="get out." | audio=1.47s | lat=2.79s | rtf=1.902 | logp=-2.574 | nosp=0.000 | delay=78.52s)
+[01:56:53.600] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.8dBFS | delay=80.70s)
+[01:56:59.068] [STT:REJECTED] Niya! (reason=low_logprob | raw="Niya!" | audio=1.69s | lat=2.93s | rtf=1.737 | logp=-4.733 | nosp=0.000 | delay=86.17s)
+[01:57:02.672] [ROBOT] I have returned to the starting point. I will put down the bag now.
+[01:57:06.732] [TTS_DONE]
+[01:57:16.902] [STT:REJECTED] all the fun stuff. (reason=low_logprob | raw="all the fun stuff." | audio=0.43s | lat=2.72s | rtf=6.357 | logp=-3.655 | nosp=0.000 | delay=10.17s)
+[01:57:16.915] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.07s | lat=0.00s | delay=10.18s)
+[01:57:19.528] [ROBOT] I have placed the bag down. Task completed.
+[01:57:21.684] [STT:REJECTED] that's it (reason=low_logprob | raw="that's it" | audio=1.93s | lat=3.30s | rtf=1.706 | logp=-3.149 | nosp=0.000 | delay=2.16s)
+[01:57:22.924] [TTS_DONE]
+[01:57:28.102] [STT:REJECTED] do you think of the camera? (reason=low_logprob | raw="do you think of the camera?" | audio=1.68s | lat=2.81s | rtf=1.679 | logp=-1.571 | nosp=0.000 | delay=5.18s)

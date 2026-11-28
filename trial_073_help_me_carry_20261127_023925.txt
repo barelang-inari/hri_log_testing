@@ -1,0 +1,63 @@
+========================================================================
+Trial       : 073
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-27T02:39:25
+TXT Log     : /home/cyan/athome_hri_logs/trial_073_help_me_carry_20261127_023925.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_073_help_me_carry_20261127_023925.csv
+========================================================================
+[02:39:29.011] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[02:39:33.914] [TTS_DONE]
+[02:39:39.016] [STT:REJECTED] Robert for Lovings. (reason=low_logprob | raw="Robert for Lovings." | audio=1.80s | lat=2.87s | rtf=1.592 | logp=-1.326 | nosp=0.000 | delay=5.10s)
+[02:39:47.697] [USER:ACCEPTED] Robot, follow me. (audio=1.86s | lat=2.76s | rtf=1.483 | logp=-0.551 | nosp=0.000 | delay=13.78s)
+[02:39:47.711] [ROBOT] Okay, I am following you. Please walk slowly so that I can follow you from behind.
+[02:39:53.032] [TTS_DONE]
+[02:39:56.111] [ROBOT] Please say this is the location if you already in the location.
+[02:39:59.693] [TTS_DONE]
+[02:40:02.711] [ROBOT] Please say this is the location if you already in the location.
+[02:40:06.301] [TTS_DONE]
+[02:40:09.311] [ROBOT] Please say this is the location if you already in the location.
+[02:40:12.876] [TTS_DONE]
+[02:40:17.687] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-14.3dBFS | delay=4.81s)
+[02:40:20.026] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-19.2dBFS | delay=7.15s)
+[02:40:27.991] [USER:ACCEPTED] This is the location. (audio=1.92s | lat=2.73s | rtf=1.424 | logp=-0.068 | nosp=0.000 | delay=15.11s)
+[02:40:28.113] [ROBOT] We have arrived. Stepping back to find you and the bag.
+[02:40:31.546] [TTS_DONE]
+[02:40:35.418] [ROBOT] Please point to the bag you want me to carry.
+[02:40:38.118] [TTS_DONE]
+[02:40:38.211] [ROBOT] Which bag should I take?
+[02:40:39.866] [TTS_DONE]
+[02:40:41.312] [ROBOT] I already know which bag you are pointing to. You are pointing to the bag on your right side.
+[02:40:46.610] [TTS_DONE]
+[02:40:56.415] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=3 | peak=-20.1dBFS | delay=9.80s)
+[02:40:56.561] [STT:REJECTED] I will have to pass the detoxiness (reason=low_logprob | raw="I will have to pass the detoxiness" | audio=2.13s | lat=2.77s | rtf=1.302 | logp=-1.599 | nosp=0.000 | delay=9.95s)
+[02:40:59.280] [STT:REJECTED] but (reason=low_logprob | raw="but" | audio=1.41s | lat=2.71s | rtf=1.922 | logp=-1.882 | nosp=0.000 | delay=12.67s)
+[02:41:05.781] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=7.02s | lat=0.00s | delay=19.17s)
+[02:41:08.278] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=2.94s | lat=0.00s | delay=21.67s)
+[02:41:10.092] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.5dBFS | delay=23.48s)
+[02:41:13.452] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.26s | lat=0.00s | frames=3 | peak=-18.7dBFS | delay=26.84s)
+[02:41:14.802] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.2dBFS | delay=28.19s)
+[02:41:17.082] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.44s | lat=0.00s | frames=3 | peak=-19.3dBFS | delay=30.47s)
+[02:41:20.821] [STT:REJECTED] gerne da (reason=low_logprob | raw="gerne da" | audio=1.42s | lat=2.74s | rtf=1.929 | logp=-5.778 | nosp=0.000 | delay=34.21s)
+[02:41:23.549] [STT:REJECTED] and three words (reason=low_logprob | raw="and three words" | audio=1.26s | lat=2.72s | rtf=2.159 | logp=-1.148 | nosp=0.000 | delay=36.94s)
+[02:41:30.297] [STT:REJECTED] so (reason=low_logprob | raw="so" | audio=2.16s | lat=2.73s | rtf=1.266 | logp=-4.908 | nosp=0.000 | delay=43.69s)
+[02:41:30.611] [ROBOT] I have the bag. I am returning to the starting point.
+[02:41:33.809] [TTS_DONE]
+[02:41:37.360] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=3.55s)
+[02:41:54.369] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=2 | peak=-19.9dBFS | delay=20.56s)
+[02:41:56.439] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.4dBFS | delay=22.63s)
+[02:42:05.798] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-20.1dBFS | delay=31.99s)
+[02:42:12.427] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.44s | lat=0.00s | frames=4 | peak=-17.9dBFS | delay=38.62s)
+[02:42:41.194] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=67.39s)
+[02:42:57.003] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-19.6dBFS | delay=83.19s)
+[02:42:58.023] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=3 | peak=-17.1dBFS | delay=84.21s)
+[02:43:09.663] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.8dBFS | delay=95.85s)
+[02:43:12.863] [ROBOT] I have returned to the starting point. I will put down the bag now.
+[02:43:16.906] [TTS_DONE]
+[02:43:26.986] [STT:REJECTED] And (reason=low_logprob | raw="And" | audio=0.52s | lat=2.62s | rtf=5.004 | logp=-5.549 | nosp=0.000 | delay=10.08s)
+[02:43:29.617] [ROBOT] I have placed the bag down. Task completed.
+[02:43:30.486] [STT:REJECTED] Actually, it looks like a lost city (reason=low_logprob | raw="Actually, it looks like a lost city" | audio=2.04s | lat=2.78s | rtf=1.364 | logp=-3.587 | nosp=0.000 | delay=0.87s)
+[02:43:33.024] [TTS_DONE]
+[02:43:37.769] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.11s | lat=0.00s | frames=4 | peak=-16.4dBFS | delay=4.74s)
+[02:43:38.926] [USER:ACCEPTED] The Japanese like the Japanese. (audio=1.77s | lat=2.77s | rtf=1.560 | logp=-0.765 | nosp=0.000 | delay=5.90s)
+[02:43:46.174] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.8dBFS | delay=13.15s)

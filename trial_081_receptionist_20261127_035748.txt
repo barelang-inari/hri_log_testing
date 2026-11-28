@@ -1,0 +1,11 @@
+========================================================================
+Trial       : 081
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T03:57:48
+TXT Log     : /home/cyan/athome_hri_logs/trial_081_receptionist_20261127_035748.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_081_receptionist_20261127_035748.csv
+========================================================================
+[03:57:51.234] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-18.9dBFS)
+[03:57:53.154] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.9dBFS)
+[03:57:59.874] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-15.8dBFS)

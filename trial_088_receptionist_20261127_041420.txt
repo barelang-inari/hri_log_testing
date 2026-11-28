@@ -1,0 +1,23 @@
+========================================================================
+Trial       : 088
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T04:14:20
+TXT Log     : /home/cyan/athome_hri_logs/trial_088_receptionist_20261127_041420.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_088_receptionist_20261127_041420.csv
+========================================================================
+[04:14:22.695] [ROBOT] I am going to the door.
+[04:14:24.309] [TTS_DONE]
+[04:14:27.351] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-20.3dBFS | delay=3.04s)
+[04:14:29.961] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-19.5dBFS | delay=5.65s)
+[04:14:36.188] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[04:14:39.368] [TTS_DONE]
+[04:14:39.383] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:14:43.377] [TTS_DONE]
+[04:14:52.040] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.08s | lat=0.00s | frames=3 | peak=-19.0dBFS | delay=8.66s)
+[04:14:55.383] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:14:59.411] [TTS_DONE]
+[04:15:07.483] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:15:11.532] [TTS_DONE]
+[04:15:19.484] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:15:23.525] [TTS_DONE]

@@ -1,0 +1,31 @@
+========================================================================
+Trial       : 020
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T17:15:01
+TXT Log     : /home/cyan/athome_hri_logs/trial_020_help_me_carry_20261126_171501.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_020_help_me_carry_20261126_171501.csv
+========================================================================
+[17:15:05.287] [ROBOT] i cant see you! please stand in front of me!
+[17:15:06.342] [STT:REJECTED] and he's gonna talk to me (reason=low_logprob | raw="and he's gonna talk to me" | audio=1.47s | lat=1.23s | rtf=0.833 | logp=-2.613 | nosp=0.000 | delay=1.06s)
+[17:15:08.737] [TTS_DONE]
+[17:15:09.387] [ROBOT] i cant see you! please stand in front of me!
+[17:15:12.492] [TTS_DONE]
+[17:15:13.387] [ROBOT] i cant see you! please stand in front of me!
+[17:15:16.503] [TTS_DONE]
+[17:15:17.387] [ROBOT] i cant see you! please stand in front of me!
+[17:15:20.514] [TTS_DONE]
+[17:15:21.487] [ROBOT] i cant see you! please stand in front of me!
+[17:15:24.609] [TTS_DONE]
+[17:15:25.487] [ROBOT] i cant see you! please stand in front of me!
+[17:15:28.577] [TTS_DONE]
+[17:15:29.587] [ROBOT] i cant see you! please stand in front of me!
+[17:15:32.716] [TTS_DONE]
+[17:15:33.587] [ROBOT] i cant see you! please stand in front of me!
+------------------------------------------------------------------------
+End Time                  : 2026-11-26T17:15:35
+Total Robot Prompts       : 8
+Total Accepted Transcripts: 0
+Total Rejected ASR        : 1
+Total Dropped Mic Events  : 0
+========================================================================

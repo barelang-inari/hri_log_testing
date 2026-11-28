@@ -1,0 +1,20 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-28T01:23:29.430,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,i cant see you! please stand in front of me!,,,,,,,,
+2026-11-28T01:23:35.487,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,0.75,0.00,0.000,,,1.20
+2026-11-28T01:23:36.927,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,1.35,0.00,0.000,,,2.64
+2026-11-28T01:23:42.454,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",Exactly.,,2.67,3.28,1.230,-5.474,0.000,8.17
+2026-11-28T01:23:42.718,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,1.14,0.00,0.000,,,8.43
+2026-11-28T01:23:45.409,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",Mmm. Yes.,,1.59,2.95,1.854,-3.079,0.000,11.12
+2026-11-28T01:23:47.276,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",,,1.95,0.00,0.000,,,12.99
+2026-11-28T01:23:48.606,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!","Leave it on me, just leave it alone",,1.83,3.06,1.672,-2.456,0.000,14.32
+2026-11-28T01:23:52.698,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",Thanks for having me.,,2.22,3.10,1.395,-1.780,0.000,18.41
+2026-11-28T01:23:56.231,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!","Ooh, that's very good.",,1.26,3.01,2.388,-1.537,0.000,21.94
+2026-11-28T01:24:02.156,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",MALE SPEAKER 1,,1.71,2.96,1.733,-1.698,0.000,27.87
+2026-11-28T01:24:05.019,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",what I do?,,1.68,2.86,1.700,-2.343,0.000,30.73
+2026-11-28T01:24:08.187,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",I don't know if I'm going to throw it off the top.,,1.74,3.16,1.816,-1.788,0.000,33.90
+2026-11-28T01:24:13.642,1,asr_accepted,accepted,ok,help_me_carry,cpp,"If you are ready? please guide me to the place, and say, robot follow me!",Follow me.,Follow me.,1.47,2.87,1.952,-0.121,0.000,39.35
+2026-11-28T01:24:16.030,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,"Okay, I am following you.",,,,,,,,
+2026-11-28T01:24:19.630,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please walk slowly so that I can follow you from behind.,,,,,,,,
+2026-11-28T01:24:26.230,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-28T01:24:32.830,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,Please say this is the location if you already in the location.,,,,,,,,
+2026-11-28T01:24:35.310,,asr_rejected,rejected,low_logprob,help_me_carry,cpp,Please say this is the location if you already in the location.,Haha.,,1.20,3.18,2.659,-4.135,0.000,2.48

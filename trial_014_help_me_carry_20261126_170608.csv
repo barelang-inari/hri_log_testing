@@ -1,0 +1,9 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T17:06:27.500,1,asr_accepted,accepted,ok,help_me_carry,cpp,,"Robot, follow me.","Robot, follow me.",1.47,2.88,1.953,-0.374,0.000,
+2026-11-26T17:06:38.410,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,1.08,0.00,0.000,,,
+2026-11-26T17:06:39.070,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,1.05,0.00,0.000,,,
+2026-11-26T17:06:57.907,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,0.84,0.00,0.000,,,
+2026-11-26T17:07:04.536,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,0.84,0.00,0.000,,,
+2026-11-26T17:07:08.616,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,0.84,0.00,0.000,,,
+2026-11-26T17:07:11.614,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,0.90,0.00,0.000,,,
+2026-11-26T17:07:13.684,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,,,,0.84,0.00,0.000,,,

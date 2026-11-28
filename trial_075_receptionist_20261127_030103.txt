@@ -1,0 +1,22 @@
+========================================================================
+Trial       : 075
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T03:01:03
+TXT Log     : /home/cyan/athome_hri_logs/trial_075_receptionist_20261127_030103.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_075_receptionist_20261127_030103.csv
+========================================================================
+[03:01:04.295] [ROBOT] I am going to the door.
+[03:01:09.745] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=3 | peak=-21.1dBFS | delay=5.45s)
+[03:01:13.674] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=2 | peak=-20.9dBFS | delay=9.38s)
+[03:01:22.558] [STT:REJECTED] I'm fine and (reason=low_logprob | raw="I'm fine and" | audio=1.41s | lat=3.75s | rtf=2.656 | logp=-1.145 | nosp=0.000 | delay=18.26s)
+[03:01:25.465] [USER:ACCEPTED] Solo. (audio=1.62s | lat=2.90s | rtf=1.789 | logp=-0.906 | nosp=0.000 | delay=21.17s)
+[03:01:28.019] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-12.2dBFS | delay=23.72s)
+[03:01:41.694] [ROBOT] Please stand in front of me.
+[03:01:43.825] [TTS_DONE]
+[03:01:49.694] [ROBOT] Please stand in front of me.
+[03:01:51.748] [TTS_DONE]
+[03:01:53.788] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.1dBFS | delay=2.04s)
+[03:01:56.338] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=3 | peak=-21.3dBFS | delay=4.59s)
+[03:02:01.230] [STT:REJECTED] is (reason=low_logprob | raw="is" | audio=1.90s | lat=2.72s | rtf=1.428 | logp=-5.682 | nosp=0.000 | delay=9.48s)
+[03:02:01.257] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-16.6dBFS | delay=9.51s)

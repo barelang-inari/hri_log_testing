@@ -1,0 +1,28 @@
+========================================================================
+Trial       : 084
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T04:03:35
+TXT Log     : /home/cyan/athome_hri_logs/trial_084_receptionist_20261127_040335.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_084_receptionist_20261127_040335.csv
+========================================================================
+[04:03:36.076] [ROBOT] I am going to the door.
+[04:03:41.273] [ROBOT] I am going to the door.
+[04:03:42.998] [TTS_DONE]
+[04:03:45.564] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.44s | lat=0.00s | frames=3 | peak=-14.4dBFS | delay=2.57s)
+[04:03:51.083] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-20.8dBFS | delay=8.09s)
+[04:03:52.253] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.2dBFS | delay=9.26s)
+[04:03:53.183] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-22.0dBFS | delay=10.19s)
+[04:03:54.023] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-21.7dBFS | delay=11.03s)
+[04:03:54.773] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.05s | lat=0.00s | frames=2 | peak=-20.3dBFS | delay=11.78s)
+[04:04:04.291] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[04:04:07.467] [TTS_DONE]
+[04:04:07.472] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:04:11.479] [TTS_DONE]
+[04:04:12.621] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.72s | lat=0.00s | frames=1 | peak=-21.8dBFS | delay=1.14s)
+[04:04:19.220] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.26s | lat=0.00s | frames=3 | peak=-18.5dBFS | delay=7.74s)
+[04:04:23.573] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:04:26.049] [STT:REJECTED] www.dryanthepysml.com (reason=low_logprob | raw="www.dryanthepysml.com" | audio=1.95s | lat=7.81s | rtf=4.005 | logp=-3.584 | nosp=0.000 | delay=2.48s)
+[04:04:27.622] [TTS_DONE]
+[04:04:32.780] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-19.7dBFS | delay=5.16s)
+[04:04:35.672] [ROBOT] What is your name? Please say: my name is, then your name.

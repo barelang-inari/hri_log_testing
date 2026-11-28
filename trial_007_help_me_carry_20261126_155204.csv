@@ -1,0 +1,10 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-26T15:52:09.168,,robot_prompt_unanswered,unanswered,,help_me_carry,cpp,i cant see you! please stand in front of me!,,,,,,,,
+2026-11-26T15:52:16.578,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!",,,1.05,0.00,0.000,,,3.44
+2026-11-26T15:52:23.897,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!",,,1.05,0.00,0.000,,,10.76
+2026-11-26T15:52:32.686,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!",,,1.05,0.00,0.000,,,19.55
+2026-11-26T15:52:42.466,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!",,,1.02,0.00,0.000,,,29.33
+2026-11-26T15:52:54.345,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!",,,1.14,0.00,0.000,,,41.21
+2026-11-26T15:53:00.740,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!",,,0.90,0.00,0.000,,,47.60
+2026-11-26T15:53:02.180,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!",,,1.11,0.00,0.000,,,49.04
+2026-11-26T15:53:09.049,,vad_dropped_short,dropped,too_short_vad,help_me_carry,cpp,"If you are ready? please guide me to the place, and say follow me!",,,0.96,0.00,0.000,,,55.91

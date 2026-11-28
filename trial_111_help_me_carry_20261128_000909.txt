@@ -1,0 +1,14 @@
+========================================================================
+Trial       : 111
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-28T00:09:09
+TXT Log     : /home/cyan/athome_hri_logs/trial_111_help_me_carry_20261128_000909.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_111_help_me_carry_20261128_000909.csv
+========================================================================
+[00:09:12.608] [ROBOT] i cant see you! please stand in front of me!
+[00:09:15.782] [TTS_DONE]
+[00:09:15.808] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[00:09:20.647] [TTS_DONE]
+[00:09:29.523] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.20s | lat=0.00s | frames=3 | peak=-14.5dBFS | delay=8.88s)
+[00:09:34.952] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.14s | lat=0.00s | frames=1 | peak=-20.7dBFS | delay=14.30s)

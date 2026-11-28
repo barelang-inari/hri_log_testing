@@ -1,0 +1,23 @@
+========================================================================
+Trial       : 059
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T23:01:44
+TXT Log     : /home/cyan/athome_hri_logs/trial_059_help_me_carry_20261126_230144.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_059_help_me_carry_20261126_230144.csv
+========================================================================
+[23:01:47.682] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.02s | lat=0.00s | frames=1 | peak=-14.7dBFS)
+[23:01:47.886] [ROBOT] i cant see you! please stand in front of me!
+[23:01:51.094] [TTS_DONE]
+[23:01:51.986] [ROBOT] i cant see you! please stand in front of me!
+[23:01:55.106] [TTS_DONE]
+[23:01:55.986] [ROBOT] i cant see you! please stand in front of me!
+[23:01:59.117] [TTS_DONE]
+[23:02:00.087] [ROBOT] i cant see you! please stand in front of me!
+[23:02:03.215] [TTS_DONE]
+[23:02:04.186] [ROBOT] i cant see you! please stand in front of me!
+[23:02:07.309] [TTS_DONE]
+[23:02:08.186] [ROBOT] i cant see you! please stand in front of me!
+[23:02:11.322] [TTS_DONE]
+[23:02:12.286] [ROBOT] i cant see you! please stand in front of me!
+[23:02:15.420] [TTS_DONE]

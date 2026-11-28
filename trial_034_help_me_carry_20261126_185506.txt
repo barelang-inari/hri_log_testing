@@ -1,0 +1,43 @@
+========================================================================
+Trial       : 034
+Task        : help_me_carry
+STT Backend : cpp
+Start Time  : 2026-11-26T18:55:06
+TXT Log     : /home/cyan/athome_hri_logs/trial_034_help_me_carry_20261126_185506.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_034_help_me_carry_20261126_185506.csv
+========================================================================
+[18:55:07.556] [ROBOT] i cant see you! please stand in front of me!
+[18:55:10.692] [TTS_DONE]
+[18:55:10.754] [ROBOT] If you are ready? please guide me to the place, and say, robot follow me!
+[18:55:15.601] [TTS_DONE]
+[18:55:17.357] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.96s | lat=0.00s | frames=9 | peak=-15.0dBFS | delay=1.76s)
+[18:55:25.897] [USER:ACCEPTED] Robot, follow me. (audio=1.53s | lat=2.89s | rtf=1.889 | logp=-0.414 | nosp=0.000 | delay=10.30s)
+[18:55:25.954] [ROBOT] Okay, I am following you. Please walk slowly so that I can follow you from behind.
+[18:55:31.264] [TTS_DONE]
+[18:55:34.354] [ROBOT] Please say this is the location if you already in the location.
+[18:55:37.923] [TTS_DONE]
+[18:55:40.954] [ROBOT] Please say this is the location if you already in the location.
+[18:55:43.092] [STT:DROPPED]  This is the location. (reason=tts_echo_or_muted | audio=1.56s | lat=2.75s | rtf=1.760 | logp=-0.081 | nosp=0.000 | delay=2.14s)
+[18:55:44.535] [TTS_DONE]
+[18:55:47.554] [ROBOT] Please say this is the location if you already in the location.
+[18:55:49.405] [STT:DROPPED]  This is the location (reason=tts_echo_or_muted | audio=1.32s | lat=2.76s | rtf=2.089 | logp=-0.111 | nosp=0.000 | delay=1.85s)
+[18:55:51.108] [TTS_DONE]
+[18:55:53.176] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.29s | lat=0.00s | frames=9 | peak=-14.6dBFS | delay=2.07s)
+[18:55:53.926] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.87s | lat=0.00s | frames=3 | peak=-16.6dBFS | delay=2.82s)
+[18:56:02.568] [USER:ACCEPTED] This is the location. (audio=1.59s | lat=2.72s | rtf=1.708 | logp=-0.148 | nosp=0.000 | delay=11.46s)
+[18:56:02.754] [ROBOT] We have arrived. Stepping back to find you and the bag.
+[18:56:06.133] [TTS_DONE]
+[18:56:08.848] [ROBOT] Please point to the bag you want me to carry.
+[18:56:11.553] [TTS_DONE]
+[18:56:11.554] [ROBOT] Which bag should I take?
+[18:56:13.174] [TTS_DONE]
+[18:56:15.654] [ROBOT] I already know which bag you are pointing to. You are pointing to the bag on your right side.
+[18:56:20.940] [TTS_DONE]
+[18:56:40.792] [STT:DROPPED]  (dropped_silero_vad) (reason=silero_non_speech | audio=6.99s | lat=0.00s | delay=19.85s)
+[18:56:45.822] [STT:REJECTED] Wuh-huh. (reason=low_logprob | raw="Wuh-huh." | audio=0.59s | lat=2.71s | rtf=4.618 | logp=-2.953 | nosp=0.000 | delay=24.88s)
+[18:56:46.875] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-19.0dBFS | delay=25.94s)
+[18:57:00.884] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.44s | lat=0.00s | frames=4 | peak=-17.2dBFS | delay=39.94s)
+[18:57:05.055] [ROBOT] I have the bag. I am returning to the starting point.
+[18:57:08.230] [TTS_DONE]
+[18:57:10.574] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-19.3dBFS | delay=2.34s)
+[18:57:18.584] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.84s | lat=0.00s | frames=1 | peak=-19.9dBFS | delay=10.35s)

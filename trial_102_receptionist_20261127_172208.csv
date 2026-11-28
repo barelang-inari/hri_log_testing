@@ -1,0 +1,15 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T17:22:33.187,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.17,0.00,0.000,,,22.36
+2026-11-27T17:22:36.037,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.80,0.00,0.000,,,25.21
+2026-11-27T17:22:40.918,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,and,,1.74,2.83,1.623,-5.035,0.000,30.09
+2026-11-27T17:22:43.116,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.14,0.00,0.000,,,32.29
+2026-11-27T17:22:43.750,,asr_rejected,rejected,low_logprob,receptionist,cpp,I am going to the door.,www.feyyaz.tv,,2.46,2.82,1.147,-1.874,0.000,32.92
+2026-11-27T17:22:45.526,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T17:22:46.985,,asr_rejected,rejected,low_logprob,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",C'mon.,,1.26,3.23,2.563,-2.406,0.000,1.46
+2026-11-27T17:22:48.825,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T17:23:00.064,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please say: my name is, then your name.",in America,,2.79,4.01,1.436,-3.854,0.000,7.23
+2026-11-27T17:23:03.960,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please say: my name is, then your name.",We're going to talk to something,,2.24,3.88,1.729,-3.120,0.000,11.13
+2026-11-27T17:23:04.925,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T17:23:07.900,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please say: my name is, then your name.",And,,1.89,3.93,2.080,-3.929,0.000,2.98
+2026-11-27T17:23:16.925,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T17:23:17.106,,asr_rejected,rejected,low_logprob,receptionist,cpp,"What is your name? Please say: my name is, then your name.",Take a look at the microwave.,,2.55,3.80,1.490,-1.902,0.000,0.18

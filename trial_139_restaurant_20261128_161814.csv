@@ -1,0 +1,5 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-28T16:18:31.537,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"Hello everyone, I am Barelang Inari, your server. If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:18:36.633,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:18:41.232,,robot_prompt_unanswered,unanswered,,restaurant,cpp,"If you would like to order, please wave your hand.",,,,,,,,
+2026-11-28T16:18:46.557,,vad_dropped_short,dropped,too_short_vad,restaurant,cpp,"I see you, I am coming.",,,1.26,0.00,0.000,,,3.26

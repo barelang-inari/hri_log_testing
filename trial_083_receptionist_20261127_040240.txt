@@ -1,0 +1,20 @@
+========================================================================
+Trial       : 083
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T04:02:40
+TXT Log     : /home/cyan/athome_hri_logs/trial_083_receptionist_20261127_040240.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_083_receptionist_20261127_040240.csv
+========================================================================
+[04:02:44.412] [STT:REJECTED] for that. (reason=low_logprob | raw="for that." | audio=0.87s | lat=1.60s | rtf=1.844 | logp=-2.468 | nosp=0.000)
+[04:02:46.084] [ROBOT] I am going to the door.
+[04:02:47.814] [TTS_DONE]
+[04:02:49.193] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.93s | lat=0.00s | frames=3 | peak=-19.4dBFS | delay=1.38s)
+[04:02:50.183] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.99s | lat=0.00s | frames=1 | peak=-20.8dBFS | delay=2.37s)
+[04:02:53.302] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.50s | lat=0.00s | frames=2 | peak=-14.1dBFS | delay=5.49s)
+[04:03:07.694] [ROBOT] Hello, I am Barelang Inari, your receptionist.
+[04:03:10.880] [TTS_DONE]
+[04:03:10.880] [ROBOT] What is your name? Please say: my name is, then your name.
+[04:03:14.893] [TTS_DONE]
+[04:03:17.810] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=0.75s | lat=0.00s | frames=2 | peak=-21.1dBFS | delay=2.92s)
+[04:03:19.704] [STT:REJECTED] 36 (reason=low_logprob | raw="36" | audio=0.49s | lat=2.63s | rtf=5.353 | logp=-12.269 | nosp=0.000 | delay=4.81s)

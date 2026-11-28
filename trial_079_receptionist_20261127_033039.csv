@@ -1,0 +1,45 @@
+timestamp,turn,event_type,status,reason,task,stt_backend,question,raw_text,final_text,audio_sec,latency_sec,rtf,avg_logprob,no_speech_prob,response_delay_sec
+2026-11-27T03:30:45.281,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T03:30:48.201,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,0.75,0.00,0.000,,,1.19
+2026-11-27T03:31:07.670,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.23,0.00,0.000,,,20.66
+2026-11-27T03:31:09.112,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,I am going to the door.,,,1.02,0.00,0.000,,,22.10
+2026-11-27T03:31:37.882,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T03:31:41.180,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T03:31:49.759,1,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please say: my name is, then your name.",is Anton,is Anton,1.26,2.88,2.282,-0.476,0.000,4.58
+2026-11-27T03:32:01.320,2,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Anton. What is your interest? Please say: my interest is, then your interest.",interest this swimming.,interest this swimming.,1.77,2.82,1.590,-0.466,0.000,5.09
+2026-11-27T03:32:12.825,3,asr_accepted,accepted,ok,receptionist,cpp,"Anton, your interest is Swimming. Is that correct? Please say yes, correct, or no, wrong.","Yes, correct.","Yes, correct.",1.62,2.75,1.699,-0.244,0.000,4.81
+2026-11-27T03:32:32.981,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-27T03:32:41.923,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-27T03:32:52.329,4,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please say: my favorite drink is, then the drink.",My favorite drink is milk.,My favorite drink is milk.,2.16,2.83,1.315,-0.118,0.000,5.58
+2026-11-27T03:32:58.691,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Your favorite drink is Milk. Is that correct or wrong?,,,1.32,0.00,0.000,,,2.67
+2026-11-27T03:33:08.080,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Your favorite drink is Milk. Is that correct or wrong?,,,,,,,,
+2026-11-27T03:33:15.603,5,asr_accepted,accepted,ok,receptionist,cpp,"Please say yes, correct, or no, wrong.","Yes, correct.","Yes, correct.",1.32,2.75,2.074,-0.147,0.000,4.56
+2026-11-27T03:33:18.681,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Sorry, Milk is not available on the table.",,,,,,,,
+2026-11-27T03:34:01.280,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the living room.,,,,,,,,
+2026-11-27T03:34:10.181,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please sit on the seat I am pointing at.,,,,,,,,
+2026-11-27T03:34:30.096,,robot_prompt_unanswered,unanswered,,receptionist,cpp,I am going to the door.,,,,,,,,
+2026-11-27T03:34:33.381,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Hello, I am Barelang Inari, your receptionist.",,,,,,,,
+2026-11-27T03:34:39.331,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,1.08,0.00,0.000,,,1.98
+2026-11-27T03:34:49.381,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"What is your name? Please say: my name is, then your name.",,,,,,,,
+2026-11-27T03:34:58.895,6,asr_accepted,accepted,ok,receptionist,cpp,"What is your name? Please say: my name is, then your name.",My name is Zaw.,My name is Zaw.,1.68,2.82,1.682,-0.344,0.000,5.48
+2026-11-27T03:35:10.824,7,asr_accepted,accepted,ok,receptionist,cpp,"Nice to meet you, Zaw. What is your interest? Please say: my interest is, then your interest.",My interest is robotics.,My interest is robotics.,2.16,2.78,1.286,-0.528,0.000,5.39
+2026-11-27T03:35:22.997,8,asr_accepted,accepted,ok,receptionist,cpp,"Zaw, your interest is Robotics. Is that correct? Please say yes, correct, or no, wrong.","Yes, correct.","Yes, correct.",1.53,2.77,1.813,-0.169,0.000,5.13
+2026-11-27T03:35:42.680,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please follow me to the beverage area.,,,,,,,,
+2026-11-27T03:35:51.587,,robot_prompt_unanswered,unanswered,,receptionist,cpp,This is the beverage area. Please stand on my left.,,,,,,,,
+2026-11-27T03:36:02.132,9,asr_accepted,accepted,ok,receptionist,cpp,"What is your favorite drink? Please say: my favorite drink is, then the drink.",My favorite drink is soda,My favorite drink is soda,2.35,2.76,1.175,-0.162,0.000,5.71
+2026-11-27T03:36:11.403,10,asr_accepted,accepted,ok,receptionist,cpp,Your favorite drink is Soda. Is that correct or wrong?,"yes, correct","yes, correct",1.46,2.71,1.848,-1.024,0.000,5.37
+2026-11-27T03:36:14.083,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Your Soda is on the right of the table.,,,,,,,,
+2026-11-27T03:36:44.780,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"Please follow me to the living room. The first guest is Anton. He is male, wearing a black shirt, with black hair.",,,,,,,,
+2026-11-27T03:36:48.706,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,Please sit on the seat I am pointing at.,,,0.96,0.00,0.000,,,1.39
+2026-11-27T03:36:52.998,,asr_rejected,rejected,low_logprob,receptionist,cpp,Please sit on the seat I am pointing at.,inaudible,,1.64,2.85,1.731,-3.010,0.000,5.68
+2026-11-27T03:37:01.674,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Please sit on the seat I am pointing at.,,,,,,,,
+2026-11-27T03:37:14.345,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"hello, Anton, this is Zaw. Zaw's favorite drink is Soda, and interest is Robotics.",,,,,,,,
+2026-11-27T03:37:16.247,,dropped_tts_mute,dropped,tts_echo_or_muted,receptionist,cpp,"hello, Zaw, this is Anton. Anton's favorite drink is Milk, and interest is Swimming.",Aduh,Aduh,1.53,2.82,1.841,-0.543,0.000,1.90
+2026-11-27T03:37:20.280,,robot_prompt_unanswered,unanswered,,receptionist,cpp,"hello, Zaw, this is Anton. Anton's favorite drink is Milk, and interest is Swimming.",,,,,,,,
+2026-11-27T03:37:23.780,,robot_prompt_unanswered,unanswered,,receptionist,cpp,Fahri and Zaw share the same interest: Robotics.,,,,,,,,
+2026-11-27T03:37:33.479,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,I got 20 Cok,,1.90,2.95,1.551,-1.990,0.000,6.10
+2026-11-27T03:37:34.241,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.02,0.00,0.000,,,6.86
+2026-11-27T03:37:35.381,,vad_dropped_short,dropped,too_short_vad,receptionist,cpp,All guests are seated and introduced. Task complete.,,,1.05,0.00,0.000,,,8.00
+2026-11-27T03:37:41.285,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,I'll go back in one more.,,1.32,3.02,2.286,-1.302,0.000,13.91
+2026-11-27T03:37:45.082,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,that was the first look so fast,,3.93,2.98,0.759,-3.105,0.000,17.70
+2026-11-27T03:37:48.066,,asr_rejected,rejected,low_logprob,receptionist,cpp,All guests are seated and introduced. Task complete.,So this is still Tuesday if there are 2 tickets.,,2.76,2.97,1.076,-2.181,0.000,20.69

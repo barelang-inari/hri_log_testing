@@ -1,0 +1,22 @@
+========================================================================
+Trial       : 069
+Task        : receptionist
+STT Backend : cpp
+Start Time  : 2026-11-27T01:45:13
+TXT Log     : /home/cyan/athome_hri_logs/trial_069_receptionist_20261127_014513.txt
+CSV Log     : /home/cyan/athome_hri_logs/trial_069_receptionist_20261127_014513.csv
+========================================================================
+[01:45:13.515] [ROBOT] I am going to the door.
+[01:45:31.514] [ROBOT] Please stand in front of me.
+[01:45:33.636] [TTS_DONE]
+[01:45:39.515] [ROBOT] Please stand in front of me.
+[01:45:41.560] [TTS_DONE]
+[01:45:46.672] [STT:DROPPED]  (vad_dropped_short) (reason=too_short_vad | audio=1.17s | lat=0.00s | frames=4 | peak=-15.8dBFS | delay=5.11s)
+[01:45:47.614] [ROBOT] Please stand in front of me.
+[01:45:49.665] [TTS_DONE]
+[01:45:55.714] [ROBOT] Please stand in front of me.
+[01:45:57.776] [TTS_DONE]
+[01:46:03.814] [ROBOT] Please stand in front of me.
+[01:46:05.850] [TTS_DONE]
+[01:46:11.914] [ROBOT] Please stand in front of me.
+[01:46:13.962] [TTS_DONE]
